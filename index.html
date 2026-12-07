@@ -532,7 +532,7 @@
               <!-- Reactive Speech Bubble (Out of horizontal flow so surrounding bubbles never shift) -->
               <div class="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-full mb-3 z-20 flex justify-center w-max max-w-[calc(100vw-2rem)]">
                 <div id="hero-orb-bubble" class="relative bg-surface border border-hairline rounded-2xl px-4 py-1.5 text-xs sm:text-[13px] font-bold text-cocoa shadow-warmSm max-w-full">
-                  <span id="hero-orb-bubble-text" data-i18n="hero_orb_prompt" class="block whitespace-nowrap truncate">Pilih layanan untuk lihat tarif</span>
+                  <span id="hero-orb-bubble-text" data-i18n="hero_orb_prompt" class="block whitespace-nowrap truncate">Pilih layanan untuk lihat detail</span>
                   <span class="absolute left-1/2 -translate-x-1/2 -bottom-[5px] w-2.5 h-2.5 bg-surface border-r border-b border-hairline rotate-45" aria-hidden="true"></span>
                 </div>
               </div>
@@ -595,7 +595,7 @@
           </div>
 
           <p data-i18n="hero_footnote" class="mt-4 text-[13px] text-cocoaMuted/90 leading-relaxed">
-            Area Tangerang · Mulai Rp30.000/jam tanpa kontrak bulanan.
+            Area Tangerang · Tarif per jam transparan tanpa kontrak bulanan.
           </p>
         </div>
 
@@ -609,7 +609,7 @@
     <section id="manifesto" class="pt-6 pb-12 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20 bg-milk">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <p data-reveal data-i18n="manifesto_text" class="font-display font-bold text-cocoa text-[clamp(1.45rem,3.3vw,2.35rem)] leading-[1.3] tracking-[-0.025em] text-center max-w-4xl mx-auto">
-          Semua mitra diverifikasi <span class="text-fresh">langsung</span>, tarif mulai <span class="text-fresh">Rp30rb/jam</span>, dan dana dijaga <span class="text-fresh">aman di escrow</span>.
+          Semua mitra diverifikasi <span class="text-fresh">langsung</span>, tarif per jam <span class="text-fresh">transparan</span>, dan dana dijaga <span class="text-fresh">aman di escrow</span>.
         </p>
 
         <!-- Centered Warm Stage: 3-Phone Product Trio + Sebi -->
@@ -662,7 +662,7 @@
                     </div>
                     <div class="flex items-center justify-between pt-2.5 border-t border-[#F2EFE8]">
                       <span data-i18n="app_left_rate_label" class="text-[#78716C]">Tarif per jam</span>
-                      <span class="font-bold text-[#18181B] tabular">Rp35.000</span>
+                      <span data-i18n="app_left_rate_val" class="font-bold text-[#18181B]">Transparan per jam</span>
                     </div>
                   </div>
 
@@ -927,7 +927,7 @@
                     <div class="rounded-2xl bg-[#FAF8F4] border border-[#EFEAE0] p-3">
                       <div class="flex items-center justify-between gap-2">
                         <span data-i18n="app_right_escrow_label" class="text-[10px] font-bold text-freshDeep">Dana Escrow Aman</span>
-                        <span class="text-[11px] font-extrabold text-[#18181B] tabular">Rp105.000</span>
+                        <span data-i18n="app_right_escrow_status" class="text-[10.5px] font-extrabold text-freshDeep">100% Terkunci</span>
                       </div>
                       <p data-i18n="app_right_escrow_sub" class="mt-1 text-[9.5px] text-[#78716C]">Housekeeping · 3 jam · Sari Dewi</p>
                       <p data-i18n="app_right_escrow_note" class="mt-2 pt-2 border-t border-[#ECE7DD] text-[9.5px] font-medium text-[#526058]">
@@ -1039,7 +1039,7 @@
                       <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5">→</span>
                     </span>
                   </div>
-                  <p data-i18n="core_rate_line" class="font-display mt-2.5 text-[19px] sm:text-[22px] font-bold text-cocoa tracking-[-0.02em] leading-[1.3]">Makin jago, makin naik level. Mulai Rp30rb/jam.</p>
+                  <p data-i18n="core_rate_line" class="font-display mt-2.5 text-[19px] sm:text-[22px] font-bold text-cocoa tracking-[-0.02em] leading-[1.3]">Makin jago, makin naik level. Tarif per jam yang transparan.</p>
                 </div>
               </button>
 
@@ -1097,7 +1097,7 @@
           </div>
 
           <p data-i18n="trust1_example_note" class="mt-5 text-[11px] sm:text-xs text-cocoaMuted/75 text-left lg:text-right leading-relaxed">
-            *Nama mitra dan tarif per jam yang ditampilkan merupakan contoh dan dapat berbeda dengan kondisi sebenarnya.
+            *Profil mitra yang ditampilkan merupakan contoh tampilan di aplikasi.
           </p>
         </div>
       </div>
@@ -1404,11 +1404,11 @@
             <img src="./assets/clean/sebi-levelup.png" alt="Sebi merayakan naik level dengan spanduk LV. UP!" class="sebi-float mx-auto h-[144px] sm:h-[164px] w-auto object-contain" />
             <h3 data-i18n="trust2_h2" class="mt-5 text-2xl sm:text-[32px] font-extrabold text-cocoa tracking-[-0.035em] leading-[1.14] max-w-lg mx-auto">Makin jago, makin naik level.</h3>
             <p data-i18n="trust2_body" class="mt-3 text-sm sm:text-[15px] text-cocoaMuted leading-relaxed max-w-md mx-auto">
-              Mulai Rp30rb/jam—tarifnya transparan, naik bareng pengalaman dan lencana verifikasi.
+              Struktur tarif per jam yang transparan—naik secara adil bareng pengalaman dan lencana verifikasi.
             </p>
           </div>
 
-          <!-- Section 1: Interactive Level 1–5 Calculator -->
+          <!-- Section 1: Interactive Level 1–5 Structure Preview -->
           <div class="py-7 border-t border-hairline grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
             <div class="lg:col-span-7 space-y-6">
               <div>
@@ -1422,46 +1422,46 @@
               <!-- Clean 5-bar Level Meter -->
               <div>
                 <div id="calc-level-bars" class="flex items-end justify-between gap-2 h-[48px]"></div>
-                <div class="mt-1.5 flex items-center justify-between text-[11px] font-semibold text-cocoaMuted tabular">
-                  <span>Lv.1 · Rp30k</span>
-                  <span>Lv.5 · Rp50k</span>
+                <div class="mt-1.5 flex items-center justify-between text-[11px] font-semibold text-cocoaMuted">
+                  <span data-i18n="level_meter_min">Lv.1 · Tarif dasar</span>
+                  <span data-i18n="level_meter_max">Lv.5 · Tingkat puncak</span>
                 </div>
               </div>
 
               <div class="pt-5 border-t border-hairline">
-                <p data-i18n="badge_bonus_label" class="text-sm font-extrabold text-cocoa">Tambah Lencana (+Rp3.000)</p>
+                <p data-i18n="badge_bonus_label" class="text-sm font-extrabold text-cocoa">Tambahan Lencana Terverifikasi</p>
                 <div class="mt-3 flex flex-wrap gap-2.5">
                   <label id="badge-ktp-pill" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-fresh/40 bg-mint/80 cursor-pointer select-none transition-colors">
                     <input type="checkbox" id="badge-ktp-toggle" checked onchange="renderLevelCalculator()" class="accent-fresh w-4 h-4 rounded cursor-pointer" />
-                    <span data-i18n="ktp_bonus_pill" class="text-xs sm:text-sm font-bold text-cocoa tabular"></span>
+                    <span data-i18n="ktp_bonus_pill" class="text-xs sm:text-sm font-bold text-cocoa"></span>
                   </label>
                   <label id="badge-skck-pill" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-fresh/40 bg-mint/80 cursor-pointer select-none transition-colors">
                     <input type="checkbox" id="badge-skck-toggle" checked onchange="renderLevelCalculator()" class="accent-fresh w-4 h-4 rounded cursor-pointer" />
-                    <span data-i18n="skck_bonus_pill" class="text-xs sm:text-sm font-bold text-cocoa tabular"></span>
+                    <span data-i18n="skck_bonus_pill" class="text-xs sm:text-sm font-bold text-cocoa"></span>
                   </label>
                 </div>
               </div>
             </div>
 
-            <!-- Live Rate Breakdown -->
+            <!-- Live Transparent Rate Structure Breakdown -->
             <div class="lg:col-span-5 rounded-2xl bg-milk border border-hairline p-5 sm:p-6">
-              <p data-i18n="calc_total_label" class="text-xs font-bold text-freshDeep">Tarif Per Jam</p>
-              <p id="calc-total-val" class="mt-1 text-3xl sm:text-4xl font-extrabold text-cocoa tracking-[-0.03em] tabular"></p>
-              <p data-i18n="rate_all_in_note" class="mt-1.5 text-xs text-cocoaMuted">Sudah termasuk semua biaya—tanpa kejutan di akhir.</p>
+              <p data-i18n="calc_total_label" class="text-xs font-bold text-freshDeep">Struktur Tarif Per Jam</p>
+              <p id="calc-total-val" class="mt-1 text-2xl sm:text-[26px] font-extrabold text-cocoa tracking-[-0.025em] leading-snug"></p>
+              <p data-i18n="rate_all_in_note" class="mt-1.5 text-xs text-cocoaMuted">Sudah termasuk semua biaya—tarif final tampil jelas sebelum pesan.</p>
 
               <div class="mt-5 pt-4 border-t border-hairline space-y-2.5 text-sm">
                 <div class="flex items-center justify-between text-cocoaMuted">
                   <span id="calc-base-label"></span>
-                  <span id="calc-base-val" class="font-bold text-cocoa tabular"></span>
+                  <span id="calc-base-val" class="font-bold text-cocoa"></span>
                 </div>
                 <div class="flex items-center justify-between text-cocoaMuted">
                   <span data-i18n="calc-badge-label"></span>
-                  <span id="calc-badge-val" class="font-bold text-freshDeep tabular"></span>
+                  <span id="calc-badge-val" class="font-bold text-freshDeep"></span>
                 </div>
               </div>
 
               <div class="mt-5 pt-4 border-t border-hairline">
-                <p data-i18n="rate_est_label" class="text-xs font-bold text-cocoaMuted">Estimasi total pesanan</p>
+                <p data-i18n="rate_est_label" class="text-xs font-bold text-cocoaMuted">Cara hitung total pesanan</p>
                 <div id="calc-session-est" class="mt-2.5 flex items-center justify-between gap-4"></div>
               </div>
             </div>
@@ -1481,7 +1481,7 @@
               </div>
               <div>
                 <p data-i18n="rate_f3_t" class="text-sm font-extrabold text-cocoa">Bonus lencana resmi</p>
-                <p data-i18n="rate_f3_d" class="mt-1.5 text-xs sm:text-sm text-cocoaMuted leading-relaxed">Setiap lencana terverifikasi di kantor (KTP / SKCK) otomatis menambah +Rp3.000/jam.</p>
+                <p data-i18n="rate_f3_d" class="mt-1.5 text-xs sm:text-sm text-cocoaMuted leading-relaxed">Setiap lencana terverifikasi di kantor (KTP / SKCK) memberi tambahan tarif per jam secara transparan.</p>
               </div>
             </div>
           </div>
@@ -1662,7 +1662,7 @@
       <p data-i18n="mitra_m_kicker" class="text-xs font-extrabold uppercase tracking-wider text-freshDeep">Pendaftaran Mitra Tangerang</p>
       <h3 data-i18n="mitra_m_title" class="mt-1.5 text-xl font-extrabold text-cocoa tracking-[-0.02em]">Alur Verifikasi di Kantor Serbisa</h3>
       <p data-i18n="mitra_m_desc" class="mt-2 text-sm text-cocoaMuted leading-relaxed">
-        Setiap mitra yang lolos verifikasi mendapatkan lencana hijau di profilnya dan tambahan tarif <strong class="text-cocoa tabular">+Rp 3.000/jam</strong> per lencana.
+        Setiap mitra yang lolos verifikasi mendapatkan lencana hijau di profilnya dan tambahan tarif per jam secara transparan per lencana.
       </p>
 
       <div class="mt-5 p-4 rounded-2xl bg-oat border border-hairline space-y-2.5 text-xs sm:text-sm text-cocoa leading-relaxed">
@@ -1736,7 +1736,7 @@
     const i18n = {
       id: {
         nav_services: 'Layanan',
-        manifesto_text: 'Semua mitra diverifikasi <span class="text-fresh">langsung</span>, tarif mulai <span class="text-fresh">Rp30rb/jam</span>, dan dana dijaga <span class="text-fresh">aman di escrow</span>.',
+        manifesto_text: 'Semua mitra diverifikasi <span class="text-fresh">langsung</span>, tarif per jam <span class="text-fresh">transparan</span>, dan dana dijaga <span class="text-fresh">aman di escrow</span>.',
         svc_h2: 'Apa pun urusannya,<br class="hidden sm:inline" /> <span class="hl-muted">ada yang siap bantu.</span>',
         svc_sub: 'Dari beres-beres rumah sampai teman yang sabar menjaga keluarga—pesan per jam kapan pun kamu butuh, tanpa kontrak bulanan.',
         svc_filter_all: 'Semua',
@@ -1744,26 +1744,26 @@
         svc_filter_care: 'Perawatan',
         svc_modal_cta: 'Lihat mitra di aplikasi',
         core_h2: 'Setiap langkah aman,<br class="hidden sm:inline" /> <span class="hl-muted">dari pilih sampai beres.</span>',
-        core_sub: 'Klik setiap tahap untuk lihat alur verifikasi kantor, kalkulator tarif per level, hingga simulasi pembayaran escrow.',
+        core_sub: 'Klik setiap tahap untuk lihat alur verifikasi kantor, struktur tarif per level, hingga simulasi pembayaran escrow.',
         core_vet_label: 'Verifikasi Nyata',
         core_vet_line: 'Datang ke kantor, wawancara tatap muka, cek berkas asli.',
         core_rate_label: 'Tarif & Level',
-        core_rate_line: 'Makin jago, makin naik level. Mulai Rp30rb/jam.',
+        core_rate_line: 'Makin jago, makin naik level. Tarif per jam yang transparan.',
         core_pay_label: 'Escrow & Bantuan',
         core_pay_line: 'Uangmu aman di aplikasi sampai kerjaan beres dan kamu klik oke.',
         core_cta: 'Lihat detail',
         pillar_prev: 'Sebelumnya',
         pillar_next: 'Berikutnya',
         vet_hero_lead: 'Kami tidak meloloskan mitra hanya dari unggah foto online. Semua berkas fisik dicocokkan langsung oleh tim lokal kami di Tangerang.',
-        rate_all_in_note: 'Sudah termasuk semua biaya—tanpa kejutan di akhir.',
-        rate_est_label: 'Estimasi total pesanan',
+        rate_all_in_note: 'Sudah termasuk semua biaya—tarif final tampil jelas sebelum pesan.',
+        rate_est_label: 'Cara hitung total pesanan',
         rate_why_title: 'Kenapa level bisa naik? Semua berbasis rekam jejak nyata.',
         rate_f1_t: 'Pesanan tuntas',
         rate_f1_d: 'Level naik bertahap dari 10, 25, 50, sampai 100+ pesanan selesai tepat waktu.',
         rate_f2_t: 'Ulasan asli pelanggan',
         rate_f2_d: 'Hanya pengguna yang benar-benar menyelesaikan pesanan yang bisa memberi rating.',
         rate_f3_t: 'Bonus lencana resmi',
-        rate_f3_d: 'Setiap lencana terverifikasi di kantor (KTP / SKCK) otomatis menambah +Rp3.000/jam.',
+        rate_f3_d: 'Setiap lencana terverifikasi di kantor (KTP / SKCK) memberi tambahan tarif per jam secara transparan.',
         vet_s1_t: 'KTP asli',
         vet_s1_d: 'Dokumen dibawa langsung dan dicocokkan tim.',
         vet_s2_t: 'SKCK',
@@ -1781,7 +1781,7 @@
         faq_q1: 'Kenapa ada mitra yang lencana SKCK-nya hijau dan ada yang abu-abu?',
         faq_a1: 'Setiap mitra datang langsung ke kantor kami di Tangerang membawa dokumen asli. Kami cek berkasnya, lalu wawancara tatap muka. Lencana hijau baru menyala kalau semuanya lolos; abu-abu berarti belum selesai dicek. Kami tampilkan apa adanya, tanpa dipoles.',
         faq_q2: 'Bagaimana tarif per jam dan sistem Level 1–5 dihitung?',
-        faq_a2: 'Tarif dasar mengikuti Level 1–5 (Rp30.000–Rp50.000/jam) dan naik seiring pengalaman serta ulasan. Setiap lencana terverifikasi, KTP atau SKCK, menambah Rp3.000/jam. Tarif yang kamu lihat sudah termasuk semuanya.',
+        faq_a2: 'Struktur tarif per jam kami mengikuti sistem transparan Level 1–5 yang naik seiring pengalaman serta ulasan pelanggan. Setiap lencana terverifikasi (KTP atau SKCK) juga memberi tambahan nilai tarif per jam secara jelas. Tarif final tampil utuh di aplikasi sebelum kamu memesan.',
         faq_q3: 'Kapan uang pembayaran saya diteruskan ke mitra?',
         faq_a3: 'Setelah kamu bayar di aplikasi, dana dijaga aman oleh Serbisa (escrow). Dana baru cair ke mitra setelah pekerjaan selesai dan kamu klik oke.',
         faq_q4: 'Bagaimana jika saya perlu batal atau butuh bantuan mendadak?',
@@ -1792,10 +1792,10 @@
         nav_trust: 'Keamanan',
         nav_cta: 'Unduh Aplikasi',
         hero_h1_prefix: 'Saat butuh orang <span class="hl-muted">terpercaya,</span>',
-        hero_orb_prompt: 'Pilih layanan untuk lihat tarif',
+        hero_orb_prompt: 'Pilih layanan untuk lihat detail',
         hero_h1_brand: 'Serbisa!',
         hero_sub: 'Hari terasa lebih menyenangkan saat ada yang bisa diandalkan. Kami beresin kerjaanya, dan nikmati waktu untuk dirimu sendiri.',
-        hero_footnote: 'Area Tangerang · Mulai Rp30.000/jam tanpa kontrak bulanan.',
+        hero_footnote: 'Area Tangerang · Tarif per jam transparan tanpa kontrak bulanan.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'Unduh di App Store',
@@ -1822,11 +1822,13 @@
         app_left_stats: '4.9 · 84 selesai',
         app_left_verif: 'KTP & SKCK terverifikasi',
         app_left_rate_label: 'Tarif per jam',
+        app_left_rate_val: 'Transparan per jam',
         app_left_review: '“Kerjanya rapi banget, tepat waktu, dan komunikatif.”',
         app_left_reviewer: '— Rina, Gading Serpong',
         app_left_cta: 'Chat & Pesan',
         app_right_title: 'Pesanan & Escrow',
         app_right_escrow_label: 'Dana Escrow Aman',
+        app_right_escrow_status: '100% Terkunci',
         app_right_escrow_sub: 'Housekeeping · 3 jam · Sari Dewi',
         app_right_escrow_note: 'Dana diteruskan setelah pekerjaan selesai',
         app_right_msg1: 'Halo kak, saya sudah dalam perjalanan ke lokasi ya.',
@@ -1838,20 +1840,31 @@
         service_cta_row: 'Lihat mitra di aplikasi →',
         trust1_h2: 'Kenalan dulu,<br class="hidden sm:inline" /> <span class="hl-muted">baru buka pintu.</span>',
         trust1_body: 'Intip profilnya, cek KTP & SKCK, baru deh klik pesan kalau udah cocok.',
-        trust1_example_note: '*Nama mitra dan tarif per jam yang ditampilkan merupakan contoh dan dapat berbeda dengan kondisi sebenarnya.',
+        trust1_example_note: '*Profil mitra yang ditampilkan merupakan contoh tampilan di aplikasi.',
         waving_sebi_note: 'Masih ragu? Chat dulu aja sebelum pesan.',
         trust2_h2: 'Makin jago, makin naik level.',
-        trust2_body: 'Mulai Rp30rb/jam—tarifnya transparan, naik bareng pengalaman dan lencana verifikasi.',
+        trust2_body: 'Struktur tarif per jam yang transparan—naik secara adil bareng pengalaman dan lencana verifikasi.',
         level_picker_label: 'Pilih Level',
-        badge_bonus_label: 'Tambah Lencana (+Rp3.000)',
-        ktp_bonus_pill: 'KTP (+Rp3.000)',
-        skck_bonus_pill: 'SKCK (+Rp3.000)',
-        calc_total_label: 'Tarif Per Jam',
+        level_meter_min: 'Lv.1 · Tarif dasar',
+        level_meter_max: 'Lv.5 · Tingkat puncak',
+        badge_bonus_label: 'Tambahan Lencana Terverifikasi',
+        ktp_bonus_pill: 'KTP Terverifikasi',
+        skck_bonus_pill: 'SKCK Terverifikasi',
+        calc_total_label: 'Struktur Tarif Per Jam',
         'calc-badge-label': 'Bonus Lencana',
+        calc_tier_prefix: 'Tingkat',
+        calc_badge_active_fmt: '+{n} lencana aktif',
+        calc_badge_none: 'Belum dipilih',
+        calc_formula_with_badges: 'Tarif Dasar Lv.{lvl} + {n} Lencana',
+        calc_formula_base_only: 'Tarif Dasar Lv.{lvl}',
+        calc_est_rate_lbl: 'Tarif per jam',
+        calc_est_rate_val: 'Transparan per level',
+        calc_est_formula_lbl: 'Total pesanan',
+        calc_est_formula_val: 'Tarif × durasi jam',
         trust3_h2: 'Uangmu aman dulu, baru cair pas beres.',
         trust3_sub: 'Bayar praktis di aplikasi. Dana kami jaga sampai kerjaan kelar dan kamu klik oke.',
         escrow_meta: 'Simulasi Escrow · BSD',
-        escrow_order: '3 Jam ART · Rp 108.000',
+        escrow_order: 'Simulasi Pesanan · 3 Jam ART',
         esc_s0: 'Dana Dijaga',
         esc_s1: 'Mitra Kerja',
         esc_s2: 'Klik Oke',
@@ -1887,7 +1900,7 @@
         dl_desc: 'Lihat profil mitra terverifikasi, ulasan asli, dan tarif per jam yang transparan di Tangerang lewat aplikasi Serbisa.',
         mitra_m_kicker: 'Pendaftaran Mitra Tangerang',
         mitra_m_title: 'Alur Verifikasi di Kantor Serbisa',
-        mitra_m_desc: 'Setiap mitra yang lolos verifikasi mendapatkan lencana hijau di profilnya dan tambahan tarif <strong class="text-cocoa tabular">+Rp 3.000/jam</strong> per lencana.',
+        mitra_m_desc: 'Setiap mitra yang lolos verifikasi mendapatkan lencana hijau di profilnya dan tambahan tarif per jam secara transparan per lencana.',
         mitra_m_s1: '• Unduh aplikasi Serbisa dan lengkapi profil keahlian serta rekening pencairan.',
         mitra_m_s2: '• Datang ke kantor Jl. Imam Bonjol H No.69, Panunggangan Barat, Kota Tangerang membawa KTP asli & SKCK (bila sudah ada).',
         mitra_m_s3: '• Jalani wawancara tatap muka singkat bersama tim operasional kami.',
@@ -1928,7 +1941,7 @@
       },
       en: {
         nav_services: 'Services',
-        manifesto_text: 'Every partner is vetted <span class="text-fresh">in person in Tangerang</span>, hourly rates start at <span class="text-fresh">Rp30k/hr</span>, and payments stay <span class="text-fresh">safe in escrow</span>.',
+        manifesto_text: 'Every partner is vetted <span class="text-fresh">in person in Tangerang</span>, hourly rates are <span class="text-fresh">fully transparent</span>, and payments stay <span class="text-fresh">safe in escrow</span>.',
         svc_h2: 'Whatever’s on<br class="hidden sm:inline" /> <span class="hl-muted">your plate today.</span>',
         svc_sub: 'From a tidy living room to someone patient with the kids—book by the hour, whenever you need a hand.',
         svc_filter_all: 'All',
@@ -1936,26 +1949,26 @@
         svc_filter_care: 'Family Care',
         svc_modal_cta: 'Browse partners in app',
         core_h2: 'Every step is safe,<br class="hidden sm:inline" /> <span class="hl-muted">from choosing to finishing.</span>',
-        core_sub: 'Tap any step to explore our office vetting, level rate calculator, and live escrow flow.',
+        core_sub: 'Tap any step to explore our office vetting, level-based rate structure, and live escrow flow.',
         core_vet_label: 'Real Vetting',
         core_vet_line: 'In-person office visit, face-to-face interview, real ID & SKCK checks.',
         core_rate_label: 'Fair Rates',
-        core_rate_line: 'Better track record, higher level. Starting at Rp30k/hr.',
+        core_rate_line: 'Better track record, higher level. A transparent hourly rate structure.',
         core_pay_label: 'Escrow & Support',
         core_pay_line: 'Your money waits safely in-app until you say "all good."',
         core_cta: 'See details',
         pillar_prev: 'Previous',
         pillar_next: 'Next',
         vet_hero_lead: 'We never approve partners from online photo uploads alone. Every original document is checked in person by our local team in Tangerang.',
-        rate_all_in_note: 'Everything included upfront—zero surprise fees at checkout.',
-        rate_est_label: 'Estimated booking total',
+        rate_all_in_note: 'Everything included upfront—final hourly rate is shown clearly before booking.',
+        rate_est_label: 'How booking total is calculated',
         rate_why_title: 'How do partners level up? Only through real track records.',
         rate_f1_t: 'Completed jobs',
         rate_f1_d: 'Levels progress across 10, 25, 50, and 100+ completed on-time bookings.',
         rate_f2_t: 'Verified customer reviews',
         rate_f2_d: 'Only customers who completed a real booking can leave a rating.',
         rate_f3_t: 'Official badge bonus',
-        rate_f3_d: 'Each office-verified badge (KTP / SKCK) adds +Rp3,000/hr transparently.',
+        rate_f3_d: 'Each office-verified badge (KTP / SKCK) adds a transparent hourly rate uplift.',
         vet_s1_t: 'Original KTP',
         vet_s1_d: 'Documents brought in person and matched by our team.',
         vet_s2_t: 'SKCK',
@@ -1973,7 +1986,7 @@
         faq_q1: 'Why do some partners have a green SKCK badge and others a grey one?',
         faq_a1: 'Every partner visits our Tangerang office with their original documents. We check the paperwork and meet them for a face-to-face interview. The green badge only lights up when everything checks out; grey means not checked yet. We show it exactly as it is, no polish.',
         faq_q2: 'How are hourly rates and the Level 1–5 system calculated?',
-        faq_a2: 'The base rate follows Level 1–5 (Rp30,000–Rp50,000/hr) and grows with experience and reviews. Each verified badge, KTP or SKCK, adds Rp3,000/hr. The rate you see already includes everything.',
+        faq_a2: 'Our hourly rate follows a transparent Level 1–5 structure that scales fairly with experience and customer reviews. Verified badges (KTP and SKCK) also add a clear hourly uplift. The exact all-in hourly rate is shown upfront in the app before you book.',
         faq_q3: 'When is my payment passed on to the partner?',
         faq_a3: 'Once you pay in the app, Serbisa holds the funds safely (escrow). They are released to the partner only after the job is done and you tap confirm.',
         faq_q4: 'What if I need to cancel or need urgent help?',
@@ -1984,10 +1997,10 @@
         nav_trust: 'Safety',
         nav_cta: 'Get the App',
         hero_h1_prefix: 'When you need <span class="hl-muted">someone trusted,</span>',
-        hero_orb_prompt: 'Pick a service to see rates',
+        hero_orb_prompt: 'Pick a service to explore',
         hero_h1_brand: 'Serbisa!',
         hero_sub: 'Days feel lighter when you have someone you can count on. Hand off the chores and take back your time.',
-        hero_footnote: 'Serving Tangerang · From Rp30,000/hr with no monthly contract.',
+        hero_footnote: 'Serving Tangerang · Transparent hourly rates with no monthly contract.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'Download on App Store',
@@ -2014,11 +2027,13 @@
         app_left_stats: '4.9 · 84 jobs',
         app_left_verif: 'ID & background verified',
         app_left_rate_label: 'Hourly rate',
+        app_left_rate_val: 'Transparent hourly',
         app_left_review: '“Super thorough, right on time, and easy to talk to.”',
         app_left_reviewer: '— Rina, Gading Serpong',
         app_left_cta: 'Chat & Book',
         app_right_title: 'Booking & Escrow',
         app_right_escrow_label: 'Escrow Protected',
+        app_right_escrow_status: '100% Protected',
         app_right_escrow_sub: 'Housekeeping · 3 hrs · Sari Dewi',
         app_right_escrow_note: 'Payment released only once the job is done',
         app_right_msg1: 'Hi! I am on my way to your place now.',
@@ -2030,20 +2045,31 @@
         service_cta_row: 'Browse partners in app →',
         trust1_h2: 'Know who’s coming<br class="hidden sm:inline" /> <span class="hl-muted">before they knock.</span>',
         trust1_body: 'Check their profile, spot the ID & SKCK badges, and book only when it clicks.',
-        trust1_example_note: '*Partner names and hourly rates shown are examples and may differ from actual listings.',
+        trust1_example_note: '*Partner profiles shown are illustrative examples of in-app listings.',
         waving_sebi_note: 'Still unsure? Say hi in chat first.',
         trust2_h2: 'Better track record, higher level.',
-        trust2_body: 'Starting at Rp30k/hr—rates grow fairly with reviews and verified badges.',
+        trust2_body: 'A transparent hourly rate structure—rates grow fairly with reviews and verified badges.',
         level_picker_label: 'Pick a Level',
-        badge_bonus_label: 'Add Verified Badges (+Rp3,000)',
-        ktp_bonus_pill: 'ID / KTP (+Rp3,000)',
-        skck_bonus_pill: 'SKCK (+Rp3,000)',
-        calc_total_label: 'Hourly Rate',
+        level_meter_min: 'Lv.1 · Base tier',
+        level_meter_max: 'Lv.5 · Top tier',
+        badge_bonus_label: 'Verified Badge Uplift',
+        ktp_bonus_pill: 'ID / KTP Verified',
+        skck_bonus_pill: 'SKCK Verified',
+        calc_total_label: 'Hourly Rate Structure',
         'calc-badge-label': 'Badge Bonus',
+        calc_tier_prefix: 'Tier',
+        calc_badge_active_fmt: '+{n} active badge(s)',
+        calc_badge_none: 'None selected',
+        calc_formula_with_badges: 'Lv.{lvl} Base + {n} Badge Uplift',
+        calc_formula_base_only: 'Lv.{lvl} Base Rate',
+        calc_est_rate_lbl: 'Hourly rate',
+        calc_est_rate_val: 'Transparent per level',
+        calc_est_formula_lbl: 'Booking total',
+        calc_est_formula_val: 'Rate × booked hours',
         trust3_h2: 'Your money waits until you say "all good."',
         trust3_sub: 'Pay right in the app—we hold it safely until the job’s done and you tap confirm.',
         escrow_meta: 'Escrow Preview · BSD',
-        escrow_order: '3 hrs Housekeeping · Rp 108,000',
+        escrow_order: 'Sample Booking · 3 hrs Housekeeping',
         esc_s0: 'Held Safely',
         esc_s1: 'Job in Progress',
         esc_s2: 'Tap Confirm',
@@ -2079,7 +2105,7 @@
         dl_desc: 'Explore verified partner profiles, translated reviews, and transparent hourly rates in Tangerang.',
         mitra_m_kicker: 'Tangerang Partner Onboarding',
         mitra_m_title: 'In-Office Verification Flow',
-        mitra_m_desc: 'Verified partners earn green trust badges on their profile plus <strong class="text-cocoa tabular">+Rp 3,000/hr</strong> per badge.',
+        mitra_m_desc: 'Verified partners earn green trust badges on their profile along with a transparent hourly rate uplift per badge.',
         mitra_m_s1: '• Download Serbisa and complete your skills profile and payout account.',
         mitra_m_s2: '• Visit Jl. Imam Bonjol H No.69, Panunggangan Barat, Tangerang with your original KTP & SKCK.',
         mitra_m_s3: '• Complete a short face-to-face interview with our local operations team.',
@@ -2120,7 +2146,7 @@
       },
       ko: {
         nav_services: '서비스',
-        manifesto_text: '모든 파트너는 <span class="text-fresh">땅그랑 오피스 대면 검증</span>, 시급은 <span class="text-fresh">Rp30k부터 투명하게</span>, 결제금은 <span class="text-fresh">에스크로로 안전하게</span> 지켜드려요.',
+        manifesto_text: '모든 파트너는 <span class="text-fresh">땅그랑 오피스 대면 검증</span>, 시급은 <span class="text-fresh">투명한 시간당 요금 체계</span>, 결제금은 <span class="text-fresh">에스크로로 안전하게</span> 지켜드려요.',
         svc_h2: '오늘 필요한 도움,<br class="hidden sm:inline" /> <span class="hl-muted">여기서 바로.</span>',
         svc_sub: '집안일부터 소중한 가족 돌봄까지—월 계약 없이 필요할 때 시간제로 편하게 맡겨보세요.',
         svc_filter_all: '전체',
@@ -2128,26 +2154,26 @@
         svc_filter_care: '가족 돌봄',
         svc_modal_cta: '앱에서 파트너 보기',
         core_h2: '선택부터 마무리까지,<br class="hidden sm:inline" /> <span class="hl-muted">모든 단계를 안전하게.</span>',
-        core_sub: '각 단계를 누르면 오피스 검증 절차, 레벨별 시급 계산기, 에스크로 흐름을 자세히 볼 수 있어요.',
+        core_sub: '각 단계를 누르면 오피스 검증 절차, 레벨별 시급 구조, 에스크로 흐름을 자세히 볼 수 있어요.',
         core_vet_label: '꼼꼼한 검증',
         core_vet_line: '사무실 직접 방문, 대면 면접, 원본 서류까지 꼼꼼히 확인해요.',
         core_rate_label: '투명한 시급',
-        core_rate_line: '경험이 쌓일수록 레벨 업. 시간당 Rp30k부터.',
+        core_rate_line: '경험이 쌓일수록 레벨 업. 투명한 시간당 요금 체계.',
         core_pay_label: '안심 결제 & 지원',
         core_pay_line: '일이 끝나고 "오케이" 할 때까지, 결제금은 앱에서 안전하게.',
         core_cta: '자세히 보기',
         pillar_prev: '이전',
         pillar_next: '다음',
         vet_hero_lead: '온라인 사진 제출만으로는 파트너를 승인하지 않아요. 모든 원본 서류는 땅그랑 현지 팀이 직접 만나 대조합니다.',
-        rate_all_in_note: '추가 숨은 비용 없이 화면 그대로 투명하게 계산돼요.',
-        rate_est_label: '예상 예약 금액',
+        rate_all_in_note: '추가 숨은 비용 없이 예약 전 앱에서 최종 시급이 투명하게 표시돼요.',
+        rate_est_label: '총 결제 금액 계산 방식',
         rate_why_title: '레벨은 어떻게 오르나요? 오직 실제 활동 기록으로 결정돼요.',
         rate_f1_t: '완료한 예약 건수',
         rate_f1_d: '10건, 25건, 50건, 100건 이상 시간 엄수 완료 실적에 따라 단계별로 올라가요.',
         rate_f2_t: '실제 이용 고객 후기',
         rate_f2_d: '예약을 실제로 완료한 고객만 평점과 후기를 남길 수 있어요.',
         rate_f3_t: '공식 인증 배지 보너스',
-        rate_f3_d: '오피스에서 확인된 배지(KTP / SKCK)마다 시간당 +Rp3,000이 투명하게 더해져요.',
+        rate_f3_d: '오피스에서 확인된 배지(KTP / SKCK)마다 시간당 요금이 투명하게 가산돼요.',
         vet_s1_t: 'KTP 원본',
         vet_s1_d: '서류를 직접 가져와 팀이 대조해요.',
         vet_s2_t: 'SKCK',
@@ -2165,7 +2191,7 @@
         faq_q1: 'SKCK 배지가 초록인 파트너와 회색인 파트너는 왜 다른가요?',
         faq_a1: '모든 파트너는 원본 서류를 들고 땅그랑 사무실을 직접 방문해요. 저희가 서류를 확인하고 대면 면접까지 진행하죠. 모든 확인이 끝나야 초록 배지가 켜지고, 회색은 아직 확인 전이라는 뜻이에요. 꾸밈없이 있는 그대로 보여드려요.',
         faq_q2: '시급과 레벨 1~5 제도는 어떻게 계산되나요?',
-        faq_a2: '기본 시급은 레벨 1~5(Rp30,000~Rp50,000/시간)를 따르며 경력과 후기에 따라 올라가요. KTP 또는 SKCK 인증 배지 하나당 시간당 Rp3,000이 더해져요. 화면에 보이는 시급이 최종 금액이에요.',
+        faq_a2: '시간당 요금은 경력과 실제 고객 후기에 따라 단계적으로 오르는 투명한 레벨 1~5 체계를 따릅니다. KTP 또는 SKCK 인증 배지에 따른 가산분도 명확하게 반영되며, 예약 전 앱에서 최종 시급을 투명하게 확인할 수 있어요.',
         faq_q3: '결제금은 언제 파트너에게 전달되나요?',
         faq_a3: '앱에서 결제하면 세르비사가 금액을 안전하게 보관해요(에스크로). 일이 끝나고 확인을 누른 뒤에야 파트너에게 전달돼요.',
         faq_q4: '취소가 필요하거나 급하게 도움이 필요하면 어떻게 하나요?',
@@ -2176,10 +2202,10 @@
         nav_trust: '안전',
         nav_cta: '앱 다운로드',
         hero_h1_prefix: '믿을 만한 도움이 <span class="hl-muted">필요할 때,</span>',
-        hero_orb_prompt: '서비스를 눌러 요금을 확인해요',
+        hero_orb_prompt: '서비스를 눌러 자세히 보기',
         hero_h1_brand: 'Serbisa!',
         hero_sub: '좋은 하루는 좋은 선택부터 시작됩니다. 바쁜 일상의 일부를 맡기고, 온전히 나를 위한 시간을 누려보세요.',
-        hero_footnote: '땅그랑 지역 운영 · 월 계약 없이 시간당 Rp30,000부터.',
+        hero_footnote: '땅그랑 지역 운영 · 월 계약 없는 투명한 시간제 요금.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'App Store 다운로드',
@@ -2206,11 +2232,13 @@
         app_left_stats: '4.9 · 완료 84건',
         app_left_verif: '신분증·범죄경력 검증 완료',
         app_left_rate_label: '시간당 요금',
+        app_left_rate_val: '투명한 시간제',
         app_left_review: '“꼼꼼하게 정리해 주시고 시간 약속도 정확했어요.”',
         app_left_reviewer: '— Rina, 가딩 세르퐁',
         app_left_cta: '채팅 및 예약',
         app_right_title: '예약 및 에스크로',
         app_right_escrow_label: '에스크로 안전 보관',
+        app_right_escrow_status: '100% 안전 보관',
         app_right_escrow_sub: '가사 도우미 · 3시간 · Sari Dewi',
         app_right_escrow_note: '작업 완료 확인 후 파트너에게 정산됩니다',
         app_right_msg1: '안녕하세요, 지금 출발해서 이동 중입니다.',
@@ -2222,20 +2250,31 @@
         service_cta_row: '앱에서 파트너 보기 →',
         trust1_h2: '누가 오는지 먼저 보고,<br class="hidden sm:inline" /> <span class="hl-muted">마음 놓일 때 문 여세요.</span>',
         trust1_body: '프로필과 KTP·SKCK 인증 배지를 확인하고, 딱 맞을 때 예약하세요.',
-        trust1_example_note: '*표시된 파트너 이름과 시간당 요금은 예시이며 실제와 다를 수 있습니다.',
+        trust1_example_note: '*표시된 파트너 프로필은 앱 내 화면 예시입니다.',
         waving_sebi_note: '아직 망설여지나요? 예약 전에 채팅으로 먼저 인사해 보세요.',
         trust2_h2: '경험이 쌓일수록, 레벨도 쑥쑥.',
-        trust2_body: '시간당 Rp30k부터—후기와 인증 배지에 따라 투명하게 올라가요.',
+        trust2_body: '투명한 시간당 요금 체계—경험과 인증 배지에 따라 공정하게 올라가요.',
         level_picker_label: '레벨 선택',
-        badge_bonus_label: '인증 배지 추가 (+Rp3,000)',
-        ktp_bonus_pill: 'KTP (+Rp3,000)',
-        skck_bonus_pill: 'SKCK (+Rp3,000)',
-        calc_total_label: '시간당 요금',
+        level_meter_min: 'Lv.1 · 기본 단계',
+        level_meter_max: 'Lv.5 · 최상위 단계',
+        badge_bonus_label: '인증 배지 가산',
+        ktp_bonus_pill: 'KTP 인증 완료',
+        skck_bonus_pill: 'SKCK 인증 완료',
+        calc_total_label: '시간당 요금 구조',
         'calc-badge-label': '배지 보너스',
+        calc_tier_prefix: '단계',
+        calc_badge_active_fmt: '인증 배지 +{n}개',
+        calc_badge_none: '미선택',
+        calc_formula_with_badges: '레벨 {lvl} 기본 + 배지 {n}개',
+        calc_formula_base_only: '레벨 {lvl} 기본 요금',
+        calc_est_rate_lbl: '시간당 요금',
+        calc_est_rate_val: '레벨별 투명 책정',
+        calc_est_formula_lbl: '총 예약 금액',
+        calc_est_formula_val: '시급 × 예약 시간',
         trust3_h2: '결제금은 안전하게 대기 중, "오케이" 하면 정산돼요.',
         trust3_sub: '앱에서 간편하게 결제하세요. 일이 다 끝나고 확인을 누를 때까지 안전하게 지켜드려요.',
         escrow_meta: '에스크로 미리보기 · BSD',
-        escrow_order: '집안일 3시간 · Rp 108,000',
+        escrow_order: '예약 예시 · 집안일 3시간',
         esc_s0: '안전 보관',
         esc_s1: '작업 진행',
         esc_s2: '오케이 확인',
@@ -2271,7 +2310,7 @@
         dl_desc: '땅그랑 지역의 인증 파트너 프로필, 번역된 실제 후기, 투명한 시간당 요금을 앱에서 확인해 보세요.',
         mitra_m_kicker: '땅그랑 파트너 등록',
         mitra_m_title: '땅그랑 오피스 대면 인증 절차',
-        mitra_m_desc: '인증을 통과한 파트너는 프로필에 초록색 인증 뱃지가 켜지며 뱃지당 <strong class="text-cocoa tabular">+Rp 3,000/시간</strong>이 추가됩니다.',
+        mitra_m_desc: '인증을 통과한 파트너는 프로필에 초록색 인증 배지가 켜지며, 배지별 투명한 시간당 가산 요금이 적용됩니다.',
         mitra_m_s1: '• 세르비사 앱을 설치하고 활동 분야와 정산 계좌를 등록합니다.',
         mitra_m_s2: '• 원본 KTP와 SKCK(보유 시)를 지참해 땅그랑 오피스에 방문합니다.',
         mitra_m_s3: '• 운영팀과 간단한 대면 면접을 진행합니다.',
@@ -2321,7 +2360,7 @@
           key: 'art',
           img: './assets/clean/card-housekeeping.png',
           bg: '#E4F2FE',
-          rate: { id: 'Mulai Rp 30.000/jam', en: 'From Rp 30,000/hr', ko: 'Rp 30,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'ART Per Jam', en: 'Hourly Housekeeping', ko: '집안일 (시간제 가사)' },
           short: {
             id: 'Bersih-bersih rutin, cuci piring, setrika, dan merapikan rumah tanpa kontrak bulanan.',
@@ -2338,7 +2377,7 @@
           key: 'driver',
           img: './assets/clean/card-driver.png',
           bg: '#E7F8E7',
-          rate: { id: 'Mulai Rp 45.000/jam', en: 'From Rp 45,000/hr', ko: 'Rp 45,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'Sopir Per Jam', en: 'Hourly Driver', ko: '시간제 드라이버' },
           short: {
             id: 'Antar-jemput bandara, rapat seharian, atau perjalanan keluarga pakai mobilmu sendiri.',
@@ -2355,7 +2394,7 @@
           key: 'errand',
           img: './assets/clean/card-errand.png',
           bg: '#FEF1DE',
-          rate: { id: 'Mulai Rp 30.000/jam', en: 'From Rp 30,000/hr', ko: 'Rp 30,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'Jasa & Titip Belanjaan', en: 'Errands & Personal Tasks', ko: '심부름 · 생활 대행' },
           short: {
             id: 'Titip belanja pasar/supermarket, antre dokumen, atau antar barang penting.',
@@ -2372,7 +2411,7 @@
           key: 'pet',
           img: './assets/clean/card-pet.png',
           bg: '#F3EAFE',
-          rate: { id: 'Mulai Rp 35.000/jam', en: 'From Rp 35,000/hr', ko: 'Rp 35,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'Jaga Peliharaan', en: 'Pet Care & Walking', ko: '펫시팅' },
           short: {
             id: 'Ajak jalan, beri makan, dan temani anabul saat kamu sedang sibuk.',
@@ -2391,7 +2430,7 @@
           key: 'child',
           img: './assets/clean/card-childcare.png',
           bg: '#FEDFE6',
-          rate: { id: 'Mulai Rp 40.000/jam', en: 'From Rp 40,000/hr', ko: 'Rp 40,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'Asuh Anak', en: 'Childcare', ko: '아이돌봄' },
           short: {
             id: 'Temani bermain dan menjaga si kecil per jam saat kamu butuh fokus atau ada urusan.',
@@ -2408,7 +2447,7 @@
           key: 'elderly',
           img: './assets/clean/card-elder.png',
           bg: '#FEF4DD',
-          rate: { id: 'Mulai Rp 45.000/jam', en: 'From Rp 45,000/hr', ko: 'Rp 45,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'Rawat Lansia', en: 'Elder Care', ko: '노인돌봄' },
           short: {
             id: 'Temani aktivitas harian, makan, dan antar kontrol dengan penuh kesabaran.',
@@ -2425,7 +2464,7 @@
           key: 'recovery',
           img: './assets/clean/card-recovery.png',
           bg: '#FEE4CC',
-          rate: { id: 'Mulai Rp 50.000/jam', en: 'From Rp 50,000/hr', ko: 'Rp 50,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'Pemulihan', en: 'Recovery Care', ko: '회복 돌봄' },
           short: {
             id: 'Bantuan makan, kebersihan diri, dan pendampingan tenang masa pemulihan.',
@@ -2442,7 +2481,7 @@
           key: 'disability',
           img: './assets/clean/card-disability.png',
           bg: '#D4F3EC',
-          rate: { id: 'Mulai Rp 50.000/jam', en: 'From Rp 50,000/hr', ko: 'Rp 50,000/시간~' },
+          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
           name: { id: 'Pendampingan Disabilitas', en: 'Disability Care', ko: '장애인 돌봄' },
           short: {
             id: 'Bantuan mobilitas, makan, dan kebersihan harian secara aman dan penuh hormat.',
@@ -2472,7 +2511,7 @@
         area: 'BSD & Gading Serpong',
         rating: '4.8',
         jobs: 18,
-        rate: { id: 'Rp 36.000/jam', en: 'Rp 36,000/hr', ko: 'Rp 36,000/시간' },
+        rate: { id: 'Tarif per jam · Lv.2', en: 'Hourly rate · Lv.2', ko: '시간당 요금 · Lv.2' },
         role: { id: 'ART Per Jam · Bersih-bersih & Setrika', en: 'Housekeeping · Cleaning & Ironing', ko: '집안일 · 청소 & 다림질' },
         ktpVerified: true,
         skckVerified: false,
@@ -2532,7 +2571,7 @@
         area: 'Alam Sutera & Karawaci',
         rating: '4.9',
         jobs: 64,
-        rate: { id: 'Rp 46.000/jam', en: 'Rp 46,000/hr', ko: 'Rp 46,000/시간' },
+        rate: { id: 'Tarif per jam · Lv.4', en: 'Hourly rate · Lv.4', ko: '시간당 요금 · Lv.4' },
         role: { id: 'Asuh Anak, Rawat Lansia & ART', en: 'Childcare, Elder Care & Housekeeping', ko: '아이돌봄 · 노인돌봄 & 집안일' },
         ktpVerified: true,
         skckVerified: true,
@@ -2585,23 +2624,21 @@
     };
 
     // ------------------------------------------------------------------
-    // 4. LEVEL 1–5 TRANSPARENT RATE DATA (FROM PPT)
+    // 4. LEVEL 1–5 TRANSPARENT RATE STRUCTURE DATA
     // ------------------------------------------------------------------
     const levelsData = [
       {
         level: 1,
-        base: 30000,
-        shortRate: { id: 'Rp30rb', en: 'Rp30k', ko: 'Rp30k' },
+        shortTier: { id: 'Dasar', en: 'Entry', ko: '기본' },
         desc: {
-          id: 'Mitra baru · Dasar Rp30rb',
-          en: 'New partner · Rp30k base',
-          ko: '신규 파트너 · 기본 Rp30k'
+          id: 'Mitra baru terverifikasi · Tarif dasar',
+          en: 'New verified partner · Base hourly tier',
+          ko: '신규 인증 파트너 · 기본 시급 단계'
         }
       },
       {
         level: 2,
-        base: 33000,
-        shortRate: { id: 'Rp33rb', en: 'Rp33k', ko: 'Rp33k' },
+        shortTier: { id: 'Tekun', en: 'Steady', ko: '성실' },
         desc: {
           id: '10+ pesanan · Rating stabil',
           en: '10+ jobs · Steady ratings',
@@ -2610,8 +2647,7 @@
       },
       {
         level: 3,
-        base: 35000,
-        shortRate: { id: 'Rp35rb', en: 'Rp35k', ko: 'Rp35k' },
+        shortTier: { id: 'Teruji', en: 'Proven', ko: '우수' },
         desc: {
           id: '25+ pesanan · Tepat waktu',
           en: '25+ jobs · Great punctuality',
@@ -2620,8 +2656,7 @@
       },
       {
         level: 4,
-        base: 40000,
-        shortRate: { id: 'Rp40rb', en: 'Rp40k', ko: 'Rp40k' },
+        shortTier: { id: 'Andal', en: 'Trusted', ko: '베테랑' },
         desc: {
           id: '50+ pesanan · Favorit keluarga',
           en: '50+ jobs · Family favorite',
@@ -2630,8 +2665,7 @@
       },
       {
         level: 5,
-        base: 50000,
-        shortRate: { id: 'Rp50rb', en: 'Rp50k', ko: 'Rp50k' },
+        shortTier: { id: 'Utama', en: 'Top Pro', ko: '최상위' },
         desc: {
           id: '100+ pesanan · Rating puncak',
           en: '100+ jobs · Top-rated pro',
@@ -2659,7 +2693,7 @@
           en: 'Cancel >24h ahead for a 100% refund.',
           ko: '24시간 전 취소 시 100% 환불돼요.'
         },
-        pos: { id: 'Di Escrow · Rp 108.000', en: 'In Escrow · Rp 108,000', ko: '에스크로 보관 · Rp 108,000' }
+        pos: { id: 'Di Escrow · Dana Aman', en: 'In Escrow · Funds Locked', ko: '에스크로 보관 · 안전 잠금' }
       },
       {
         width: 50,
@@ -2676,7 +2710,7 @@
           en: 'Funds stay locked while work is underway.',
           ko: '작업 중에도 결제금은 안전하게 잠겨 있어요.'
         },
-        pos: { id: 'Masih Dijaga · Rp 108.000', en: 'Still Locked · Rp 108,000', ko: '보관 유지 · Rp 108,000' }
+        pos: { id: 'Masih Dijaga di Escrow', en: 'Still Locked in Escrow', ko: '에스크로 보관 유지 중' }
       },
       {
         width: 75,
@@ -2693,7 +2727,7 @@
           en: 'Payout unlocks only when you’re happy.',
           ko: '만족하고 승인해야 정산이 열려요.'
         },
-        pos: { id: 'Siap Cair · Rp 108.000', en: 'Ready · Rp 108,000', ko: '정산 승인 · Rp 108,000' }
+        pos: { id: 'Siap Cair ke Mitra', en: 'Ready to Release', ko: '정산 승인 완료' }
       },
       {
         width: 100,
@@ -2710,15 +2744,9 @@
           en: 'Zero cash hassle—just leave a quick review.',
           ko: '현금 걱정 끝, 가볍게 후기만 남겨주세요.'
         },
-        pos: { id: 'Cair · Rp 108.000', en: 'Paid Out · Rp 108,000', ko: '정산 완료 · Rp 108,000' }
+        pos: { id: 'Cair Penuh ke Mitra', en: 'Paid Out to Partner', ko: '파트너 정산 완료' }
       }
     ];
-
-    // Helper: Format Rupiah cleanly per language
-    function formatRupiah(amount) {
-      const sep = currentLang === 'id' ? '.' : ',';
-      return 'Rp ' + amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, sep);
-    }
 
     // ------------------------------------------------------------------
     // RENDER & INTERACTION HANDLERS
@@ -3145,7 +3173,7 @@
       {
         badge: { id: 'Terkunci Aman', en: 'Safely Locked', ko: '안전 보관 중' },
         badgeClass: 'bg-mint text-freshDeep',
-        line1: { id: 'Pembayaran Rp 108.000 diterima', en: 'Rp 108,000 payment secured', ko: 'Rp 108,000 결제금 보관 완료' },
+        line1: { id: 'Pembayaran diterima & dikunci di escrow', en: 'Payment secured safely in escrow', ko: '결제금이 에스크로에 안전 보관됨' },
         line2: { id: 'Mitra belum menerima dana sebelum selesai.', en: 'Partner cannot withdraw until work finishes.', ko: '작업 완료 전까지 파트너에게 지급되지 않아요.' },
         cta: { id: 'Lanjut ke Mitra Kerja', en: 'Next: Partner On-Site', ko: '다음: 파트너 작업 중' },
         icon: 'next',
@@ -3173,7 +3201,7 @@
       {
         badge: { id: 'Selesai & Cair', en: 'Released', ko: '정산 완료' },
         badgeClass: 'bg-fresh text-white',
-        line1: { id: 'Rp 108.000 diteruskan ke mitra', en: 'Rp 108,000 sent to partner', ko: '파트너에게 Rp 108,000 정산 완료' },
+        line1: { id: 'Dana pesanan diteruskan ke mitra', en: 'Booking payment sent to partner', ko: '파트너에게 결제금 정산 완료' },
         line2: { id: 'Terima kasih! Sekarang kamu bisa tulis ulasan asli.', en: 'All set! You can now leave a verified review.', ko: '고생하셨어요! 이제 실제 후기를 남길 수 있어요.' },
         cta: { id: 'Ulangi Simulasi', en: 'Replay Simulation', ko: '시뮬레이션 다시 보기' },
         icon: 'replay',
@@ -3292,10 +3320,10 @@
           <button
             type="button"
             onclick="selectLevel(${item.level})"
-            class="py-2.5 px-1.5 rounded-xl border text-center tabular transition-colors flex flex-col items-center justify-center ${isSelected ? 'bg-cocoa text-milk border-cocoa shadow-warmSm' : 'bg-surface text-cocoaMuted border-hairline hover:text-cocoa hover:border-cocoa/30'}"
+            class="py-2.5 px-1.5 rounded-xl border text-center transition-colors flex flex-col items-center justify-center ${isSelected ? 'bg-cocoa text-milk border-cocoa shadow-warmSm' : 'bg-surface text-cocoaMuted border-hairline hover:text-cocoa hover:border-cocoa/30'}"
           >
             <span class="text-xs sm:text-sm font-extrabold">Lv.${item.level}</span>
-            <span class="text-[10px] sm:text-[11px] font-semibold mt-0.5 ${isSelected ? 'text-mint' : 'text-cocoaMuted'}">${item.shortRate[currentLang]}</span>
+            <span class="text-[10px] sm:text-[11px] font-semibold mt-0.5 ${isSelected ? 'text-mint' : 'text-cocoaMuted'}">${item.shortTier[currentLang]}</span>
           </button>
         `;
       }).join('');
@@ -3321,26 +3349,35 @@
           : 'inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-hairline bg-surface hover:bg-oat cursor-pointer select-none transition-colors';
       }
 
+      const t = i18n[currentLang];
       const activeData = levelsData.find(x => x.level === selectedLevel) || levelsData[1];
       const badgeCount = (ktpEl && ktpEl.checked ? 1 : 0) + (skckEl && skckEl.checked ? 1 : 0);
-      const bonus = badgeCount * 3000;
-      const total = activeData.base + bonus;
-      const unitSuffix = currentLang === 'ko' ? '/시간' : (currentLang === 'en' ? '/hr' : '/jam');
-      const hrUnit = currentLang === 'ko' ? '시간' : (currentLang === 'en' ? 'hrs' : 'jam');
 
       if (descEl) descEl.textContent = activeData.desc[currentLang];
-      if (totalEl) totalEl.textContent = `${formatRupiah(total)}${unitSuffix}`;
-      if (baseLbl) baseLbl.textContent = `${i18n[currentLang].level_base_prefix} ${activeData.level}`;
-      if (baseVal) baseVal.textContent = formatRupiah(activeData.base);
-      if (badgeVal) badgeVal.textContent = `+${formatRupiah(bonus)}`;
+      if (totalEl) {
+        totalEl.textContent = badgeCount > 0
+          ? t.calc_formula_with_badges.replace('{lvl}', activeData.level).replace('{n}', badgeCount)
+          : t.calc_formula_base_only.replace('{lvl}', activeData.level);
+      }
+      if (baseLbl) baseLbl.textContent = `${t.level_base_prefix} ${activeData.level}`;
+      if (baseVal) baseVal.textContent = `${activeData.shortTier[currentLang]} (${activeData.level}/5)`;
+      if (badgeVal) {
+        badgeVal.textContent = badgeCount > 0
+          ? t.calc_badge_active_fmt.replace('{n}', badgeCount)
+          : t.calc_badge_none;
+      }
 
       if (estEl) {
-        estEl.innerHTML = [2, 3].map((hrs, idx) => `
-          <div class="flex-1 ${idx > 0 ? 'border-l border-hairline pl-4' : ''}">
-            <p class="text-xs font-semibold text-cocoaMuted">${hrs} ${hrUnit}</p>
-            <p class="text-sm sm:text-base font-extrabold text-cocoa tabular mt-0.5">${formatRupiah(total * hrs)}</p>
+        estEl.innerHTML = `
+          <div class="flex-1">
+            <p class="text-xs font-semibold text-cocoaMuted">${t.calc_est_rate_lbl}</p>
+            <p class="text-xs sm:text-sm font-extrabold text-cocoa mt-0.5">${t.calc_est_rate_val}</p>
           </div>
-        `).join('');
+          <div class="flex-1 border-l border-hairline pl-4">
+            <p class="text-xs font-semibold text-cocoaMuted">${t.calc_est_formula_lbl}</p>
+            <p class="text-xs sm:text-sm font-extrabold text-cocoa mt-0.5">${t.calc_est_formula_val}</p>
+          </div>
+        `;
       }
     }
 
