@@ -422,7 +422,7 @@
     <!-- 1. HERO: PILIHAN A 2-LINE LOCKUP + WIDE FREE-SPIRITED CONSTELLATION -->
     <!-- ================================================================== -->
     <section id="hero" class="relative overflow-x-clip pt-0 pb-8 sm:pb-10 lg:pb-12 px-2.5 sm:px-3.5 lg:px-4 bg-milk">
-      <div id="hero-stage" class="relative w-full rounded-b-[28px] sm:rounded-b-[36px] lg:rounded-b-[44px] overflow-hidden" style="background: linear-gradient(180deg, #FFFDF9 0%, #FBF7EE 36%, #F2EBDC 100%);">
+      <div id="hero-stage" class="relative w-full rounded-b-[28px] sm:rounded-b-[36px] lg:rounded-b-[44px] overflow-hidden" style="background: linear-gradient(180deg, #FFFDF9 0%, #FFFDF9 26%, #FDFBF5 64%, #F8F5ED 100%);">
         <!-- Wide Free-Spirited Desktop Bubble Canvas spreading horizontally across the full Left & Right wings -->
         <div id="hero-wide-bubbles" class="hidden md:block pointer-events-none absolute inset-x-2 sm:inset-x-4 lg:inset-x-5 inset-y-0 max-w-[1680px] mx-auto z-10">
           <!-- LEFT 4: Balanced horizontal ribbon flanking Sebi -->
@@ -460,7 +460,7 @@
           </button>
         </div>
 
-        <div class="relative z-20 pointer-events-none max-w-[1180px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 sm:pt-10 sm:pb-14 lg:pt-11 lg:pb-16">
+        <div class="relative z-20 pointer-events-none max-w-[1180px] mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-12 sm:pt-20 sm:pb-14 lg:pt-24 lg:pb-16">
         <!-- Centered 2-Line Headline & Subcopy -->
         <div id="hero-intro-top" class="pointer-events-auto relative z-20 md:w-fit max-w-3xl mx-auto flex flex-col items-center text-center">
           <h1>
@@ -542,15 +542,15 @@
         <!-- Primary Store Buttons & Footnote -->
         <div id="hero-intro-bottom" class="pointer-events-auto relative z-20 mt-8 sm:mt-10 md:w-fit mx-auto flex flex-col items-center text-center">
           <div class="flex flex-wrap items-center justify-center gap-3 w-full sm:w-auto">
-            <button type="button" onclick="openDownloadModal('ios')" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
+            <a href="https://apps.apple.com/kr/app/serbisa/id6807227815" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
               <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
               <span data-i18n="btn_appstore">App Store</span>
-            </button>
+            </a>
 
-            <button type="button" onclick="openDownloadModal('android')" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
+            <a href="https://play.google.com/store/apps/details?id=com.bigbandent.serbisa" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
               <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.98 1.98 0 0 1-.61-1.436V3.25c0-.56.23-.1.609-1.436zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
               <span data-i18n="btn_playstore">Google Play</span>
-            </button>
+            </a>
           </div>
 
           <p data-i18n="hero_footnote" class="mt-4 text-[13px] text-cocoaMuted/90 leading-relaxed">
@@ -1153,14 +1153,14 @@
 
         <!-- Centered Green Store CTAs -->
         <div data-reveal style="--reveal-delay: 100ms;" class="mt-8 sm:mt-10 flex flex-wrap items-center justify-center gap-3">
-          <button type="button" onclick="openDownloadModal('ios')" class="inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
+          <a href="https://apps.apple.com/kr/app/serbisa/id6807227815" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
             <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
             <span data-i18n="btn_appstore">App Store</span>
-          </button>
-          <button type="button" onclick="openDownloadModal('android')" class="inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.bigbandent.serbisa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
             <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.98 1.98 0 0 1-.61-1.436V3.25c0-.56.23-.1.609-1.436zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
             <span data-i18n="btn_playstore">Google Play</span>
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -1592,10 +1592,10 @@
         Lihat profil mitra terverifikasi, ulasan asli, dan tarif per jam yang transparan di Tangerang lewat aplikasi Serbisa.
       </p>
       <div class="mt-6 space-y-2.5">
-        <a href="https://apps.apple.com" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center bg-fresh hover:bg-freshHover text-white text-sm font-bold py-3.5 px-5 rounded-full transition-colors">
+        <a href="https://apps.apple.com/kr/app/serbisa/id6807227815" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center bg-fresh hover:bg-freshHover text-white text-sm font-bold py-3.5 px-5 rounded-full transition-colors">
           <span data-i18n="btn_appstore_full">Unduh di App Store</span>
         </a>
-        <a href="https://play.google.com" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center bg-fresh hover:bg-freshHover text-white text-sm font-bold py-3.5 px-5 rounded-full transition-colors">
+        <a href="https://play.google.com/store/apps/details?id=com.bigbandent.serbisa" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center bg-fresh hover:bg-freshHover text-white text-sm font-bold py-3.5 px-5 rounded-full transition-colors">
           <span data-i18n="btn_playstore_full">Unduh di Google Play</span>
         </a>
       </div>
@@ -3680,21 +3680,21 @@
         const buttons = Array.from(container.querySelectorAll('[data-hero-bubble]'));
         const rect = container.getBoundingClientRect();
         const W = rect.width > 0 ? rect.width : 1360;
-        const H = rect.height > 0 ? rect.height : 725;
+        const H = rect.height > 0 ? rect.height : 777;
         const vwPx = window.innerWidth >= 768 ? window.innerWidth : 1440;
         const halfW = W / 2;
 
         // Opsi B: Wide horizontal wing band flanking Sebi (leaves headline open & airy above)
-        const topMinPx = H * 0.355;
-        const bottomMaxPx = H * 0.855;
+        const topMinPx = H * 0.39;
+        const bottomMaxPx = H * 0.87;
         const wingHeight = Math.max(200, bottomMaxPx - topMinPx);
 
         // Curved central corridor half-width (px from vertical centerline) along the horizontal Sebi band
         const innerKnots = [
-          [0.35, Math.min(266, Math.max(244, W * 0.196))], // Beside bottom of 3-line subcopy
-          [0.44, Math.min(186, Math.max(146, W * 0.138))], // Flanking Sebi speech bubble & orb
-          [0.75, Math.min(180, Math.max(144, W * 0.134))], // Widest horizontal room beside Sebi
-          [0.86, Math.min(204, Math.max(182, W * 0.150))], // Gently clearing App Store / Google Play
+          [0.39, Math.min(266, Math.max(244, W * 0.196))], // Beside bottom of 3-line subcopy
+          [0.48, Math.min(186, Math.max(146, W * 0.138))], // Flanking Sebi speech bubble & orb
+          [0.77, Math.min(180, Math.max(144, W * 0.134))], // Widest horizontal room beside Sebi
+          [0.87, Math.min(204, Math.max(182, W * 0.150))], // Gently clearing App Store / Google Play
         ];
         const centerHalfAt = f => {
           if (f <= innerKnots[0][0]) return innerKnots[0][1];
@@ -3712,7 +3712,7 @@
         // Soft organic outer edge margin
         const outerMinAt = f => {
           let pad = Math.max(12, W * 0.012);
-          if (f > 0.78) pad += ((f - 0.78) / 0.08) * Math.min(20, W * 0.015);
+          if (f > 0.80) pad += ((f - 0.80) / 0.07) * Math.min(20, W * 0.015);
           return pad;
         };
 
@@ -3723,7 +3723,7 @@
           let cxMax = Infinity;
           for (let i = 0; i < slices.length; i++) {
             const s = slices[i];
-            const f = Math.max(0.35, Math.min(0.86, (cy + s * r) / H));
+            const f = Math.max(0.39, Math.min(0.87, (cy + s * r) / H));
             const chord = r * Math.sqrt(1 - s * s);
             cxMin = Math.max(cxMin, outerMinAt(f) + chord);
             cxMax = Math.min(cxMax, halfW - centerHalfAt(f) - chord);
@@ -3752,8 +3752,8 @@
         // Sample 2 softly overlapping horizontal rows (Upper + Lower, 2 bubbles each) inside one wing
         const sampleStratifiedWing = (side, pairs) => {
           const matrixDefs = [
-            { zone: 'top', yMinBase: topMinPx, yMaxBase: H * 0.645, specs: pairs.top },
-            { zone: 'bottom', yMinBase: H * 0.560, yMaxBase: bottomMaxPx, specs: pairs.bottom },
+            { zone: 'top', yMinBase: topMinPx, yMaxBase: H * 0.675, specs: pairs.top },
+            { zone: 'bottom', yMinBase: H * 0.590, yMaxBase: bottomMaxPx, specs: pairs.bottom },
           ];
 
           let bestLayout = null;
@@ -3909,7 +3909,7 @@
           btn.style.height = sizeExpr;
 
           const edgePct = Math.max(0.8, ((item.cx - item.r) / W) * 100);
-          const topPct = Math.max(35.0, Math.min(86.0 - (item.d / H) * 100, ((item.cy - item.r) / H) * 100));
+          const topPct = Math.max(38.5, Math.min(87.5 - (item.d / H) * 100, ((item.cy - item.r) / H) * 100));
 
           if (item.side === 'left') {
             btn.style.left = edgePct.toFixed(2) + '%';
