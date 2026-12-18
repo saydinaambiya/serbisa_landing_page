@@ -306,6 +306,16 @@
         0 18px 34px -16px rgba(61, 38, 22, 0.13),
         0 4px 10px -6px rgba(61, 38, 22, 0.04);
     }
+    .living-bubble-soon {
+      opacity: 0.72;
+      filter: saturate(0.72);
+      transition: opacity 260ms ease, filter 260ms ease, box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .living-bubble-soon:hover,
+    .living-bubble-soon:focus-visible {
+      opacity: 1;
+      filter: saturate(1);
+    }
     .living-bubble-bg {
       box-shadow: 0 7px 16px -10px rgba(61, 38, 22, 0.07);
     }
@@ -473,38 +483,38 @@
       <div id="hero-stage" class="relative flex-1 flex flex-col justify-center w-full rounded-b-[28px] sm:rounded-b-[36px] lg:rounded-b-[44px] overflow-hidden" style="background: linear-gradient(180deg, #FFFDF9 0%, #FFFDF9 26%, #FDFBF5 64%, #F8F5ED 100%);">
         <!-- Wide Free-Spirited Desktop Bubble Canvas spreading horizontally across the full Left & Right wings -->
         <div id="hero-wide-bubbles" class="hidden md:block pointer-events-none absolute inset-x-2 sm:inset-x-4 lg:inset-x-5 inset-y-0 max-w-[1680px] mx-auto z-10">
-          <!-- LEFT 4: Balanced horizontal ribbon flanking Sebi -->
-          <button type="button" data-hero-bubble="art" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[16%] top-[41%] living-bubble living-bubble-bg hero-orbit-bubble w-[62px] h-[62px] lg:w-[78px] lg:h-[78px] xl:w-[88px] xl:h-[88px] rounded-full bg-[#E4F2FE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 9px; --rot: 1.8deg; --dur: 10.2s; --delay: -0.7s;">
+          <!-- LEFT WING: Main (Sopir) + 3 Supplementary (Coming Soon) -->
+          <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[2%] top-[44%] living-bubble living-bubble-fg hero-orbit-bubble w-[94px] h-[94px] lg:w-[136px] lg:h-[136px] xl:w-[154px] xl:h-[154px] rounded-full bg-[#E7F8E7] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 8px; --rot: -1.6deg; --dur: 11.4s; --delay: -3.8s;">
+            <img src="./assets/clean/tile-driver.png" alt="Sopir" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="art" data-service-status="soon" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[16%] top-[41%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[60px] h-[60px] lg:w-[74px] lg:h-[74px] xl:w-[84px] xl:h-[84px] rounded-full bg-[#E4F2FE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 9px; --rot: 1.8deg; --dur: 10.2s; --delay: -0.7s;">
             <img src="./assets/clean/tile-housekeeping.png" alt="ART Per Jam" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="elderly" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[2%] top-[44%] living-bubble living-bubble-fg hero-orbit-bubble w-[88px] h-[88px] lg:w-[130px] lg:h-[130px] xl:w-[148px] xl:h-[148px] rounded-full bg-[#FEF4DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 8px; --rot: -1.6deg; --dur: 11.4s; --delay: -3.8s;">
-            <img src="./assets/clean/tile-elder.png" alt="Rawat Lansia" class="living-bubble-img w-full h-full object-cover" loading="eager" />
-          </button>
-
-          <button type="button" data-hero-bubble="child" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[24%] top-[61%] living-bubble hero-orbit-bubble w-[74px] h-[74px] lg:w-[100px] lg:h-[100px] xl:w-[114px] xl:h-[114px] rounded-full bg-[#FEDFE6] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: 1.9deg; --dur: 10.6s; --delay: -2.3s;">
+          <button type="button" data-hero-bubble="child" data-service-status="soon" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[24%] top-[61%] living-bubble living-bubble-soon hero-orbit-bubble w-[68px] h-[68px] lg:w-[90px] lg:h-[90px] xl:w-[102px] xl:h-[102px] rounded-full bg-[#FEDFE6] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: 1.9deg; --dur: 10.6s; --delay: -2.3s;">
             <img src="./assets/clean/tile-childcare.png" alt="Asuh Anak" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="pet" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[11%] top-[67%] living-bubble hero-orbit-bubble w-[72px] h-[72px] lg:w-[96px] lg:h-[96px] xl:w-[108px] xl:h-[108px] rounded-full bg-[#F3EAFE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: -2.0deg; --dur: 9.8s; --delay: -1.5s;">
+          <button type="button" data-hero-bubble="pet" data-service-status="soon" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[11%] top-[67%] living-bubble living-bubble-soon hero-orbit-bubble w-[66px] h-[66px] lg:w-[86px] lg:h-[86px] xl:w-[96px] xl:h-[96px] rounded-full bg-[#F3EAFE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: -2.0deg; --dur: 9.8s; --delay: -1.5s;">
             <img src="./assets/clean/tile-pet.png" alt="Jaga Hewan" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <!-- RIGHT 4: Asymmetrical horizontal ribbon flanking Sebi -->
-          <button type="button" data-hero-bubble="recovery" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[13%] top-[40%] living-bubble hero-orbit-bubble w-[76px] h-[76px] lg:w-[104px] lg:h-[104px] xl:w-[118px] xl:h-[118px] rounded-full bg-[#FEE4CC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: -1.7deg; --dur: 10.8s; --delay: -0.4s;">
+          <!-- RIGHT WING: Main (Jasa) + 3 Supplementary (Coming Soon) -->
+          <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[2%] top-[55%] living-bubble living-bubble-fg hero-orbit-bubble w-[94px] h-[94px] lg:w-[136px] lg:h-[136px] xl:w-[154px] xl:h-[154px] rounded-full bg-[#FEF0DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 9px; --rot: 1.5deg; --dur: 11.8s; --delay: -1.8s;">
+            <img src="./assets/clean/tile-errand.png" alt="Jasa" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="recovery" data-service-status="soon" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[13%] top-[40%] living-bubble living-bubble-soon hero-orbit-bubble w-[68px] h-[68px] lg:w-[90px] lg:h-[90px] xl:w-[102px] xl:h-[102px] rounded-full bg-[#FEE4CC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: -1.7deg; --dur: 10.8s; --delay: -0.4s;">
             <img src="./assets/clean/tile-recovery.png" alt="Pemulihan" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="disability" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[25%] top-[50%] living-bubble living-bubble-bg hero-orbit-bubble w-[60px] h-[60px] lg:w-[76px] lg:h-[76px] xl:w-[86px] xl:h-[86px] rounded-full bg-[#D4F3EC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: 2.0deg; --dur: 9.6s; --delay: -2.9s;">
+          <button type="button" data-hero-bubble="disability" data-service-status="soon" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[25%] top-[50%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[58px] h-[58px] lg:w-[72px] lg:h-[72px] xl:w-[82px] xl:h-[82px] rounded-full bg-[#D4F3EC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: 2.0deg; --dur: 9.6s; --delay: -2.9s;">
             <img src="./assets/clean/tile-disability.png" alt="Disabilitas" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="errand" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[2%] top-[55%] living-bubble living-bubble-fg hero-orbit-bubble w-[88px] h-[88px] lg:w-[126px] lg:h-[126px] xl:w-[144px] xl:h-[144px] rounded-full bg-[#FEF0DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 9px; --rot: 1.5deg; --dur: 11.8s; --delay: -1.8s;">
-            <img src="./assets/clean/tile-errand.png" alt="Jasa &amp; Titip" class="living-bubble-img w-full h-full object-cover" loading="eager" />
-          </button>
-
-          <button type="button" data-hero-bubble="driver" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[17%] top-[67%] living-bubble hero-orbit-bubble w-[72px] h-[72px] lg:w-[96px] lg:h-[96px] xl:w-[108px] xl:h-[108px] rounded-full bg-[#E7F8E7] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 8px; --rot: -1.9deg; --dur: 10.4s; --delay: -3.4s;">
-            <img src="./assets/clean/tile-driver.png" alt="Sopir" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          <button type="button" data-hero-bubble="elderly" data-service-status="soon" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[17%] top-[67%] living-bubble living-bubble-soon hero-orbit-bubble w-[66px] h-[66px] lg:w-[86px] lg:h-[86px] xl:w-[96px] xl:h-[96px] rounded-full bg-[#FEF4DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 8px; --rot: -1.9deg; --dur: 10.4s; --delay: -3.4s;">
+            <img src="./assets/clean/tile-elder.png" alt="Rawat Lansia" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
         </div>
 
@@ -532,7 +542,7 @@
               <!-- Reactive Speech Bubble (Out of horizontal flow so surrounding bubbles never shift) -->
               <div class="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-full mb-3 z-20 flex justify-center w-max max-w-[calc(100vw-2rem)]">
                 <div id="hero-orb-bubble" class="relative bg-surface border border-hairline rounded-2xl px-4 py-1.5 text-xs sm:text-[13px] font-bold text-cocoa shadow-warmSm max-w-full">
-                  <span id="hero-orb-bubble-text" data-i18n="hero_orb_prompt" class="block whitespace-nowrap truncate">Pilih layanan untuk lihat detail</span>
+                  <span id="hero-orb-bubble-text" data-i18n="hero_orb_prompt" class="block whitespace-nowrap truncate">Sopir &amp; Jasa tersedia sekarang</span>
                   <span class="absolute left-1/2 -translate-x-1/2 -bottom-[5px] w-2.5 h-2.5 bg-surface border-r border-b border-hairline rotate-45" aria-hidden="true"></span>
                 </div>
               </div>
@@ -543,40 +553,52 @@
             </div>
           </div>
 
-          <!-- Mobile Interactive 4x2 Living Bubble Grid with Crisp Multi-Lang Captions -->
-          <div class="grid md:hidden grid-cols-4 gap-x-3 gap-y-4 max-w-[320px] mx-auto pt-1">
-            <button type="button" data-hero-bubble="art" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#E4F2FE] overflow-hidden block" style="--dx: 3px; --dy: 6px; --rot: 2.5deg; --dur: 5.2s; --delay: -0.3s;"><img src="./assets/clean/tile-housekeeping.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_housekeeping" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">ART Per Jam</span>
-            </button>
-            <button type="button" data-hero-bubble="child" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#FEDFE6] overflow-hidden block" style="--dx: -3px; --dy: 7px; --rot: -2.4deg; --dur: 5.8s; --delay: -1.6s;"><img src="./assets/clean/tile-childcare.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_childcare" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">Asuh Anak</span>
-            </button>
-            <button type="button" data-hero-bubble="elderly" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#FEF4DD] overflow-hidden block" style="--dx: 3px; --dy: 6px; --rot: 2.2deg; --dur: 6.3s; --delay: -2.8s;"><img src="./assets/clean/tile-elder.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_elder" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">Rawat Lansia</span>
-            </button>
-            <button type="button" data-hero-bubble="disability" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#D4F3EC] overflow-hidden block" style="--dx: -3px; --dy: 7px; --rot: -2.6deg; --dur: 5.5s; --delay: -0.9s;"><img src="./assets/clean/tile-disability.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_disability" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">Disabilitas</span>
-            </button>
-            <button type="button" data-hero-bubble="recovery" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#FEE4CC] overflow-hidden block" style="--dx: 3px; --dy: 6px; --rot: 2.4deg; --dur: 6s; --delay: -2.1s;"><img src="./assets/clean/tile-recovery.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_recovery" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">Pemulihan</span>
-            </button>
-            <button type="button" data-hero-bubble="pet" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#F3EAFE] overflow-hidden block" style="--dx: -3px; --dy: 7px; --rot: -2.5deg; --dur: 5.1s; --delay: -3.2s;"><img src="./assets/clean/tile-pet.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_pet" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">Jaga Hewan</span>
-            </button>
-            <button type="button" data-hero-bubble="driver" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#E7F8E7] overflow-hidden block" style="--dx: 3px; --dy: 6px; --rot: 2.3deg; --dur: 5.7s; --delay: -1.2s;"><img src="./assets/clean/tile-driver.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_driver" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">Sopir</span>
-            </button>
-            <button type="button" data-hero-bubble="errand" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 focus:outline-none">
-              <span class="relative living-bubble hero-orbit-bubble w-14 h-14 rounded-full bg-[#FEF0DD] overflow-hidden block" style="--dx: -3px; --dy: 7px; --rot: -2.2deg; --dur: 6.2s; --delay: -2.5s;"><img src="./assets/clean/tile-errand.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-              <span data-i18n="app_tile_errand" class="hero-mobile-caption text-[10px] font-bold text-cocoa leading-tight text-center">Jasa &amp; Titip</span>
-            </button>
+          <!-- Mobile Interactive Soft-Open Layout: 2 Main Categories + 6 Coming Soon -->
+          <div class="md:hidden w-full max-w-[340px] mx-auto pt-1 flex flex-col items-center gap-4">
+            <!-- 2 Main Soft Open Categories -->
+            <div class="grid grid-cols-2 gap-3 w-full">
+              <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 bg-surface/90 border border-fresh/30 rounded-2xl px-3 py-3 shadow-warmSm focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
+                <span class="relative living-bubble hero-orbit-bubble w-16 h-16 rounded-full bg-[#E7F8E7] overflow-hidden block" style="--dx: 3px; --dy: 6px; --rot: 2.3deg; --dur: 5.7s; --delay: -1.2s;"><img src="./assets/clean/tile-driver.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                <span data-i18n="app_tile_driver" class="hero-mobile-caption text-xs font-extrabold text-cocoa leading-tight text-center">Sopir</span>
+                <span data-i18n="soft_open_live_pill" class="hero-mobile-caption inline-flex items-center gap-1 text-[9.5px] font-bold text-freshDeep bg-mint px-2 py-0.5 rounded-full">Tersedia</span>
+              </button>
+              <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 bg-surface/90 border border-fresh/30 rounded-2xl px-3 py-3 shadow-warmSm focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
+                <span class="relative living-bubble hero-orbit-bubble w-16 h-16 rounded-full bg-[#FEF0DD] overflow-hidden block" style="--dx: -3px; --dy: 7px; --rot: -2.2deg; --dur: 6.2s; --delay: -2.5s;"><img src="./assets/clean/tile-errand.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                <span data-i18n="app_tile_errand" class="hero-mobile-caption text-xs font-extrabold text-cocoa leading-tight text-center">Jasa</span>
+                <span data-i18n="soft_open_live_pill" class="hero-mobile-caption inline-flex items-center gap-1 text-[9.5px] font-bold text-freshDeep bg-mint px-2 py-0.5 rounded-full">Tersedia</span>
+              </button>
+            </div>
+
+            <!-- 6 Supplementary Coming Soon Categories -->
+            <div class="w-full">
+              <p data-i18n="coming_soon_heading" class="hero-mobile-caption text-[10px] font-bold uppercase tracking-wider text-cocoaMuted/80 text-center mb-2.5">Segera Hadir</p>
+              <div class="grid grid-cols-3 gap-x-3 gap-y-3">
+                <button type="button" data-hero-bubble="art" data-service-status="soon" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#E4F2FE] overflow-hidden block" style="--dx: 2px; --dy: 5px; --rot: 2.2deg; --dur: 5.2s; --delay: -0.3s;"><img src="./assets/clean/tile-housekeeping.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_housekeeping" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">ART Per Jam</span>
+                </button>
+                <button type="button" data-hero-bubble="child" data-service-status="soon" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#FEDFE6] overflow-hidden block" style="--dx: -2px; --dy: 5px; --rot: -2.2deg; --dur: 5.8s; --delay: -1.6s;"><img src="./assets/clean/tile-childcare.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_childcare" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Asuh Anak</span>
+                </button>
+                <button type="button" data-hero-bubble="elderly" data-service-status="soon" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#FEF4DD] overflow-hidden block" style="--dx: 2px; --dy: 5px; --rot: 2.0deg; --dur: 6.3s; --delay: -2.8s;"><img src="./assets/clean/tile-elder.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_elder" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Rawat Lansia</span>
+                </button>
+                <button type="button" data-hero-bubble="disability" data-service-status="soon" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#D4F3EC] overflow-hidden block" style="--dx: -2px; --dy: 5px; --rot: -2.4deg; --dur: 5.5s; --delay: -0.9s;"><img src="./assets/clean/tile-disability.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_disability" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Disabilitas</span>
+                </button>
+                <button type="button" data-hero-bubble="recovery" data-service-status="soon" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#FEE4CC] overflow-hidden block" style="--dx: 2px; --dy: 5px; --rot: 2.2deg; --dur: 6s; --delay: -2.1s;"><img src="./assets/clean/tile-recovery.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_recovery" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Pemulihan</span>
+                </button>
+                <button type="button" data-hero-bubble="pet" data-service-status="soon" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#F3EAFE] overflow-hidden block" style="--dx: -2px; --dy: 5px; --rot: -2.3deg; --dur: 5.1s; --delay: -3.2s;"><img src="./assets/clean/tile-pet.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_pet" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Jaga Hewan</span>
+                </button>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -595,7 +617,7 @@
           </div>
 
           <p data-i18n="hero_footnote" class="mt-4 text-[13px] text-cocoaMuted/90 leading-relaxed">
-            Area Tangerang · Tarif per jam transparan tanpa kontrak bulanan.
+            Soft Open Tangerang · Sopir &amp; Jasa tersedia sekarang, layanan lain segera hadir.
           </p>
         </div>
 
@@ -642,10 +664,10 @@
                   <!-- Mint Profile Summary -->
                   <div class="bg-[#E2FCEB]/75 px-4 pt-5 pb-4 text-center">
                     <div class="w-12 h-12 mx-auto rounded-full bg-white border border-[#C6F3D7] text-freshDeep text-sm font-extrabold flex items-center justify-center shadow-sm">
-                      SD
+                      BS
                     </div>
-                    <p class="mt-2.5 font-display text-[14px] font-bold text-[#111827] leading-tight">Sari Dewi</p>
-                    <p data-i18n="app_left_role" class="mt-0.5 text-[10px] text-[#526058]">Housekeeping · Tangerang</p>
+                    <p class="mt-2.5 font-display text-[14px] font-bold text-[#111827] leading-tight">Budi Santoso</p>
+                    <p data-i18n="app_left_role" class="mt-0.5 text-[10px] text-[#526058]">Sopir Per Jam · Tangerang</p>
                     <div class="mt-2.5 inline-flex items-center gap-1.5 text-[10.5px] font-bold text-[#18181B]">
                       <svg class="w-3 h-3 text-[#F59E0B] fill-current" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.286 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.176 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.285-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
                       <span data-i18n="app_left_stats" class="tabular">4.9 · 84 selesai</span>
@@ -670,7 +692,7 @@
                   <div class="px-4 pb-3">
                     <div class="rounded-2xl bg-[#FAF8F4] border border-[#EFEAE0] p-3">
                       <p data-i18n="app_left_review" class="text-[10px] text-[#3F3F46] leading-[1.55]">
-                        “Kerjanya rapi banget, tepat waktu, dan komunikatif.”
+                        “Bawa mobilnya halus, tepat waktu, dan hafal rute BSD–Bandara.”
                       </p>
                       <p data-i18n="app_left_reviewer" class="mt-1.5 text-[9.5px] font-semibold text-[#78716C]">— Rina, Gading Serpong</p>
                     </div>
@@ -776,88 +798,88 @@
                     </div>
                   </div>
 
-                  <!-- 3x3 Pastel Service Grid (Interactive: hover updates Sebi bubble, click opens Service Quick-View modal) -->
-                  <div class="px-3.5 pt-3.5 pb-2.5 grid grid-cols-3 gap-x-2.5 gap-y-3 bg-white">
-                    <!-- 1. Housekeeping / ART Per Jam -->
-                    <button type="button" data-phone-tile="art" onclick="jumpToServiceFromPhone('daily','art')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#E4F2FE] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-housekeeping.png" alt="ART Per Jam" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_housekeeping" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">ART Per Jam</span>
-                    </button>
+                  <!-- Soft Open Service Grid: 2 Main Featured + 6 Supplementary Coming Soon -->
+                  <div class="px-3.5 pt-3 pb-2 bg-white">
+                    <!-- 2 Main Soft Open Services -->
+                    <div class="grid grid-cols-2 gap-2.5">
+                      <!-- 1. Driver / Sopir -->
+                      <button type="button" data-phone-tile="driver" onclick="jumpToServiceFromPhone('daily','driver')" aria-haspopup="dialog" class="group relative flex flex-col items-center cursor-pointer text-center rounded-[18px] bg-[#E7F8E7]/85 border border-fresh/25 p-2.5 transition-all duration-200 hover:scale-[1.03] hover:ring-2 hover:ring-fresh/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
+                        <span data-i18n="soft_open_live_pill" class="absolute top-2 right-2 text-[8px] font-extrabold uppercase tracking-wide px-1.5 py-0.5 rounded-full bg-fresh text-white leading-none">Tersedia</span>
+                        <div class="w-12 h-12 rounded-[14px] overflow-hidden bg-[#E7F8E7]">
+                          <img src="./assets/clean/tile-driver.png" alt="Sopir" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_driver" class="mt-1.5 text-[11px] font-extrabold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Sopir</span>
+                      </button>
 
-                    <!-- 2. Childcare / Asuh Anak -->
-                    <button type="button" data-phone-tile="child" onclick="jumpToServiceFromPhone('care','child')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#FEDFE6] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-childcare.png" alt="Asuh Anak" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_childcare" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Asuh Anak</span>
-                    </button>
+                      <!-- 2. Errand / Jasa -->
+                      <button type="button" data-phone-tile="errand" onclick="jumpToServiceFromPhone('daily','errand')" aria-haspopup="dialog" class="group relative flex flex-col items-center cursor-pointer text-center rounded-[18px] bg-[#FEF1DE]/90 border border-[#F2C98A]/50 p-2.5 transition-all duration-200 hover:scale-[1.03] hover:ring-2 hover:ring-fresh/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
+                        <span data-i18n="soft_open_live_pill" class="absolute top-2 right-2 text-[8px] font-extrabold uppercase tracking-wide px-1.5 py-0.5 rounded-full bg-fresh text-white leading-none">Tersedia</span>
+                        <div class="w-12 h-12 rounded-[14px] overflow-hidden bg-[#FEF1DE]">
+                          <img src="./assets/clean/tile-errand.png" alt="Jasa" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_errand" class="mt-1.5 text-[11px] font-extrabold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Jasa</span>
+                      </button>
+                    </div>
 
-                    <!-- 3. Elder care / Rawat Lansia -->
-                    <button type="button" data-phone-tile="elderly" onclick="jumpToServiceFromPhone('care','elderly')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#FEF4DD] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-elder.png" alt="Rawat Lansia" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_elder" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Rawat Lansia</span>
-                    </button>
+                    <!-- Supplementary Divider -->
+                    <div class="mt-3 mb-2 flex items-center gap-2">
+                      <span data-i18n="coming_soon_heading" class="text-[8.5px] font-extrabold uppercase tracking-wider text-[#9699A2] shrink-0">Segera Hadir</span>
+                      <span class="h-px flex-1 bg-[#F1EFE9]" aria-hidden="true"></span>
+                    </div>
 
-                    <!-- 4. Disability care / Disabilitas -->
-                    <button type="button" data-phone-tile="disability" onclick="jumpToServiceFromPhone('care','disability')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#D4F3EC] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-disability.png" alt="Disabilitas" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_disability" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Disabilitas</span>
-                    </button>
+                    <!-- 6 Supplementary Coming Soon Tiles (3x2) -->
+                    <div class="grid grid-cols-3 gap-x-2 gap-y-2">
+                      <button type="button" data-phone-tile="art" onclick="jumpToServiceFromPhone('daily','art')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center opacity-70 hover:opacity-100 transition-opacity focus:outline-none">
+                        <div class="w-11 h-11 rounded-[14px] overflow-hidden bg-[#E4F2FE] saturate-[0.75] group-hover:saturate-100 transition-all duration-200 group-hover:scale-[1.06]">
+                          <img src="./assets/clean/tile-housekeeping.png" alt="ART Per Jam" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_housekeeping" class="mt-1 text-[9px] font-bold text-[#78716C] group-hover:text-[#18181B] leading-tight transition-colors">ART Per Jam</span>
+                      </button>
 
-                    <!-- 5. Recovery care / Pemulihan -->
-                    <button type="button" data-phone-tile="recovery" onclick="jumpToServiceFromPhone('care','recovery')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#FEE4CC] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-recovery.png" alt="Pemulihan" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_recovery" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Pemulihan</span>
-                    </button>
+                      <button type="button" data-phone-tile="child" onclick="jumpToServiceFromPhone('care','child')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center opacity-70 hover:opacity-100 transition-opacity focus:outline-none">
+                        <div class="w-11 h-11 rounded-[14px] overflow-hidden bg-[#FEDFE6] saturate-[0.75] group-hover:saturate-100 transition-all duration-200 group-hover:scale-[1.06]">
+                          <img src="./assets/clean/tile-childcare.png" alt="Asuh Anak" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_childcare" class="mt-1 text-[9px] font-bold text-[#78716C] group-hover:text-[#18181B] leading-tight transition-colors">Asuh Anak</span>
+                      </button>
 
-                    <!-- 6. Pet care / Jaga Hewan -->
-                    <button type="button" data-phone-tile="pet" onclick="jumpToServiceFromPhone('daily','pet')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#F3EAFE] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-pet.png" alt="Jaga Hewan" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_pet" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Jaga Hewan</span>
-                    </button>
+                      <button type="button" data-phone-tile="elderly" onclick="jumpToServiceFromPhone('care','elderly')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center opacity-70 hover:opacity-100 transition-opacity focus:outline-none">
+                        <div class="w-11 h-11 rounded-[14px] overflow-hidden bg-[#FEF4DD] saturate-[0.75] group-hover:saturate-100 transition-all duration-200 group-hover:scale-[1.06]">
+                          <img src="./assets/clean/tile-elder.png" alt="Rawat Lansia" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_elder" class="mt-1 text-[9px] font-bold text-[#78716C] group-hover:text-[#18181B] leading-tight transition-colors">Rawat Lansia</span>
+                      </button>
 
-                    <!-- 7. Driver / Sopir -->
-                    <button type="button" data-phone-tile="driver" onclick="jumpToServiceFromPhone('daily','driver')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#E7F8E7] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-driver.png" alt="Sopir" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_driver" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Sopir</span>
-                    </button>
+                      <button type="button" data-phone-tile="disability" onclick="jumpToServiceFromPhone('care','disability')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center opacity-70 hover:opacity-100 transition-opacity focus:outline-none">
+                        <div class="w-11 h-11 rounded-[14px] overflow-hidden bg-[#D4F3EC] saturate-[0.75] group-hover:saturate-100 transition-all duration-200 group-hover:scale-[1.06]">
+                          <img src="./assets/clean/tile-disability.png" alt="Disabilitas" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_disability" class="mt-1 text-[9px] font-bold text-[#78716C] group-hover:text-[#18181B] leading-tight transition-colors">Disabilitas</span>
+                      </button>
 
-                    <!-- 8. Errand / Jasa & Titip -->
-                    <button type="button" data-phone-tile="errand" onclick="jumpToServiceFromPhone('daily','errand')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#FEF1DE] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-errand.png" alt="Jasa &amp; Titip" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_errand" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Jasa &amp; Titip</span>
-                    </button>
+                      <button type="button" data-phone-tile="recovery" onclick="jumpToServiceFromPhone('care','recovery')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center opacity-70 hover:opacity-100 transition-opacity focus:outline-none">
+                        <div class="w-11 h-11 rounded-[14px] overflow-hidden bg-[#FEE4CC] saturate-[0.75] group-hover:saturate-100 transition-all duration-200 group-hover:scale-[1.06]">
+                          <img src="./assets/clean/tile-recovery.png" alt="Pemulihan" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_recovery" class="mt-1 text-[9px] font-bold text-[#78716C] group-hover:text-[#18181B] leading-tight transition-colors">Pemulihan</span>
+                      </button>
 
-                    <!-- 9. Map / Peta -->
-                    <button type="button" data-phone-tile="map" onclick="reactHeroBubble('map'); document.getElementById('kenapa-aman').scrollIntoView({behavior:'smooth'})" class="group flex flex-col items-center cursor-pointer text-center focus:outline-none">
-                      <div class="w-full aspect-square rounded-[18px] overflow-hidden bg-[#E7FCEE] transition-all duration-200 group-hover:scale-[1.06] group-hover:ring-2 group-hover:ring-fresh/50 group-focus-visible:ring-2 group-focus-visible:ring-fresh">
-                        <img src="./assets/clean/tile-map.png" alt="Peta" class="w-full h-full object-cover" loading="eager" />
-                      </div>
-                      <span data-i18n="app_tile_map" class="mt-1.5 text-[10px] font-bold text-[#18181B] group-hover:text-freshDeep leading-tight transition-colors">Peta</span>
-                    </button>
+                      <button type="button" data-phone-tile="pet" onclick="jumpToServiceFromPhone('daily','pet')" aria-haspopup="dialog" class="group flex flex-col items-center cursor-pointer text-center opacity-70 hover:opacity-100 transition-opacity focus:outline-none">
+                        <div class="w-11 h-11 rounded-[14px] overflow-hidden bg-[#F3EAFE] saturate-[0.75] group-hover:saturate-100 transition-all duration-200 group-hover:scale-[1.06]">
+                          <img src="./assets/clean/tile-pet.png" alt="Jaga Hewan" class="w-full h-full object-cover" loading="eager" />
+                        </div>
+                        <span data-i18n="app_tile_pet" class="mt-1 text-[9px] font-bold text-[#78716C] group-hover:text-[#18181B] leading-tight transition-colors">Jaga Hewan</span>
+                      </button>
+                    </div>
                   </div>
 
                   <!-- "42 partners ready" Strip inside Phone -->
                   <button type="button" onclick="document.getElementById('kenapa-aman').scrollIntoView({behavior:'smooth'})" class="mx-3.5 mt-1 mb-2.5 py-2.5 px-1 border-t border-[#F1F1EE] flex items-center justify-between gap-2 text-left hover:opacity-80 transition-opacity">
                     <div class="flex items-center gap-2">
                       <div class="flex -space-x-1.5">
-                        <span class="w-5 h-5 rounded-full bg-[#E8FAEF] text-freshDeep border border-white text-[8px] font-extrabold flex items-center justify-center">SD</span>
-                        <span class="w-5 h-5 rounded-full bg-[#FFF0ED] text-[#9A342A] border border-white text-[8px] font-extrabold flex items-center justify-center">RW</span>
-                        <span class="w-5 h-5 rounded-full bg-[#F2EBFF] text-[#5B21B6] border border-white text-[8px] font-extrabold flex items-center justify-center">BH</span>
+                        <span class="w-5 h-5 rounded-full bg-[#E8FAEF] text-freshDeep border border-white text-[8px] font-extrabold flex items-center justify-center">BS</span>
+                        <span class="w-5 h-5 rounded-full bg-[#FFF0ED] text-[#9A342A] border border-white text-[8px] font-extrabold flex items-center justify-center">NP</span>
+                        <span class="w-5 h-5 rounded-full bg-[#F2EBFF] text-[#5B21B6] border border-white text-[8px] font-extrabold flex items-center justify-center">RA</span>
                       </div>
                       <span data-i18n="app_partners_ready" class="text-[11px] font-bold text-[#18181B] tabular">42 mitra siap membantu</span>
                     </div>
@@ -929,7 +951,7 @@
                         <span data-i18n="app_right_escrow_label" class="text-[10px] font-bold text-freshDeep">Dana Escrow Aman</span>
                         <span data-i18n="app_right_escrow_status" class="text-[10.5px] font-extrabold text-freshDeep">100% Terkunci</span>
                       </div>
-                      <p data-i18n="app_right_escrow_sub" class="mt-1 text-[9.5px] text-[#78716C]">Housekeeping · 3 jam · Sari Dewi</p>
+                      <p data-i18n="app_right_escrow_sub" class="mt-1 text-[9.5px] text-[#78716C]">Sopir · 3 jam · Budi Santoso</p>
                       <p data-i18n="app_right_escrow_note" class="mt-2 pt-2 border-t border-[#ECE7DD] text-[9.5px] font-medium text-[#526058]">
                         Dana diteruskan setelah pekerjaan selesai
                       </p>
@@ -939,11 +961,11 @@
                   <!-- Calm In-App Chat Preview -->
                   <div class="px-3.5 pt-1 space-y-2.5 text-[10px] leading-[1.45]">
                     <div class="max-w-[88%] rounded-2xl rounded-tl-md bg-[#F5F3EE] px-3 py-2 text-[#27272A]">
-                      <p data-i18n="app_right_msg1">Halo kak, saya sudah dalam perjalanan ke lokasi ya.</p>
+                      <p data-i18n="app_right_msg1">Halo kak, saya sudah dalam perjalanan ke lokasi jemput ya.</p>
                       <span class="block mt-1 text-[8.5px] text-[#78716C] tabular">08.04</span>
                     </div>
                     <div class="max-w-[85%] ml-auto rounded-2xl rounded-tr-md bg-fresh px-3 py-2 text-white">
-                      <p data-i18n="app_right_msg2">Siap Kak Sari, nanti langsung ke pos satpam aja ya.</p>
+                      <p data-i18n="app_right_msg2">Siap Pak Budi, nanti langsung ke pos satpam aja ya.</p>
                       <span class="block mt-1 text-[8.5px] text-white/80 text-right tabular">08.06</span>
                     </div>
                     <div class="max-w-[82%] rounded-2xl rounded-tl-md bg-[#F5F3EE] px-3 py-2 text-[#27272A]">
@@ -988,7 +1010,7 @@
               <!-- Minimal Quick-Jump List -->
               <div class="mt-8 border-t border-[#E0D6C6] divide-y divide-[#E0D6C6]">
                 <button type="button" onclick="openPillarModal('vetting')" class="group w-full py-3.5 flex items-center justify-between gap-4 text-left">
-                  <span data-i18n="core_vet_label" class="text-sm font-bold text-cocoa group-hover:text-freshDeep transition-colors">Verifikasi Nyata</span>
+                  <span data-i18n="core_vet_label" class="text-sm font-bold text-cocoa group-hover:text-freshDeep transition-colors">Verifikasi</span>
                   <span class="text-xs font-bold text-cocoaMuted group-hover:text-freshDeep transition-colors">→</span>
                 </button>
                 <button type="button" onclick="openPillarModal('rates')" class="group w-full py-3.5 flex items-center justify-between gap-4 text-left">
@@ -1014,13 +1036,13 @@
                 </div>
                 <div class="p-6 sm:p-7">
                   <div class="flex items-center justify-between gap-4">
-                    <span data-i18n="core_vet_label" class="text-xs font-extrabold text-freshDeep">Verifikasi Nyata</span>
+                    <span data-i18n="core_vet_label" class="text-xs font-extrabold text-freshDeep">Verifikasi</span>
                     <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-cocoaMuted group-hover:text-freshDeep transition-colors">
                       <span data-i18n="core_cta">Lihat detail</span>
                       <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5">→</span>
                     </span>
                   </div>
-                  <p data-i18n="core_vet_line" class="font-display mt-2.5 text-[19px] sm:text-[22px] font-bold text-cocoa tracking-[-0.02em] leading-[1.3]">Datang ke kantor, wawancara tatap muka, cek berkas asli.</p>
+                  <p data-i18n="core_vet_line" class="font-display mt-2.5 text-[19px] sm:text-[22px] font-bold text-cocoa tracking-[-0.02em] leading-[1.3]">Datang ke kantor, wawancara, verifikasi berkas asli.</p>
                 </div>
               </button>
 
@@ -1084,15 +1106,15 @@
           </div>
 
           <div class="mt-[72px] sm:mt-[92px] lg:mt-16 grid grid-cols-1 lg:grid-cols-2 gap-x-6 gap-y-5 sm:gap-y-6 lg:gap-y-0 items-stretch">
-            <!-- Card A: Sari Dewi (KTP green, SKCK grey) + Before / After toggle -->
-            <div id="partner-card-a" data-reveal style="--reveal-delay: 120ms;" class="order-2 lg:order-1 bg-surface text-cocoa border border-[#DCECE2] rounded-[24px] sm:rounded-squircleLg p-4 sm:p-7 shadow-warmSm"></div>
+            <!-- Card A: Budi Santoso (Driver: SKCK Office-Verified + Regular/Premium Tier) -->
+            <div id="partner-card-a" data-reveal style="--reveal-delay: 120ms;" class="order-2 lg:order-1 bg-surface text-cocoa border border-[#DCECE2] rounded-[24px] sm:rounded-squircleLg p-4 sm:p-7 shadow-warmSm flex flex-col"></div>
 
-            <!-- Card B: Ratna Wijaya (both green) + Peeking Sebi breaking over the top edge -->
+            <!-- Card B: Jasa (Customer sets task, rate & duration -> Partners apply -> Pick best match) + Peeking Sebi -->
             <div data-reveal style="--reveal-delay: 70ms;" class="sebi-peek-parent relative order-1 lg:order-2">
               <div data-mascot-stage="slot-2" class="absolute -top-[54px] sm:-top-[72px] right-4 sm:right-8 z-10 pointer-events-none">
                 <img src="./assets/clean/sebi-peek.png" alt="Sebi peeking above the verified partner card" class="sebi-peek w-[104px] sm:w-[142px] h-auto" />
               </div>
-              <div id="partner-card-b" class="h-full bg-surface text-cocoa border border-[#DCECE2] rounded-[24px] sm:rounded-squircleLg p-4 sm:p-7 pt-6 sm:pt-8 shadow-warmSm"></div>
+              <div id="partner-card-b" class="h-full bg-surface text-cocoa border border-[#DCECE2] rounded-[24px] sm:rounded-squircleLg p-4 sm:p-7 pt-6 sm:pt-8 shadow-warmSm flex flex-col"></div>
             </div>
           </div>
 
@@ -1312,7 +1334,7 @@
       <div class="shrink-0 sticky top-0 z-20 bg-surface/95 backdrop-blur-md border-b border-hairline px-5 sm:px-8 flex items-center justify-between gap-4">
         <div class="flex items-center gap-6 overflow-x-auto no-scrollbar" role="tablist" aria-label="Detail fitur">
           <button type="button" onclick="switchPillarTab('vetting')" data-pillar-tab="vetting" role="tab" aria-selected="true" class="shrink-0 py-4 text-xs sm:text-sm font-bold border-b-2 transition-colors">
-            <span data-i18n="core_vet_label">Verifikasi Nyata</span>
+            <span data-i18n="core_vet_label">Verifikasi</span>
           </button>
           <button type="button" onclick="switchPillarTab('rates')" data-pillar-tab="rates" role="tab" aria-selected="false" class="shrink-0 py-4 text-xs sm:text-sm font-bold border-b-2 transition-colors">
             <span data-i18n="core_rate_label">Tarif &amp; Level</span>
@@ -1330,13 +1352,13 @@
       <div id="pillar-scroll" class="flex-1 overflow-y-auto px-6 sm:px-10 py-8 sm:py-10">
 
         <!-- ============================================================ -->
-        <!-- PILLAR 1: VERIFIKASI NYATA (VETTING)                         -->
+        <!-- PILLAR 1: VERIFIKASI (VETTING)                         -->
         <!-- ============================================================ -->
         <div id="pillar-panel-vetting" class="pillar-panel-in">
           <!-- Airy Editorial Hero (pure white, no box/pill clutter) -->
           <div class="text-center pb-8 sm:pb-10">
             <img src="./assets/clean/sebi-secure.png" alt="Sebi memegang perisai gembok verifikasi" class="sebi-float mx-auto h-[132px] sm:h-[152px] w-auto object-contain" />
-            <h3 data-i18n="core_vet_line" class="mt-6 text-2xl sm:text-[32px] font-extrabold text-cocoa tracking-[-0.035em] leading-[1.14] max-w-lg mx-auto">Datang ke kantor, wawancara tatap muka, cek berkas asli.</h3>
+            <h3 data-i18n="core_vet_line" class="mt-6 text-2xl sm:text-[32px] font-extrabold text-cocoa tracking-[-0.035em] leading-[1.14] max-w-lg mx-auto">Datang ke kantor, wawancara, verifikasi berkas asli.</h3>
             <p data-i18n="vet_hero_lead" class="mt-3 text-sm sm:text-[15px] text-cocoaMuted leading-relaxed max-w-md mx-auto">
               Kami tidak meloloskan mitra hanya dari unggah foto online. Semua berkas fisik dicocokkan langsung oleh tim lokal kami di Tangerang.
             </p>
@@ -1492,7 +1514,7 @@
               <span data-i18n="pillar_prev" class="text-xs font-medium text-cocoaMuted">Sebelumnya</span>
               <span class="mt-0.5 inline-flex items-center gap-1.5 text-sm sm:text-base font-extrabold text-cocoa group-hover:text-freshDeep transition-colors">
                 <svg class="w-4 h-4 transition-transform group-hover:-translate-x-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8 10 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span data-i18n="core_vet_label">Verifikasi Nyata</span>
+                <span data-i18n="core_vet_label">Verifikasi</span>
               </span>
             </button>
             <button type="button" onclick="switchPillarTab('escrow')" class="group inline-flex flex-col items-end text-right py-1">
@@ -1668,7 +1690,7 @@
       <div class="mt-5 p-4 rounded-2xl bg-oat border border-hairline space-y-2.5 text-xs sm:text-sm text-cocoa leading-relaxed">
         <p data-i18n="mitra_m_s1">• Unduh aplikasi Serbisa dan lengkapi profil keahlian serta rekening pencairan.</p>
         <p data-i18n="mitra_m_s2">• Datang ke kantor Jl. Imam Bonjol H No.69, Panunggangan Barat, Kota Tangerang membawa KTP asli &amp; SKCK (bila sudah ada).</p>
-        <p data-i18n="mitra_m_s3">• Jalani wawancara tatap muka singkat bersama tim operasional kami.</p>
+        <p data-i18n="mitra_m_s3">• Jalani wawancara singkat bersama tim operasional kami.</p>
         <p data-i18n="mitra_m_s4">• Akun aktif dan lencana verifikasi menyala hijau di profilmu.</p>
       </div>
 
@@ -1723,7 +1745,8 @@
     let currentLang = 'id';
     let activeServiceFilter = 'all';
     let currentQuickKey = null;
-    let activeBeforeAfterTab = 'after';
+    let activeDriverTier = 'premium';
+    let activeJasaApplicant = 0;
     let reviewShowOriginal = false;
     let selectedLevel = 2;
     let activeEscrowStage = 0;
@@ -1745,8 +1768,8 @@
         svc_modal_cta: 'Lihat mitra di aplikasi',
         core_h2: 'Setiap langkah aman,<br class="hidden sm:inline" /> <span class="hl-muted">dari pilih sampai beres.</span>',
         core_sub: 'Klik setiap tahap untuk lihat alur verifikasi kantor, struktur tarif per level, hingga simulasi pembayaran escrow.',
-        core_vet_label: 'Verifikasi Nyata',
-        core_vet_line: 'Datang ke kantor, wawancara tatap muka, cek berkas asli.',
+        core_vet_label: 'Verifikasi',
+        core_vet_line: 'Datang ke kantor, wawancara, verifikasi berkas asli.',
         core_rate_label: 'Tarif & Level',
         core_rate_line: 'Makin jago, makin naik level. Tarif per jam yang transparan.',
         core_pay_label: 'Escrow & Bantuan',
@@ -1779,23 +1802,33 @@
         faq_h2: 'Pertanyaan yang<br class="hidden sm:inline" /> <span class="hl-muted">sering bikin ragu.</span>',
         faq_sub: 'Masih ada yang mengganjal? Tim operasional kami di Tangerang siap bantu jawab langsung.',
         faq_q1: 'Kenapa ada mitra yang lencana SKCK-nya hijau dan ada yang abu-abu?',
-        faq_a1: 'Setiap mitra datang langsung ke kantor kami di Tangerang membawa dokumen asli. Kami cek berkasnya, lalu wawancara tatap muka. Lencana hijau baru menyala kalau semuanya lolos; abu-abu berarti belum selesai dicek. Kami tampilkan apa adanya, tanpa dipoles.',
+        faq_a1: 'Setiap mitra datang langsung ke kantor kami di Tangerang membawa dokumen asli. Kami verifikasi berkasnya, lalu wawancara. Lencana hijau baru menyala kalau semuanya lolos; abu-abu berarti belum selesai dicek. Kami tampilkan apa adanya, tanpa dipoles.',
         faq_q2: 'Bagaimana tarif per jam dan sistem Level 1–5 dihitung?',
-        faq_a2: 'Struktur tarif per jam kami mengikuti sistem transparan Level 1–5 yang naik seiring pengalaman serta ulasan pelanggan. Setiap lencana terverifikasi (KTP atau SKCK) juga memberi tambahan nilai tarif per jam secara jelas. Tarif final tampil utuh di aplikasi sebelum kamu memesan.',
+        faq_a2: 'Struktur tarif per jam kami mengikuti sistem transparan Level 1–5 yang naik seiring pengalaman serta ulasan pelanggan. Setiap lencana terverifikasi (KTP atau SKCK) juga memberi tambahan nilai tarif per jam secara jelas. Tarif final tampil utuh di aplikasi sebelum kamu memesan. Khusus kategori Jasa, kamu bebas menentukan sendiri tarif dan durasinya sesuai kebutuhan tugasmu.',
         faq_q3: 'Kapan uang pembayaran saya diteruskan ke mitra?',
         faq_a3: 'Setelah kamu bayar di aplikasi, dana dijaga aman oleh Serbisa (escrow). Dana baru cair ke mitra setelah pekerjaan selesai dan kamu klik oke.',
         faq_q4: 'Bagaimana jika saya perlu batal atau butuh bantuan mendadak?',
         faq_a4: 'Batal lebih dari 24 jam sebelumnya: gratis (0%). Kurang dari 24 jam: 30%. Mitra sudah tiba atau no-show: 100%. Kalau ada kendala, hubungi WhatsApp CS Tangerang kami (manusia asli, bukan bot). Untuk keadaan darurat, pakai tombol SOS di aplikasi.',
         hero_bubble: 'Coba klik layanan di layar!',
         hero_bubble_react: '{svc}? Siap!',
+        hero_bubble_react_soon: '{svc}? Segera hadir!',
+        soft_open_live_pill: 'Tersedia',
+        soft_open_badge_full: 'Tersedia Sekarang · Soft Open',
+        coming_soon_heading: 'Segera Hadir',
+        coming_soon_pill: 'Segera',
+        coming_soon_badge_full: 'Segera Hadir · Coming Soon',
+        coming_soon_orb: 'Segera hadir',
+        coming_soon_modal_note_lead: 'Layanan ini sedang disiapkan untuk peluncuran berikutnya. ',
+        coming_soon_modal_note_body: 'Selama masa Soft Open di Tangerang, kamu sudah bisa pesan Sopir dan Jasa langsung di aplikasi.',
+        coming_soon_modal_cta: 'Lihat layanan tersedia',
         nav_faq: 'FAQ',
         nav_trust: 'Keamanan',
         nav_cta: 'Unduh Aplikasi',
         hero_h1_prefix: 'Saat butuh orang <span class="hl-muted">terpercaya,</span>',
-        hero_orb_prompt: 'Pilih layanan untuk lihat detail',
+        hero_orb_prompt: 'Sopir & Jasa tersedia sekarang',
         hero_h1_brand: 'Serbisa!',
         hero_sub: 'Hari terasa lebih menyenangkan saat ada yang bisa diandalkan. Kami beresin kerjaanya, dan nikmati waktu untuk dirimu sendiri.',
-        hero_footnote: 'Area Tangerang · Tarif per jam transparan tanpa kontrak bulanan.',
+        hero_footnote: 'Soft Open Tangerang · Sopir & Jasa tersedia sekarang, layanan lain segera hadir.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'Unduh di App Store',
@@ -1809,7 +1842,7 @@
         app_tile_recovery: 'Pemulihan',
         app_tile_pet: 'Jaga Hewan',
         app_tile_driver: 'Sopir',
-        app_tile_errand: 'Jasa & Titip',
+        app_tile_errand: 'Jasa',
         app_tile_map: 'Peta',
         app_partners_ready: '42 mitra siap membantu',
         app_nav_home: 'Beranda',
@@ -1818,21 +1851,21 @@
         app_nav_messages: 'Pesan',
         app_nav_profile: 'Profil',
         app_left_title: 'Profil Mitra',
-        app_left_role: 'Housekeeping · Tangerang',
+        app_left_role: 'Sopir Per Jam · Tangerang',
         app_left_stats: '4.9 · 84 selesai',
         app_left_verif: 'KTP & SKCK terverifikasi',
         app_left_rate_label: 'Tarif per jam',
         app_left_rate_val: 'Transparan per jam',
-        app_left_review: '“Kerjanya rapi banget, tepat waktu, dan komunikatif.”',
+        app_left_review: '“Bawa mobilnya halus, tepat waktu, dan hafal rute BSD–Bandara.”',
         app_left_reviewer: '— Rina, Gading Serpong',
         app_left_cta: 'Chat & Pesan',
         app_right_title: 'Pesanan & Escrow',
         app_right_escrow_label: 'Dana Escrow Aman',
         app_right_escrow_status: '100% Terkunci',
-        app_right_escrow_sub: 'Housekeeping · 3 jam · Sari Dewi',
+        app_right_escrow_sub: 'Sopir · 3 jam · Budi Santoso',
         app_right_escrow_note: 'Dana diteruskan setelah pekerjaan selesai',
-        app_right_msg1: 'Halo kak, saya sudah dalam perjalanan ke lokasi ya.',
-        app_right_msg2: 'Siap Kak Sari, nanti langsung ke pos satpam aja ya.',
+        app_right_msg1: 'Halo kak, saya sudah dalam perjalanan ke lokasi jemput ya.',
+        app_right_msg2: 'Siap Pak Budi, nanti langsung ke pos satpam aja ya.',
         app_right_msg3: 'Baik kak, 5 menit lagi sampai.',
         app_right_input: 'Tulis pesan...',
         care_note_lead: 'Lebih tenang untuk keluarga: ',
@@ -1864,7 +1897,7 @@
         trust3_h2: 'Uangmu aman dulu, baru cair pas beres.',
         trust3_sub: 'Bayar praktis di aplikasi. Dana kami jaga sampai kerjaan kelar dan kamu klik oke.',
         escrow_meta: 'Simulasi Escrow · BSD',
-        escrow_order: 'Simulasi Pesanan · 3 Jam ART',
+        escrow_order: 'Simulasi Pesanan · 3 Jam Sopir',
         esc_s0: 'Dana Dijaga',
         esc_s1: 'Mitra Kerja',
         esc_s2: 'Klik Oke',
@@ -1903,7 +1936,7 @@
         mitra_m_desc: 'Setiap mitra yang lolos verifikasi mendapatkan lencana hijau di profilnya dan tambahan tarif per jam secara transparan per lencana.',
         mitra_m_s1: '• Unduh aplikasi Serbisa dan lengkapi profil keahlian serta rekening pencairan.',
         mitra_m_s2: '• Datang ke kantor Jl. Imam Bonjol H No.69, Panunggangan Barat, Kota Tangerang membawa KTP asli & SKCK (bila sudah ada).',
-        mitra_m_s3: '• Jalani wawancara tatap muka singkat bersama tim operasional kami.',
+        mitra_m_s3: '• Jalani wawancara singkat bersama tim operasional kami.',
         mitra_m_s4: '• Akun aktif dan lencana verifikasi menyala hijau di profilmu.',
         mitra_m_cta: 'Mulai Daftar di Aplikasi',
         mitra_m_wa: 'Tanya via WA',
@@ -1921,9 +1954,21 @@
         skck_badge: 'SKCK',
         verified_yes: 'Terverifikasi',
         verified_no: 'Belum',
-        ba_heading: 'Hasil Kerja (Sebelum / Sesudah)',
-        ba_before: 'Sebelum',
-        ba_after: 'Sesudah',
+        driver_tier_heading: 'Kategori Sopir',
+        driver_tier_regular: 'Reguler',
+        driver_tier_premium: '★ Premium',
+        driver_skck_title: 'Lebih aman dengan SKCK terverifikasi kantor',
+        driver_skck_desc: 'Bukan sekadar unggah foto—KTP, SIM A, dan SKCK asli diverifikasi langsung lewat wawancara di kantor Serbisa Tangerang.',
+        driver_premium_pill: '★ Kategori Premium',
+        jasa_card_pill: 'Jasa',
+        jasa_card_task_title: 'Bantu bereskan & tata kardus pindahan',
+        jasa_card_task_meta: 'Alam Sutera · 3 jam',
+        jasa_card_budget_lbl: 'Atur tarif sesuai kebutuhanmu',
+        jasa_card_budget_val: 'Rp 150.000',
+        jasa_applicants_heading: 'Mitra yang Mengajukan',
+        jasa_applicants_hint: 'Pilih sesuai tarif & profil',
+        jasa_card_note: 'Bisa untuk jasa apa aja. Bandingkan profil dan tarif mitra yang mengajukan, lalu pilih yang paling cocok.',
+        jasa_btn_pick: 'Pilih Mitra Ini',
         reviews_heading: 'Ulasan Pelanggan Asli',
         toggle_orig_show: 'Lihat Asli',
         toggle_orig_trans: 'Terjemahkan ke ID',
@@ -1986,21 +2031,31 @@
         faq_q1: 'Why do some partners have a green SKCK badge and others a grey one?',
         faq_a1: 'Every partner visits our Tangerang office with their original documents. We check the paperwork and meet them for a face-to-face interview. The green badge only lights up when everything checks out; grey means not checked yet. We show it exactly as it is, no polish.',
         faq_q2: 'How are hourly rates and the Level 1–5 system calculated?',
-        faq_a2: 'Our hourly rate follows a transparent Level 1–5 structure that scales fairly with experience and customer reviews. Verified badges (KTP and SKCK) also add a clear hourly uplift. The exact all-in hourly rate is shown upfront in the app before you book.',
+        faq_a2: 'Our hourly rate follows a transparent Level 1–5 structure that scales fairly with experience and customer reviews. Verified badges (KTP and SKCK) also add a clear hourly uplift. The exact all-in hourly rate is shown upfront in the app before you book. For Errands, you set your own rate and duration based on what you need done.',
         faq_q3: 'When is my payment passed on to the partner?',
         faq_a3: 'Once you pay in the app, Serbisa holds the funds safely (escrow). They are released to the partner only after the job is done and you tap confirm.',
         faq_q4: 'What if I need to cancel or need urgent help?',
         faq_a4: 'Cancel more than 24 hours ahead: free (0%). Under 24 hours: 30%. Partner already arrived or no-show: 100%. If anything goes wrong, reach our Tangerang WhatsApp CS (real people, not bots). For emergencies, use the SOS button in the app.',
         hero_bubble: 'Tap any service to explore!',
         hero_bubble_react: '{svc}? On it!',
+        hero_bubble_react_soon: '{svc}? Coming soon!',
+        soft_open_live_pill: 'Live',
+        soft_open_badge_full: 'Available Now · Soft Open',
+        coming_soon_heading: 'Coming Soon',
+        coming_soon_pill: 'Soon',
+        coming_soon_badge_full: 'Coming Soon',
+        coming_soon_orb: 'Coming soon',
+        coming_soon_modal_note_lead: 'This service is being prepared for our next rollout. ',
+        coming_soon_modal_note_body: 'For our Tangerang Soft Open, Driver and Errands are live and ready to book in the app now.',
+        coming_soon_modal_cta: 'Explore live services',
         nav_faq: 'FAQ',
         nav_trust: 'Safety',
         nav_cta: 'Get the App',
         hero_h1_prefix: 'When you need <span class="hl-muted">someone trusted,</span>',
-        hero_orb_prompt: 'Pick a service to explore',
+        hero_orb_prompt: 'Driver & Errands available now',
         hero_h1_brand: 'Serbisa!',
         hero_sub: 'Days feel lighter when you have someone you can count on. Hand off the chores and take back your time.',
-        hero_footnote: 'Serving Tangerang · Transparent hourly rates with no monthly contract.',
+        hero_footnote: 'Tangerang Soft Open · Driver & Errands live now, more services coming soon.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'Download on App Store',
@@ -2023,21 +2078,21 @@
         app_nav_messages: 'Messages',
         app_nav_profile: 'Profile',
         app_left_title: 'Partner Profile',
-        app_left_role: 'Housekeeping · Tangerang',
+        app_left_role: 'Hourly Driver · Tangerang',
         app_left_stats: '4.9 · 84 jobs',
         app_left_verif: 'ID & background verified',
         app_left_rate_label: 'Hourly rate',
         app_left_rate_val: 'Transparent hourly',
-        app_left_review: '“Super thorough, right on time, and easy to talk to.”',
+        app_left_review: '“Smooth driver, right on time, and knows BSD–Airport routes well.”',
         app_left_reviewer: '— Rina, Gading Serpong',
         app_left_cta: 'Chat & Book',
         app_right_title: 'Booking & Escrow',
         app_right_escrow_label: 'Escrow Protected',
         app_right_escrow_status: '100% Protected',
-        app_right_escrow_sub: 'Housekeeping · 3 hrs · Sari Dewi',
+        app_right_escrow_sub: 'Driver · 3 hrs · Budi Santoso',
         app_right_escrow_note: 'Payment released only once the job is done',
-        app_right_msg1: 'Hi! I am on my way to your place now.',
-        app_right_msg2: 'Great, just check in at the security gate.',
+        app_right_msg1: 'Hi! I am on my way to your pickup point now.',
+        app_right_msg2: 'Great Pak Budi, just check in at the security gate.',
         app_right_msg3: 'Got it, arriving in about 5 minutes.',
         app_right_input: 'Type a message...',
         care_note_lead: 'Peace of mind for your family: ',
@@ -2069,7 +2124,7 @@
         trust3_h2: 'Your money waits until you say "all good."',
         trust3_sub: 'Pay right in the app—we hold it safely until the job’s done and you tap confirm.',
         escrow_meta: 'Escrow Preview · BSD',
-        escrow_order: 'Sample Booking · 3 hrs Housekeeping',
+        escrow_order: 'Sample Booking · 3 hrs Driver',
         esc_s0: 'Held Safely',
         esc_s1: 'Job in Progress',
         esc_s2: 'Tap Confirm',
@@ -2126,9 +2181,21 @@
         skck_badge: 'Police (SKCK)',
         verified_yes: 'Verified',
         verified_no: 'Not yet',
-        ba_heading: 'Work Photos (Before / After)',
-        ba_before: 'Before',
-        ba_after: 'After',
+        driver_tier_heading: 'Driver Category',
+        driver_tier_regular: 'Regular',
+        driver_tier_premium: '★ Premium',
+        driver_skck_title: 'Safer with office-verified SKCK',
+        driver_skck_desc: 'Never just photo uploads—original KTP, SIM A, and SKCK are verified face-to-face at our Tangerang office.',
+        driver_premium_pill: '★ Premium Tier',
+        jasa_card_pill: 'Errands',
+        jasa_card_task_title: 'Unpack & organize moving boxes',
+        jasa_card_task_meta: 'Alam Sutera · 3 hrs',
+        jasa_card_budget_lbl: 'Set your own rate for the task',
+        jasa_card_budget_val: 'Rp 150,000',
+        jasa_applicants_heading: 'Partners Applying',
+        jasa_applicants_hint: 'Pick the best rate & fit',
+        jasa_card_note: 'Works for any task. Compare applicants, check their badges and rates, and pick who fits best.',
+        jasa_btn_pick: 'Choose Partner',
         reviews_heading: 'Real Customer Reviews',
         toggle_orig_show: 'View Original',
         toggle_orig_trans: 'Translate to EN',
@@ -2191,21 +2258,31 @@
         faq_q1: 'SKCK 배지가 초록인 파트너와 회색인 파트너는 왜 다른가요?',
         faq_a1: '모든 파트너는 원본 서류를 들고 땅그랑 사무실을 직접 방문해요. 저희가 서류를 확인하고 대면 면접까지 진행하죠. 모든 확인이 끝나야 초록 배지가 켜지고, 회색은 아직 확인 전이라는 뜻이에요. 꾸밈없이 있는 그대로 보여드려요.',
         faq_q2: '시급과 레벨 1~5 제도는 어떻게 계산되나요?',
-        faq_a2: '시간당 요금은 경력과 실제 고객 후기에 따라 단계적으로 오르는 투명한 레벨 1~5 체계를 따릅니다. KTP 또는 SKCK 인증 배지에 따른 가산분도 명확하게 반영되며, 예약 전 앱에서 최종 시급을 투명하게 확인할 수 있어요.',
+        faq_a2: '시간당 요금은 경력과 실제 고객 후기에 따라 단계적으로 오르는 투명한 레벨 1~5 체계를 따릅니다. KTP 또는 SKCK 인증 배지에 따른 가산분도 명확하게 반영되며, 예약 전 앱에서 최종 시급을 투명하게 확인할 수 있어요. 단, 맞춤 도움 카테고리는 요청 내용에 맞춰 고객이 직접 요금과 이용 시간을 정할 수 있어요.',
         faq_q3: '결제금은 언제 파트너에게 전달되나요?',
         faq_a3: '앱에서 결제하면 세르비사가 금액을 안전하게 보관해요(에스크로). 일이 끝나고 확인을 누른 뒤에야 파트너에게 전달돼요.',
         faq_q4: '취소가 필요하거나 급하게 도움이 필요하면 어떻게 하나요?',
         faq_a4: '24시간 전까지 취소하면 무료(0%), 24시간 이내는 30%, 파트너 도착 후 취소나 노쇼는 100%예요. 문제가 생기면 땅그랑 WhatsApp 상담팀(봇이 아닌 실제 담당자)에게 연락하시고, 긴급 상황에는 앱의 SOS 버튼을 눌러주세요.',
         hero_bubble: '화면의 서비스를 눌러보세요!',
         hero_bubble_react: '{svc}, 바로 보여드릴게요!',
+        hero_bubble_react_soon: '{svc}, 곧 오픈 예정이에요!',
+        soft_open_live_pill: '오픈',
+        soft_open_badge_full: '지금 이용 가능 · 소프트 오픈',
+        coming_soon_heading: '곧 오픈 예정',
+        coming_soon_pill: '예정',
+        coming_soon_badge_full: '곧 오픈 예정 · Coming Soon',
+        coming_soon_orb: '곧 오픈 예정',
+        coming_soon_modal_note_lead: '이 서비스는 다음 단계 오픈을 준비 중이에요. ',
+        coming_soon_modal_note_body: '땅그랑 소프트 오픈 기간에는 드라이버와 맞춤 도움 서비스를 앱에서 바로 예약할 수 있습니다.',
+        coming_soon_modal_cta: '이용 가능한 서비스 보기',
         nav_faq: '자주 묻는 질문',
         nav_trust: '안전',
         nav_cta: '앱 다운로드',
         hero_h1_prefix: '믿을 만한 도움이 <span class="hl-muted">필요할 때,</span>',
-        hero_orb_prompt: '서비스를 눌러 자세히 보기',
+        hero_orb_prompt: '드라이버 · 맞춤 도움 지금 이용 가능',
         hero_h1_brand: 'Serbisa!',
         hero_sub: '좋은 하루는 좋은 선택부터 시작됩니다. 바쁜 일상의 일부를 맡기고, 온전히 나를 위한 시간을 누려보세요.',
-        hero_footnote: '땅그랑 지역 운영 · 월 계약 없는 투명한 시간제 요금.',
+        hero_footnote: '땅그랑 소프트 오픈 · 드라이버 & 맞춤 도움 지금 이용 가능, 추가 서비스 곧 오픈.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'App Store 다운로드',
@@ -2219,7 +2296,7 @@
         app_tile_recovery: '회복 돌봄',
         app_tile_pet: '펫시팅',
         app_tile_driver: '드라이버',
-        app_tile_errand: '심부름',
+        app_tile_errand: '맞춤 도움',
         app_tile_map: '지도',
         app_partners_ready: '활동 가능한 파트너 42명',
         app_nav_home: '홈',
@@ -2228,21 +2305,21 @@
         app_nav_messages: '채팅',
         app_nav_profile: '프로필',
         app_left_title: '파트너 프로필',
-        app_left_role: '가사 도우미 · 땅그랑',
+        app_left_role: '시간제 드라이버 · 땅그랑',
         app_left_stats: '4.9 · 완료 84건',
         app_left_verif: '신분증·범죄경력 검증 완료',
         app_left_rate_label: '시간당 요금',
         app_left_rate_val: '투명한 시간제',
-        app_left_review: '“꼼꼼하게 정리해 주시고 시간 약속도 정확했어요.”',
+        app_left_review: '“운전이 정말 부드럽고 시간 약속도 정확했어요.”',
         app_left_reviewer: '— Rina, 가딩 세르퐁',
         app_left_cta: '채팅 및 예약',
         app_right_title: '예약 및 에스크로',
         app_right_escrow_label: '에스크로 안전 보관',
         app_right_escrow_status: '100% 안전 보관',
-        app_right_escrow_sub: '가사 도우미 · 3시간 · Sari Dewi',
+        app_right_escrow_sub: '드라이버 · 3시간 · Budi Santoso',
         app_right_escrow_note: '작업 완료 확인 후 파트너에게 정산됩니다',
-        app_right_msg1: '안녕하세요, 지금 출발해서 이동 중입니다.',
-        app_right_msg2: '네, 도착하시면 경비실에서 연락 주세요.',
+        app_right_msg1: '안녕하세요, 지금 픽업 장소로 출발해서 이동 중입니다.',
+        app_right_msg2: '네 Budi님, 도착하시면 경비실에서 연락 주세요.',
         app_right_msg3: '알겠습니다, 5분 뒤 도착해요.',
         app_right_input: '메시지를 입력하세요...',
         care_note_lead: '가족을 위한 한 번 더 안심 기준: ',
@@ -2274,7 +2351,7 @@
         trust3_h2: '결제금은 안전하게 대기 중, "오케이" 하면 정산돼요.',
         trust3_sub: '앱에서 간편하게 결제하세요. 일이 다 끝나고 확인을 누를 때까지 안전하게 지켜드려요.',
         escrow_meta: '에스크로 미리보기 · BSD',
-        escrow_order: '예약 예시 · 집안일 3시간',
+        escrow_order: '예약 예시 · 드라이버 3시간',
         esc_s0: '안전 보관',
         esc_s1: '작업 진행',
         esc_s2: '오케이 확인',
@@ -2331,9 +2408,21 @@
         skck_badge: '범죄경력(SKCK)',
         verified_yes: '인증 완료',
         verified_no: '미인증',
-        ba_heading: '작업 사진 (비포 / 애프터)',
-        ba_before: '작업 전',
-        ba_after: '작업 후',
+        driver_tier_heading: '드라이버 등급',
+        driver_tier_regular: '일반',
+        driver_tier_premium: '★ 프리미엄',
+        driver_skck_title: '사무실 대면 검증 SKCK로 더 안심',
+        driver_skck_desc: '사진 제출만이 아닌 땅그랑 오피스 대면 면접을 통해 KTP·운전면허·SKCK 원본을 직접 확인합니다.',
+        driver_premium_pill: '★ 프리미엄 등급',
+        jasa_card_pill: '맞춤 도움',
+        jasa_card_task_title: '이사 박스 정리 및 짐 정돈 도와주실 분',
+        jasa_card_task_meta: '알람 수트라 · 3시간',
+        jasa_card_budget_lbl: '원하는 요금을 직접 설정',
+        jasa_card_budget_val: 'Rp 150,000',
+        jasa_applicants_heading: '지원한 파트너',
+        jasa_applicants_hint: '요금과 프로필 비교 후 선택',
+        jasa_card_note: '어떤 일이든 올릴 수 있어요. 지원한 파트너의 프로필과 요금을 비교해 딱 맞는 분을 고르세요.',
+        jasa_btn_pick: '이 파트너 선택',
         reviews_heading: '실제 고객 후기',
         toggle_orig_show: '원문 보기',
         toggle_orig_trans: '한국어로 번역',
@@ -2357,24 +2446,8 @@
     const servicesData = {
       daily: [
         {
-          key: 'art',
-          img: './assets/clean/card-housekeeping.png',
-          bg: '#E4F2FE',
-          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
-          name: { id: 'ART Per Jam', en: 'Hourly Housekeeping', ko: '집안일 (시간제 가사)' },
-          short: {
-            id: 'Bersih-bersih rutin, cuci piring, setrika, dan merapikan rumah tanpa kontrak bulanan.',
-            en: 'Routine cleaning, dishes, laundry, and tidying up—no monthly contract.',
-            ko: '월 계약 없이 청소, 설거지, 빨래, 다림질을 깔끔하게.'
-          },
-          tasks: {
-            id: ['Sapu, pel, dan lap debu ruang tamu serta kamar tidur', 'Cuci piring dan bersihkan area kompor & dapur', 'Setrika serta lipat pakaian harian dengan rapi', 'Bisa sebutkan apakah ada hewan peliharaan di rumah'],
-            en: ['Sweeping, mopping, and dusting living areas & bedrooms', 'Dishwashing and kitchen counter wipe-down', 'Ironing and neatly folding everyday laundry', 'Indicate whether you have pets at home when booking'],
-            ko: ['거실 및 방 바닥 쓸기, 물걸레질, 먼지 제거', '설거지 및 주방 조리대 정리', '의류 다림질 및 빨래 개기', '예약 시 반려동물 유무도 미리 선택 가능']
-          }
-        },
-        {
           key: 'driver',
+          status: 'main',
           img: './assets/clean/card-driver.png',
           bg: '#E7F8E7',
           rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
@@ -2392,26 +2465,61 @@
         },
         {
           key: 'errand',
+          status: 'main',
           img: './assets/clean/card-errand.png',
           bg: '#FEF1DE',
-          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
-          name: { id: 'Jasa & Titip Belanjaan', en: 'Errands & Personal Tasks', ko: '심부름 · 생활 대행' },
+          rate: { id: 'Tarif & durasi kamu yang tentukan', en: 'You set the rate & duration', ko: '요금과 시간, 고객이 직접 설정' },
+          name: { id: 'Jasa', en: 'Errands', ko: '맞춤 도움' },
           short: {
-            id: 'Titip belanja pasar/supermarket, antre dokumen, atau antar barang penting.',
-            en: 'Grocery shopping, document queues, or urgent local deliveries.',
-            ko: '마트 장보기, 서류 대기, 중요 물품 전달 대행.'
+            id: 'Bukan cuma antre atau titip belanja—posting jasa apa pun yang kamu butuh, lalu tentukan sendiri tarif dan durasinya.',
+            en: 'More than queues or errands—post any task you need a hand with, and set your own rate and duration.',
+            ko: '대기나 장보기뿐만 아니라 필요한 어떤 일이든 자유롭게 요청하고, 요금과 시간도 직접 정해보세요.'
           },
           tasks: {
-            id: ['Belanja kebutuhan harian di supermarket atau pasar segar', 'Antre pengurusan dokumen, klinik, atau pengambilan pesanan', 'Antar barang/dokumen penting area Tangerang', 'Kirim foto struk & update langsung via chat aplikasi'],
-            en: ['Fresh market or supermarket grocery shopping', 'Queuing for documents, clinics, or order pickups', 'Local point-to-point important delivery in Tangerang', 'Live receipt photos & updates via in-app chat'],
-            ko: ['인근 마트·재래시장 식료품 장보기 대행', '관공서·병원 대기 및 물품 픽업', '땅그랑 지역 중요 서류 직접 전달', '앱 채팅으로 영수증 및 진행 사진 실시간 공유']
+            id: [
+              'Bebas untuk jasa apa pun—dari titip belanja, antre, beres-beres, angkat barang, sampai bantuan harian lainnya',
+              'Tentukan sendiri tarif dan durasi kerja sesuai kebutuhan serta budget-mu',
+              'Posting tugasnya, lihat profil & chat dulu, lalu pilih mitra terverifikasi yang paling cocok',
+              'Pembayaran tetap dijaga aman di escrow sampai tugas beres dan kamu klik oke'
+            ],
+            en: [
+              'Open to any kind of task—from shopping, queues, and moving items to event help or custom chores',
+              'Set your own rate and duration upfront to match your task and budget',
+              'Post your task, chat first, and pick the verified partner who fits best',
+              'Payment stays safely in escrow until the job is done and you tap confirm'
+            ],
+            ko: [
+              '장보기·대기·짐 옮기기부터 행사 보조나 일상의 맞춤 요청까지 어떤 일이든 가능',
+              '요청 내용과 예산에 맞춰 요금과 이용 시간을 고객이 직접 설정',
+              '요청을 올린 뒤 검증된 파트너 프로필을 확인하고 채팅 후 직접 선택',
+              '작업이 끝나고 확인을 누를 때까지 결제금은 에스크로로 안전하게 보호'
+            ]
+          }
+        },
+        {
+          key: 'art',
+          status: 'soon',
+          img: './assets/clean/card-housekeeping.png',
+          bg: '#E4F2FE',
+          rate: { id: 'Segera hadir', en: 'Coming soon', ko: '곧 오픈 예정' },
+          name: { id: 'ART Per Jam', en: 'Hourly Housekeeping', ko: '집안일 (시간제 가사)' },
+          short: {
+            id: 'Bersih-bersih rutin, cuci piring, setrika, dan merapikan rumah tanpa kontrak bulanan.',
+            en: 'Routine cleaning, dishes, laundry, and tidying up—no monthly contract.',
+            ko: '월 계약 없이 청소, 설거지, 빨래, 다림질을 깔끔하게.'
+          },
+          tasks: {
+            id: ['Sapu, pel, dan lap debu ruang tamu serta kamar tidur', 'Cuci piring dan bersihkan area kompor & dapur', 'Setrika serta lipat pakaian harian dengan rapi', 'Bisa sebutkan apakah ada hewan peliharaan di rumah'],
+            en: ['Sweeping, mopping, and dusting living areas & bedrooms', 'Dishwashing and kitchen counter wipe-down', 'Ironing and neatly folding everyday laundry', 'Indicate whether you have pets at home when booking'],
+            ko: ['거실 및 방 바닥 쓸기, 물걸레질, 먼지 제거', '설거지 및 주방 조리대 정리', '의류 다림질 및 빨래 개기', '예약 시 반려동물 유무도 미리 선택 가능']
           }
         },
         {
           key: 'pet',
+          status: 'soon',
           img: './assets/clean/card-pet.png',
           bg: '#F3EAFE',
-          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
+          rate: { id: 'Segera hadir', en: 'Coming soon', ko: '곧 오픈 예정' },
           name: { id: 'Jaga Peliharaan', en: 'Pet Care & Walking', ko: '펫시팅' },
           short: {
             id: 'Ajak jalan, beri makan, dan temani anabul saat kamu sedang sibuk.',
@@ -2428,9 +2536,10 @@
       care: [
         {
           key: 'child',
+          status: 'soon',
           img: './assets/clean/card-childcare.png',
           bg: '#FEDFE6',
-          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
+          rate: { id: 'Segera hadir', en: 'Coming soon', ko: '곧 오픈 예정' },
           name: { id: 'Asuh Anak', en: 'Childcare', ko: '아이돌봄' },
           short: {
             id: 'Temani bermain dan menjaga si kecil per jam saat kamu butuh fokus atau ada urusan.',
@@ -2445,9 +2554,10 @@
         },
         {
           key: 'elderly',
+          status: 'soon',
           img: './assets/clean/card-elder.png',
           bg: '#FEF4DD',
-          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
+          rate: { id: 'Segera hadir', en: 'Coming soon', ko: '곧 오픈 예정' },
           name: { id: 'Rawat Lansia', en: 'Elder Care', ko: '노인돌봄' },
           short: {
             id: 'Temani aktivitas harian, makan, dan antar kontrol dengan penuh kesabaran.',
@@ -2462,9 +2572,10 @@
         },
         {
           key: 'recovery',
+          status: 'soon',
           img: './assets/clean/card-recovery.png',
           bg: '#FEE4CC',
-          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
+          rate: { id: 'Segera hadir', en: 'Coming soon', ko: '곧 오픈 예정' },
           name: { id: 'Pemulihan', en: 'Recovery Care', ko: '회복 돌봄' },
           short: {
             id: 'Bantuan makan, kebersihan diri, dan pendampingan tenang masa pemulihan.',
@@ -2479,9 +2590,10 @@
         },
         {
           key: 'disability',
+          status: 'soon',
           img: './assets/clean/card-disability.png',
           bg: '#D4F3EC',
-          rate: { id: 'Tarif per jam transparan', en: 'Transparent hourly rate', ko: '투명한 시간당 요금' },
+          rate: { id: 'Segera hadir', en: 'Coming soon', ko: '곧 오픈 예정' },
           name: { id: 'Pendampingan Disabilitas', en: 'Disability Care', ko: '장애인 돌봄' },
           short: {
             id: 'Bantuan mobilitas, makan, dan kebersihan harian secara aman dan penuh hormat.',
@@ -2498,26 +2610,54 @@
     };
 
     // ------------------------------------------------------------------
-    // 3. HONEST PARTNER PROFILES (SARI DEWI VS RATNA WIJAYA)
+    // 3. HONEST PARTNER PROFILES (BUDI SANTOSO [DRIVER] VS NADIA PUTRI [ERRAND])
     // ------------------------------------------------------------------
     const profilesData = {
       sari: {
         id: 'sari',
-        name: 'Sari Dewi',
-        initials: 'SD',
+        name: 'Budi Santoso',
+        initials: 'BS',
         avatarBg: '#E8FAEF',
         avatarColor: '#0B7A39',
         levelLabel: { id: 'Lv.2 Tekun', en: 'Lv.2 Reliable', ko: 'Lv.2 성실' },
         area: 'BSD & Gading Serpong',
         rating: '4.8',
         jobs: 18,
-        rate: { id: 'Rp 36.000/jam', en: 'Rp 36,000/hr', ko: 'Rp 36,000/시간' },
-        role: { id: 'ART Per Jam · Bersih-bersih & Setrika', en: 'Housekeeping · Cleaning & Ironing', ko: '집안일 · 청소 & 다림질' },
+        rate: { id: 'Rp 40.000/jam', en: 'Rp 40,000/hr', ko: 'Rp 40,000/시간' },
+        role: { id: 'Sopir Per Jam · Matic & Manual', en: 'Hourly Driver · Auto & Manual', ko: '시간제 드라이버 · 오토 & 수동' },
         ktpVerified: true,
-        skckVerified: false,
-        beforeAfter: {
-          beforeLabel: { id: 'Dapur & kompor sebelum dibersihkan', en: 'Kitchen & stove before cleaning', ko: '청소 전 주방과 가스레인지' },
-          afterLabel: { id: 'Dapur kinclong setelah 3 jam sesi', en: 'Spotless kitchen after 3-hour session', ko: '3시간 작업 후 말끔해진 주방' }
+        skckVerified: true,
+        driverTiers: {
+          regular: {
+            rate: { id: 'Rp 40.000/jam', en: 'Rp 40,000/hr', ko: 'Rp 40,000/시간' },
+            role: { id: 'Sopir Reguler · Matic & Manual', en: 'Regular Driver · Auto & Manual', ko: '일반 드라이버 · 오토 & 수동' },
+            title: { id: 'Mobil Harian · Tarif Reguler', en: 'Everyday Cars · Regular Rate', ko: '일반 차량 · 기본 요금' },
+            desc: {
+              id: 'Pas untuk mobilitas harian—antar-jemput bandara, rapat, atau urusan keluarga pakai mobil matic maupun manual.',
+              en: 'Ideal for everyday trips—airport runs, office meetings, or family errands in automatic or manual cars.',
+              ko: '공항 이동, 업무 미팅, 가족 외출 등 일상적인 오토·수동 자차 운전에 딱 맞아요.'
+            },
+            tags: {
+              id: ['SIM A Aktif', 'Matic & Manual', 'Rute Jabodetabek'],
+              en: ['Active SIM A', 'Auto & Manual', 'Greater Jakarta'],
+              ko: ['운전면허 보유', '오토 & 수동', '자보데타벡 노선']
+            }
+          },
+          premium: {
+            rate: { id: 'Rp 65.000/jam', en: 'Rp 65,000/hr', ko: 'Rp 65,000/시간' },
+            role: { id: 'Sopir Premium · Mobil Mewah & EV', en: 'Premium Driver · Luxury & EV Cars', ko: '프리미엄 드라이버 · 고급차 & 전기차' },
+            title: { id: 'Mobil Premium · Tarif Premium', en: 'Premium Cars · Premium Rate', ko: '프리미엄 차량 · 프리미엄 요금' },
+            desc: {
+              id: 'Khusus mobil kelas premium (Alphard, BMW, Mercedes-Benz, Lexus, EV premium) dengan sopir terpilih berpengalaman dan tarif premium.',
+              en: 'Dedicated for luxury & premium vehicles (Alphard, BMW, Mercedes-Benz, Lexus, premium EVs) with seasoned drivers at a premium rate.',
+              ko: '알파드·BMW·벤츠·렉서스·고급 전기차 등 프리미엄 차량 전용으로, 숙련된 전담 드라이버를 프리미엄 요금으로 이용해요.'
+            },
+            tags: {
+              id: ['Khusus Mobil Premium', 'Sopir Terpilih', 'Wajib SKCK Kantor'],
+              en: ['Luxury & EV Ready', 'Vetted Pro Driver', 'Office SKCK Required'],
+              ko: ['프리미엄 차량 전문', '선별된 숙련 기사', '오피스 SKCK 필수']
+            }
+          }
         },
         reviews: [
           {
@@ -2525,11 +2665,11 @@
             date: { id: '4 hari lalu', en: '4 days ago', ko: '4일 전' },
             stars: 5,
             originalLang: 'KO',
-            original: '시간 맞춰 도착했고 주방이랑 거실이 정말 깔끔해졌어요! 다음 주에도 예약할게요.',
+            original: '시간 맞춰 도착했고 공항 가는 길도 정말 부드럽고 안전하게 운전해 주셨어요! 다음에도 예약할게요.',
             translated: {
-              id: 'Datang tepat waktu, dapur dan ruang tamu jadi super bersih! Minggu depan mau pesan lagi.',
-              en: 'Arrived right on time and left the kitchen and living room spotless! Booking again next week.',
-              ko: '시간 맞춰 도착했고 주방이랑 거실이 정말 깔끔해졌어요! 다음 주에도 예약할게요.'
+              id: 'Datang tepat waktu, nyetir ke bandara halus banget dan aman! Lain kali mau pesan lagi.',
+              en: 'Arrived right on time and drove smoothly and safely all the way to the airport! Booking again next time.',
+              ko: '시간 맞춰 도착했고 공항 가는 길도 정말 부드럽고 안전하게 운전해 주셨어요! 다음에도 예약할게요.'
             }
           },
           {
@@ -2537,47 +2677,47 @@
             date: { id: '2 minggu lalu', en: '2 weeks ago', ko: '2주 전' },
             stars: 5,
             originalLang: 'ID',
-            original: 'Ramah dan cekatan, setrikaannya rapi banget. Enak juga karena bisa chat dulu sebelum datang.',
+            original: 'Ramah, hafal rute tol BSD–Sudirman, dan sabar menunggu waktu rapat. Enak karena bisa chat dulu sebelum berangkat.',
             translated: {
-              id: 'Ramah dan cekatan, setrikaannya rapi banget. Enak juga karena bisa chat dulu sebelum datang.',
-              en: 'Friendly and quick, super neat ironing. Also loved being able to chat before the visit.',
-              ko: '친절하고 손이 빠르세요. 다림질도 깔끔했고, 방문 전 미리 채팅할 수 있어서 편했어요.'
+              id: 'Ramah, hafal rute tol BSD–Sudirman, dan sabar menunggu waktu rapat. Enak karena bisa chat dulu sebelum berangkat.',
+              en: 'Friendly, knows BSD–Sudirman toll routes well, and waited patiently during meetings. Loved being able to chat beforehand.',
+              ko: '친절하시고 BSD-수디르만 톨게이트 길을 잘 아세요. 미팅 중에도 차분히 대기해 주셨어요.'
             }
           }
         ],
         chatPresets: {
-          id: ['Halo Bu Sari, untuk bersih-bersih apartemen 2 kamar di BSD kira-kira cukup 3 jam ya?', 'Halo Bu Sari, di rumah saya ada 1 kucing rumahan, apakah nyaman?'],
-          en: ['Hi Sari, would 3 hours be enough for a 2-bedroom apartment in BSD?', 'Hi Sari, we have 1 indoor cat at home—are you comfortable with pets?'],
-          ko: ['안녕하세요 Sari님, BSD 투룸 아파트 청소 3시간이면 충분할까요?', '집에 실내 고양이 한 마리가 있는데 괜찮으실까요?']
+          id: ['Halo Pak Budi, besok pagi bisa antar dari BSD ke Bandara Soetta pakai mobil matic saya?', 'Halo Pak Budi, apakah tersedia untuk standby rapat di Jakarta Selatan selama 5 jam?'],
+          en: ['Hi Pak Budi, are you available tomorrow morning for a BSD to Soetta Airport trip in my automatic car?', 'Hi Pak Budi, could you do a 5-hour standby booking for meetings in South Jakarta?'],
+          ko: ['안녕하세요 Budi님, 내일 오전 BSD에서 수카르노하타 공항까지 자차(오토) 운전 가능하실까요?', '남부 자카르타 미팅 5시간 대기 운전도 가능하신가요?']
         },
         chatReply: {
-          id: 'Halo kak! Cukup banget 3 jam untuk sapu, pel, dapur, dan kamar mandi. Saya juga nyaman dengan kucing kok 😊',
-          en: 'Hi! 3 hours is plenty for sweeping, mopping, kitchen, and bathroom. And I am totally fine with cats 😊',
-          ko: '안녕하세요! 3시간이면 거실·주방·욕실까지 충분합니다. 고양이도 좋아해서 괜찮아요 😊'
+          id: 'Halo kak! Bisa banget, saya terbiasa bawa mobil matic & manual dan siap datang 15 menit lebih awal sebelum berangkat 😊',
+          en: 'Hi! Definitely—I drive both automatic and manual cars and can arrive 15 minutes ahead of pickup 😊',
+          ko: '안녕하세요! 물론 가능합니다. 오토/수동 차량 모두 익숙하고 출발 15분 전에 미리 도착해 대기하겠습니다 😊'
         },
         slots: {
-          id: ['Besok · 08:30 – 11:30', 'Besok · 13:30 – 16:30', 'Sabtu · 09:00 – 12:00'],
-          en: ['Tomorrow · 08:30 – 11:30', 'Tomorrow · 13:30 – 16:30', 'Saturday · 09:00 – 12:00'],
-          ko: ['내일 · 08:30 – 11:30', '내일 · 13:30 – 16:30', '토요일 · 09:00 – 12:00']
+          id: ['Besok · 07:00 – 11:00', 'Besok · 13:00 – 17:00', 'Sabtu · 08:30 – 13:30'],
+          en: ['Tomorrow · 07:00 – 11:00', 'Tomorrow · 13:00 – 17:00', 'Saturday · 08:30 – 13:30'],
+          ko: ['내일 · 07:00 – 11:00', '내일 · 13:00 – 17:00', '토요일 · 08:30 – 13:30']
         }
       },
       ratna: {
         id: 'ratna',
-        name: 'Ratna Wijaya',
-        initials: 'RW',
+        name: 'Nadia Putri',
+        initials: 'NP',
         avatarBg: '#FFF0ED',
         avatarColor: '#9A342A',
         levelLabel: { id: 'Lv.4 Andal', en: 'Lv.4 Trusted Pro', ko: 'Lv.4 베테랑' },
         area: 'Alam Sutera & Karawaci',
         rating: '4.9',
         jobs: 64,
-        rate: { id: 'Rp 46.000/jam', en: 'Rp 46,000/hr', ko: 'Rp 46,000/시간' },
-        role: { id: 'Asuh Anak, Rawat Lansia & ART', en: 'Childcare, Elder Care & Housekeeping', ko: '아이돌봄 · 노인돌봄 & 집안일' },
+        rate: { id: 'Tarif sesuai tugas', en: 'Custom per task', ko: '요청별 맞춤 요금' },
+        role: { id: 'Jasa · Tugas Harian & Custom', en: 'Errands · Any Task & Daily Help', ko: '맞춤 도움 · 생활 대행 & 자유 요청' },
         ktpVerified: true,
         skckVerified: true,
         beforeAfter: {
-          beforeLabel: { id: 'Area bermain anak sebelum dirapikan', en: 'Kids play area before organizing', ko: '정리 전 아이 놀이 공간' },
-          afterLabel: { id: 'Area bermain bersih, aman & tertata rapi', en: 'Clean, safe & neatly organized play area', ko: '안전하고 깔끔하게 정돈된 놀이 공간' }
+          beforeLabel: { id: 'Detail tugas, tarif & durasi dari pelanggan', en: 'Task details, rate & duration set by customer', ko: '고객이 직접 정한 요청 내용·요금·시간' },
+          afterLabel: { id: 'Tugas tuntas + update foto real-time', en: 'Task completed + live photo updates', ko: '요청 완료 + 실시간 사진 공유' }
         },
         reviews: [
           {
@@ -2585,11 +2725,11 @@
             date: { id: '3 hari lalu', en: '3 days ago', ko: '3일 전' },
             stars: 5,
             originalLang: 'EN',
-            original: 'Having both KTP and SKCK verified gave us instant peace of mind. Our toddler warmed up to Ibu Ratna in 5 minutes!',
+            original: 'Having both KTP and SKCK verified gave us instant peace of mind. I posted a 3-hour custom task to unpack moving boxes at my own budget—Nadia handled it smoothly!',
             translated: {
-              id: 'Verifikasi KTP dan SKCK yang lengkap langsung bikin tenang. Anak saya langsung akrab sama Ibu Ratna dalam 5 menit!',
-              en: 'Having both KTP and SKCK verified gave us instant peace of mind. Our toddler warmed up to Ibu Ratna in 5 minutes!',
-              ko: 'KTP와 SKCK 인증이 모두 완료되어 있어 바로 안심됐어요. 아이가 5분 만에 Ratna님과 친해졌어요!'
+              id: 'Verifikasi KTP dan SKCK yang lengkap langsung bikin tenang. Saya posting tugas 3 jam bantu beres-beres kardus pindahan sesuai tarif yang saya tentukan—Nadia kerjainnya rapi banget!',
+              en: 'Having both KTP and SKCK verified gave us instant peace of mind. I posted a 3-hour custom task to unpack moving boxes at my own budget—Nadia handled it smoothly!',
+              ko: 'KTP와 SKCK 인증이 모두 완료되어 있어 바로 안심됐어요. 제가 정한 요금과 3시간 일정으로 이사 짐 정리 요청을 올렸는데 Nadia님이 정말 깔끔하게 도와주셨어요!'
             }
           },
           {
@@ -2597,28 +2737,28 @@
             date: { id: '1 minggu lalu', en: '1 week ago', ko: '1주 전' },
             stars: 5,
             originalLang: 'KO',
-            original: '어머니 병원 동행을 부탁드렸는데 정말 차분하고 세심하게 챙겨주셔서 감사했습니다.',
+            original: '관공서 서류 대기와 마트 장보기를 부탁드렸는데 실시간으로 영수증과 진행 상황을 공유해 주셔서 정말 감사했습니다.',
             translated: {
-              id: 'Minta tolong temani ibu kontrol ke rumah sakit—sabar dan telaten banget, terima kasih banyak!',
-              en: 'Asked her to accompany my mom to the hospital—so calm, patient, and attentive. Truly grateful!',
-              ko: '어머니 병원 동행을 부탁드렸는데 정말 차분하고 세심하게 챙겨주셔서 감사했습니다.'
+              id: 'Minta tolong antre dokumen dan belanja supermarket—update foto struk dan progresnya rapi banget, terima kasih banyak!',
+              en: 'Asked her to queue for documents and grab groceries—her live receipt photos and updates were so thorough. Truly grateful!',
+              ko: '관공서 서류 대기와 마트 장보기를 부탁드렸는데 실시간으로 영수증과 진행 상황을 공유해 주셔서 정말 감사했습니다.'
             }
           }
         ],
         chatPresets: {
-          id: ['Halo Bu Ratna, apakah besok pagi bisa menemani balita 3 tahun selama 4 jam di Alam Sutera?', 'Halo Bu Ratna, apakah bisa bantu temani ibu kontrol ke rumah sakit?'],
-          en: ['Hi Ibu Ratna, are you available tomorrow morning for 4 hours with our 3-year-old in Alam Sutera?', 'Hi Ibu Ratna, could you accompany my mother to a clinic checkup?'],
-          ko: ['안녕하세요 Ratna님, 내일 오전 알람 수트라에서 3살 아이 4시간 돌봄 가능하실까요?', '어머니 병원 외래 진료 동행도 가능하신가요?']
+          id: ['Halo Kak Nadia, besok pagi bisa bantu bereskan & tata barang pindahan 3 jam? Tarif & detail sudah saya posting ya.', 'Halo Kak Nadia, bisa bantu jaga booth acara 4 jam di BSD sesuai tarif di pesanan?'],
+          en: ['Hi Nadia, can you help unpack & organize moving boxes for 3 hours tomorrow? I already posted the rate & details.', 'Hi Nadia, are you free to help run an event booth in BSD for 4 hours at the posted rate?'],
+          ko: ['안녕하세요 Nadia님, 내일 오전 3시간 이사 짐 정리 도와주실 수 있나요? 요금과 내용은 요청글에 올렸어요.', 'BSD 행사 부스 보조 4시간 요청 올렸는데 가능하실까요?']
         },
         chatReply: {
-          id: 'Halo bu/pak! Besok pagi pukul 08:30 saya tersedia. Boleh kabari rutinitas makan atau tidur siangnya supaya saya sesuaikan.',
-          en: 'Hello! I am free tomorrow from 08:30 AM. Feel free to share meal or nap routines so I can match smoothly.',
-          ko: '안녕하세요! 내일 오전 8시 30분부터 가능합니다. 아이 식사나 낮잠 루틴을 알려주시면 맞춰서 준비할게요.'
+          id: 'Halo kak! Besok pagi pukul 08:30 saya tersedia dan sudah cek detail tugas serta tarifnya. Siap bantu sesuai jadwal, nanti saya update foto progres langsung di chat.',
+          en: 'Hello! I am free tomorrow from 08:30 AM and checked your task details and rate. Ready to help on schedule—I will share live photo updates right in chat.',
+          ko: '안녕하세요! 내일 오전 8시 30분부터 가능하며 요청 내용과 요금도 확인했습니다. 일정에 맞춰 진행하고 사진으로 실시간 공유해 드릴게요.'
         },
         slots: {
-          id: ['Besok · 08:30 – 12:30', 'Sabtu · 09:00 – 14:00', 'Minggu · 10:00 – 14:00'],
-          en: ['Tomorrow · 08:30 – 12:30', 'Saturday · 09:00 – 14:00', 'Sunday · 10:00 – 14:00'],
-          ko: ['내일 · 08:30 – 12:30', '토요일 · 09:00 – 14:00', '일요일 · 10:00 – 14:00']
+          id: ['Besok · 08:30 – 11:30', 'Sabtu · 09:00 – 12:00', 'Minggu · 10:00 – 13:00'],
+          en: ['Tomorrow · 08:30 – 11:30', 'Saturday · 09:00 – 12:00', 'Sunday · 10:00 – 13:00'],
+          ko: ['내일 · 08:30 – 11:30', '토요일 · 09:00 – 12:00', '일요일 · 10:00 – 13:00']
         }
       }
     };
@@ -2773,7 +2913,10 @@
       const t = i18n[currentLang];
       const label = t['app_tile_' + tileKey];
       if (!label) return;
-      el.textContent = t.hero_bubble_react.replace('{svc}', label);
+      const found = findService(serviceKey);
+      const isSoon = found && found.item.status === 'soon';
+      const tpl = isSoon && t.hero_bubble_react_soon ? t.hero_bubble_react_soon : t.hero_bubble_react;
+      el.textContent = tpl.replace('{svc}', label);
       box.classList.remove('bubble-pop');
       void box.offsetWidth;
       box.classList.add('bubble-pop');
@@ -2806,7 +2949,11 @@
       const box = document.getElementById('hero-orb-bubble');
       const found = findService(serviceKey);
       if (!el || !box || !found) return;
-      el.textContent = found.item.name[currentLang] + ' · ' + found.item.rate[currentLang];
+      const t = i18n[currentLang];
+      const tileKey = bubbleTileMap[serviceKey];
+      const label = (tileKey && t['app_tile_' + tileKey]) || found.item.name[currentLang];
+      const suffix = found.item.status === 'soon' ? t.coming_soon_orb : t.soft_open_live_pill;
+      el.textContent = label + ' · ' + suffix;
       box.classList.remove('bubble-pop');
       void box.offsetWidth;
       box.classList.add('bubble-pop');
@@ -2918,14 +3065,25 @@
       if (!body || idx < 0) return;
 
       const { item, tab } = all[idx];
+      const isSoon = item.status === 'soon';
       const prevEntry = all[(idx - 1 + all.length) % all.length];
       const nextEntry = all[(idx + 1) % all.length];
       const t = i18n[currentLang];
 
       if (tabsEl) {
+        let addedDivider = false;
         tabsEl.innerHTML = all.map(({ item: s }) => {
           const isActive = s.key === item.key;
-          return `<button type="button" onclick="switchServiceModal('${s.key}')" role="tab" aria-selected="${isActive ? 'true' : 'false'}" class="shrink-0 py-4 text-xs sm:text-sm font-bold border-b-2 transition-colors ${isActive ? 'border-cocoa text-cocoa' : 'border-transparent text-cocoaMuted hover:text-cocoa'}">${s.name[currentLang]}</button>`;
+          const sSoon = s.status === 'soon';
+          let prefix = '';
+          if (sSoon && !addedDivider) {
+            addedDivider = true;
+            prefix = '<span class="shrink-0 h-4 w-px bg-hairline" aria-hidden="true"></span>';
+          }
+          const badgeHtml = sSoon
+            ? `<span class="ml-1.5 text-[9.5px] font-bold px-1.5 py-0.5 rounded-full bg-oat text-cocoaMuted border border-hairline">${t.coming_soon_pill}</span>`
+            : `<span class="ml-1.5 inline-block w-1.5 h-1.5 rounded-full bg-fresh align-middle" aria-hidden="true"></span>`;
+          return `${prefix}<button type="button" onclick="switchServiceModal('${s.key}')" role="tab" aria-selected="${isActive ? 'true' : 'false'}" class="shrink-0 py-4 inline-flex items-center text-xs sm:text-sm font-bold border-b-2 transition-colors ${isActive ? 'border-cocoa text-cocoa' : (sSoon ? 'border-transparent text-cocoaMuted/75 hover:text-cocoa' : 'border-transparent text-cocoaMuted hover:text-cocoa')}"><span>${s.name[currentLang]}</span>${badgeHtml}</button>`;
         }).join('');
       }
 
@@ -2933,6 +3091,20 @@
       const tasksHtml = item.tasks[currentLang]
         .map(task => `<li class="flex items-start gap-2.5 text-sm text-cocoa leading-relaxed">${checkSvg}<span>${task}</span></li>`)
         .join('');
+
+      const statusPillHtml = isSoon
+        ? `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-oat border border-hairline text-xs font-extrabold text-cocoaMuted">${t.coming_soon_badge_full}</span>`
+        : `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-mint border border-fresh/30 text-xs font-extrabold text-freshDeep"><span class="w-1.5 h-1.5 rounded-full bg-fresh"></span><span>${t.soft_open_badge_full}</span></span>`;
+
+      const soonNoticeHtml = isSoon
+        ? `<div class="mb-6 rounded-2xl bg-oat border border-hairline p-4 sm:p-5 flex items-start gap-3">
+            <svg class="w-4 h-4 text-cocoaMuted shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M10 6.5v4l2.5 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p class="text-xs sm:text-sm text-cocoaMuted leading-relaxed"><strong class="text-cocoa">${t.coming_soon_modal_note_lead}</strong>${t.coming_soon_modal_note_body}</p>
+          </div>`
+        : '';
 
       const careNoteHtml = tab === 'care'
         ? `<div class="py-6 border-t border-hairline flex items-start gap-3">
@@ -2943,19 +3115,32 @@
           </div>`
         : '';
 
+      const primaryCtaHtml = isSoon
+        ? `<button type="button" onclick="switchServiceModal('driver')" class="inline-flex items-center justify-center gap-2 bg-cocoa hover:bg-[#2F3137] text-milk text-sm font-bold px-6 py-3 rounded-full transition-colors">
+            <span>${t.coming_soon_modal_cta}</span>
+            <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.5 4m4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>`
+        : `<button type="button" onclick="closeModal('svc-modal'); openDownloadModal();" class="inline-flex items-center justify-center gap-2 bg-fresh hover:bg-freshHover text-white text-sm font-bold px-6 py-3 rounded-full transition-colors">
+            <span>${t.svc_modal_cta}</span>
+            <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.5 4m4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>`;
+
       body.classList.remove('pillar-panel-in');
       void body.offsetWidth;
       body.classList.add('pillar-panel-in');
 
       body.innerHTML = `
         <div class="text-center pb-8">
-          <div class="mx-auto max-w-[320px] sm:max-w-[360px] aspect-[16/10] rounded-[24px] overflow-hidden shadow-warmSm" style="background:${item.bg};">
+          <div class="mx-auto max-w-[320px] sm:max-w-[360px] aspect-[16/10] rounded-[24px] overflow-hidden shadow-warmSm ${isSoon ? 'opacity-85 saturate-[0.82]' : ''}" style="background:${item.bg};">
             <img src="${item.img}" alt="${item.name[currentLang]}" class="w-full h-full object-cover select-none" />
           </div>
-          <h3 class="mt-6 text-2xl sm:text-[32px] font-extrabold text-cocoa tracking-[-0.035em] leading-[1.12]">${item.name[currentLang]}</h3>
-          <p class="mt-2 text-sm sm:text-base font-extrabold text-freshDeep tabular">${item.rate[currentLang]}</p>
+          <div class="mt-5">${statusPillHtml}</div>
+          <h3 class="mt-3 text-2xl sm:text-[32px] font-extrabold text-cocoa tracking-[-0.035em] leading-[1.12]">${item.name[currentLang]}</h3>
+          <p class="mt-2 text-sm sm:text-base font-extrabold ${isSoon ? 'text-cocoaMuted' : 'text-freshDeep'} tabular">${item.rate[currentLang]}</p>
           <p class="mt-3 text-sm sm:text-[15px] text-cocoaMuted leading-relaxed max-w-md mx-auto">${item.short[currentLang]}</p>
         </div>
+
+        ${soonNoticeHtml}
 
         <div class="py-7 border-t border-hairline">
           <h4 class="text-sm sm:text-base font-extrabold text-cocoa">${t.qv_includes}</h4>
@@ -2982,15 +3167,53 @@
             </button>
           </div>
 
-          <button type="button" onclick="closeModal('svc-modal'); openDownloadModal();" class="inline-flex items-center justify-center gap-2 bg-fresh hover:bg-freshHover text-white text-sm font-bold px-6 py-3 rounded-full transition-colors">
-            <span>${t.svc_modal_cta}</span>
-            <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.5 4m4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
+          ${primaryCtaHtml}
         </div>
       `;
     }
 
-    // Side-by-side comparison cards (A: Sari with Before/After, B: Ratna with review + chat first)
+    const jasaApplicantsData = [
+      {
+        id: 'ratna',
+        name: 'Nadia Putri',
+        initials: 'NP',
+        avatarBg: '#FFF0ED',
+        avatarColor: '#9A342A',
+        rating: '4.9',
+        jobs: 64,
+        ktpVerified: true,
+        skckVerified: true,
+        offer: { id: 'Rp 150.000', en: 'Rp 150,000', ko: 'Rp 150,000' },
+        tag: { id: 'Sesuai tarifmu', en: 'Matches budget', ko: '희망 요금 일치' },
+        tagTone: 'mint',
+        note: {
+          id: '“Siap bantu bereskan & tata rapi 3 jam sesuai tarif yang dipasang.”',
+          en: '“Happy to help unpack & organize for 3 hrs at your posted rate.”',
+          ko: '“올려주신 요금으로 3시간 깔끔하게 정리 도와드릴게요.”'
+        }
+      },
+      {
+        id: 'ratna',
+        name: 'Raka Pratama',
+        initials: 'RP',
+        avatarBg: '#EEF2FF',
+        avatarColor: '#3730A3',
+        rating: '4.8',
+        jobs: 31,
+        ktpVerified: true,
+        skckVerified: true,
+        offer: { id: 'Rp 135.000', en: 'Rp 135,000', ko: 'Rp 135,000' },
+        tag: { id: 'Tawar lebih hemat', en: 'Lower offer', ko: '더 합리적인 제안' },
+        tagTone: 'warm',
+        note: {
+          id: '“Saya biasa bantu angkat & tata barang pindahan, besok pagi kosong.”',
+          en: '“Experienced with moving & organizing boxes—free tomorrow morning.”',
+          ko: '“이사 짐 정리 경험 많아요. 내일 오전 바로 가능합니다.”'
+        }
+      }
+    ];
+
+    // Side-by-side comparison cards (A: Budi Santoso Driver with SKCK Office Verification + Regular/Premium tier, B: Jasa customer-set rate + partner offers)
     function renderPartnerShowcase() {
       const a = document.getElementById('partner-card-a');
       const b = document.getElementById('partner-card-b');
@@ -3000,29 +3223,21 @@
 
     function buildPartnerCard(p, variant) {
       const t = i18n[currentLang];
+      const isDriverA = variant === 'a' && p.driverTiers;
+      const tierKey = activeDriverTier === 'premium' ? 'premium' : 'regular';
+      const tier = isDriverA ? p.driverTiers[tierKey] : null;
+      const isPremium = isDriverA && tierKey === 'premium';
+      const displayRole = tier ? tier.role[currentLang] : p.role[currentLang];
+      const displayRate = tier ? tier.rate[currentLang] : p.rate[currentLang];
+
       const badge = (label, ok) => `
         <span class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full border text-[11px] sm:text-xs font-bold ${ok ? 'bg-mint border-fresh/40 text-freshDeep' : 'bg-oat border-hairline text-cocoaMuted'}">
           <span>${ok ? '✓' : '–'}</span><span>${label}</span><span class="font-semibold opacity-80">${ok ? t.verified_yes : t.verified_no}</span>
         </span>`;
 
-      const beforeAfterSvg = activeBeforeAfterTab === 'after'
-        ? `<svg class="w-full aspect-[3/1] sm:aspect-auto sm:h-40 rounded-xl border border-fresh/25 bg-[#F2FDF6]" viewBox="0 0 420 140" fill="none" aria-hidden="true">
-            <rect x="28" y="88" width="364" height="34" rx="10" fill="#FFFFFF" stroke="#DCECE1" stroke-width="2" />
-            <rect x="52" y="42" width="110" height="46" rx="10" fill="#E8FAEF" stroke="#A7E8BE" stroke-width="2" />
-            <rect x="250" y="54" width="118" height="34" rx="8" fill="#FFFDF9" stroke="#DCECE1" stroke-width="2" />
-            <circle cx="195" cy="36" r="14" fill="#00C853" fill-opacity="0.16" />
-            <path d="M189 36L193.5 40.5L202 31.5" stroke="#00C853" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M320 26L324 16M332 32L342 26M336 42L346 42" stroke="#00C853" stroke-width="2.6" stroke-linecap="round" />
-            <text x="210" y="109" text-anchor="middle" fill="#0B7A39" font-size="12" font-weight="700">✓ ${p.beforeAfter.afterLabel[currentLang]}</text>
-          </svg>`
-        : `<svg class="w-full aspect-[3/1] sm:aspect-auto sm:h-40 rounded-xl border border-hairline bg-[#F8F5EE]" viewBox="0 0 420 140" fill="none" aria-hidden="true">
-            <rect x="28" y="88" width="364" height="34" rx="10" fill="#FFFFFF" stroke="#E6E0D4" stroke-width="2" />
-            <rect x="58" y="52" width="66" height="36" rx="8" transform="rotate(-5 58 52)" fill="#EFEAE0" stroke="#D5CCB9" stroke-width="2" />
-            <rect x="136" y="60" width="54" height="28" rx="7" transform="rotate(6 136 60)" fill="#EFEAE0" stroke="#D5CCB9" stroke-width="2" />
-            <circle cx="290" cy="70" r="16" fill="#EFEAE0" stroke="#D5CCB9" stroke-width="2" />
-            <circle cx="332" cy="74" r="12" fill="#EFEAE0" stroke="#D5CCB9" stroke-width="2" />
-            <text x="210" y="109" text-anchor="middle" fill="#78665A" font-size="12" font-weight="600">${p.beforeAfter.beforeLabel[currentLang]}</text>
-          </svg>`;
+      const premiumPill = isPremium
+        ? `<span class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full border border-[#E5C98B] bg-[#FBF2DC] text-[#8A5A12] text-[11px] sm:text-xs font-extrabold">${t.driver_premium_pill}</span>`
+        : '';
 
       const header = `
         <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 sm:gap-4">
@@ -3033,59 +3248,121 @@
                 <h3 class="text-base sm:text-xl font-extrabold text-cocoa leading-tight">${p.name}</h3>
                 <span class="text-[11px] font-bold px-2 py-0.5 sm:px-2.5 rounded-full bg-mint text-freshDeep whitespace-nowrap">${p.levelLabel[currentLang]}</span>
               </div>
-              <p class="text-xs sm:text-sm text-cocoaMuted mt-0.5 leading-snug">${p.role[currentLang]} · ${p.area}</p>
+              <p class="text-xs sm:text-sm text-cocoaMuted mt-0.5 leading-snug">${displayRole} · ${p.area}</p>
             </div>
           </div>
           <div class="flex items-center justify-between sm:block sm:text-right tabular shrink-0 bg-oat/70 sm:bg-transparent border border-hairline/80 sm:border-0 rounded-xl sm:rounded-none px-3 py-2 sm:p-0">
-            <p class="text-sm sm:text-lg font-extrabold text-cocoa">${p.rate[currentLang]}</p>
+            <p class="text-sm sm:text-lg font-extrabold ${isPremium ? 'text-[#8A5A12]' : 'text-cocoa'}">${displayRate}</p>
             <p class="text-xs text-cocoaMuted sm:mt-0.5"><strong class="text-cocoa">★ ${p.rating}</strong> · ${p.jobs} ${t.jobs_unit}</p>
           </div>
         </div>
         <div class="mt-3.5 sm:mt-5 flex flex-wrap gap-2 sm:gap-2.5">
           ${badge(t.ktp_badge, p.ktpVerified)}
           ${badge(t.skck_badge, p.skckVerified)}
+          ${premiumPill}
         </div>`;
 
       if (variant === 'a') {
+        const tierTagsHtml = tier.tags[currentLang]
+          .map(tag => `<span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold ${isPremium ? 'bg-white/90 border border-[#E6D3A8] text-[#7A4F0F]' : 'bg-surface border border-hairline text-cocoaMuted'}">${tag}</span>`)
+          .join('');
+
         return `
           ${header}
-          <div class="mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-hairline">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-cocoaMuted">${t.ba_heading}</p>
-              <div class="inline-flex bg-oat border border-hairline rounded-full p-0.5 text-[11px] font-bold shrink-0">
-                <button type="button" onclick="setBeforeAfterTab('before')" class="px-2.5 sm:px-3 py-1 rounded-full transition-colors ${activeBeforeAfterTab === 'before' ? 'bg-surface text-cocoa shadow-sm' : 'text-cocoaMuted hover:text-cocoa'}">${t.ba_before}</button>
-                <button type="button" onclick="setBeforeAfterTab('after')" class="px-2.5 sm:px-3 py-1 rounded-full transition-colors ${activeBeforeAfterTab === 'after' ? 'bg-fresh text-white' : 'text-cocoaMuted hover:text-cocoa'}">${t.ba_after}</button>
+          <div class="mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-hairline flex-1 flex flex-col gap-3.5">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-cocoaMuted">${t.driver_tier_heading}</p>
+                <div class="inline-flex bg-oat border border-hairline rounded-full p-0.5 text-[11px] font-bold shrink-0">
+                  <button type="button" onclick="setDriverTier('regular')" class="px-2.5 sm:px-3 py-1 rounded-full transition-colors ${!isPremium ? 'bg-surface text-cocoa shadow-sm' : 'text-cocoaMuted hover:text-cocoa'}">${t.driver_tier_regular}</button>
+                  <button type="button" onclick="setDriverTier('premium')" class="px-2.5 sm:px-3 py-1 rounded-full transition-colors ${isPremium ? 'bg-[#3F4147] text-[#FDE8B6] shadow-sm' : 'text-cocoaMuted hover:text-cocoa'}">${t.driver_tier_premium}</button>
+                </div>
+              </div>
+              <div class="p-3.5 sm:p-4 rounded-2xl border transition-colors ${isPremium ? 'bg-[#FDF8EC] border-[#E6D3A8]' : 'bg-milk border-hairline'}">
+                <p class="text-xs sm:text-sm font-extrabold ${isPremium ? 'text-[#6E450B]' : 'text-cocoa'}">${tier.title[currentLang]}</p>
+                <p class="mt-1.5 text-xs sm:text-[13px] ${isPremium ? 'text-[#6B5B44]' : 'text-cocoaMuted'} leading-relaxed">${tier.desc[currentLang]}</p>
+                <div class="mt-3 flex flex-wrap gap-1.5">${tierTagsHtml}</div>
               </div>
             </div>
-            ${beforeAfterSvg}
+
+            <div class="mt-auto p-3 sm:p-3.5 rounded-2xl bg-mint/65 border border-fresh/25 flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-freshDeep shrink-0 mt-0.5" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 2.5L4 5v4.5c0 4 2.6 6.8 6 8 3.4-1.2 6-4 6-8V5l-6-2.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M7.5 10l1.7 1.7 3.5-3.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div class="min-w-0">
+                <p class="text-xs font-extrabold text-freshDeep leading-snug">${t.driver_skck_title}</p>
+                <p class="mt-0.5 text-[11.5px] sm:text-xs text-cocoaMuted leading-relaxed">${t.driver_skck_desc}</p>
+              </div>
+            </div>
           </div>`;
       }
 
-      const r = p.reviews[0];
-      const textToShow = reviewShowOriginal ? r.original : r.translated[currentLang];
-      return `
-        ${header}
-        <div class="mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-hairline">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-cocoaMuted">${t.reviews_heading}</p>
-            <button type="button" onclick="toggleReviewOriginal()" class="text-xs font-bold text-freshDeep hover:underline shrink-0">文A ${reviewShowOriginal ? t.toggle_orig_trans : t.toggle_orig_show}</button>
-          </div>
-          <div class="p-3 sm:p-3.5 rounded-2xl bg-milk border border-hairline">
-            <div class="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 text-xs">
-              <div class="flex items-center gap-2"><span class="font-extrabold text-cocoa">${r.author}</span><span class="text-[#F59E0B] tracking-tight">${'★'.repeat(r.stars)}</span></div>
-              <span class="text-[11px] sm:text-xs text-cocoaMuted">${r.date[currentLang]} · ${r.originalLang}</span>
+      const selectedApp = jasaApplicantsData[activeJasaApplicant] || jasaApplicantsData[0];
+      const applicantsHtml = jasaApplicantsData.map((app, idx) => {
+        const isSelected = idx === activeJasaApplicant;
+        const tagCls = app.tagTone === 'mint' ? 'text-freshDeep' : 'text-[#8A5A12]';
+        return `
+          <button type="button" onclick="setJasaApplicant(${idx})" aria-pressed="${isSelected ? 'true' : 'false'}" class="w-full text-left p-3 sm:p-3.5 rounded-2xl border transition-all duration-150 ${isSelected ? 'bg-mint/45 border-fresh/50 shadow-warmSm' : 'bg-milk border-hairline hover:border-cocoaMuted/40 hover:bg-oat/50'}">
+            <div class="flex items-start justify-between gap-2.5">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-extrabold text-xs border border-hairline shrink-0" style="background:${app.avatarBg}; color:${app.avatarColor};">${app.initials}</div>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="text-xs sm:text-sm font-extrabold text-cocoa truncate">${app.name}</span>
+                    <span class="text-[11px] font-bold text-cocoaMuted">★ ${app.rating} · ${app.jobs}</span>
+                  </div>
+                  <p class="mt-0.5 text-[11px] font-bold text-freshDeep">✓ ${t.ktp_badge} · ✓ ${t.skck_badge}</p>
+                </div>
+              </div>
+              <div class="text-right tabular shrink-0">
+                <p class="text-xs sm:text-sm font-extrabold text-cocoa">${app.offer[currentLang]}</p>
+                <p class="mt-0.5 text-[11px] font-bold ${tagCls}">${app.tag[currentLang]}</p>
+              </div>
             </div>
-            <p class="mt-1.5 text-xs sm:text-sm text-cocoa leading-relaxed">${textToShow}</p>
+            <p class="mt-2 text-[11.5px] sm:text-xs text-cocoaMuted leading-relaxed">${app.note[currentLang]}</p>
+          </button>`;
+      }).join('');
+
+      return `
+        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 sm:gap-4">
+          <div class="min-w-0 flex-1">
+            <p class="text-xs font-extrabold text-freshDeep">${t.jasa_card_pill}</p>
+            <h3 class="mt-1 text-base sm:text-[19px] font-extrabold text-cocoa leading-snug tracking-[-0.015em]">${t.jasa_card_task_title}</h3>
+            <p class="mt-1 text-xs sm:text-[13px] text-cocoaMuted leading-snug">${t.jasa_card_task_meta}</p>
+          </div>
+          <div class="flex items-center justify-between gap-3 sm:block sm:text-right tabular shrink-0 bg-oat/70 sm:bg-transparent border border-hairline/80 sm:border-0 rounded-xl sm:rounded-none px-3 py-2 sm:p-0">
+            <p class="text-sm sm:text-lg font-extrabold text-cocoa">${t.jasa_card_budget_val}</p>
+            <p class="text-[11px] sm:text-xs text-cocoaMuted sm:mt-0.5 leading-snug sm:max-w-[145px] sm:ml-auto">${t.jasa_card_budget_lbl}</p>
           </div>
         </div>
-        <div class="mt-4 sm:mt-5 flex flex-col sm:flex-row gap-2.5 sm:gap-3">
-          <button type="button" onclick="openChatModal('${p.id}')" class="w-full sm:flex-1 inline-flex items-center justify-center gap-2 bg-milk hover:bg-oat text-cocoa border border-hairline text-sm font-bold py-3 px-4 rounded-full transition-colors">${t.btn_chat_first}</button>
-          <button type="button" onclick="openScheduleModal('${p.id}')" class="w-full sm:flex-1 inline-flex items-center justify-center bg-fresh hover:bg-freshHover text-white text-sm font-bold py-3 px-4 rounded-full transition-colors">${t.btn_view_schedule} →</button>
+
+        <div class="mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-hairline flex-1 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-cocoaMuted">${t.jasa_applicants_heading} (${jasaApplicantsData.length})</p>
+            <span class="text-[11px] font-bold text-freshDeep">${t.jasa_applicants_hint}</span>
+          </div>
+
+          <div class="space-y-2.5">
+            ${applicantsHtml}
+          </div>
+
+          <p class="mt-3 text-[11.5px] sm:text-xs text-cocoaMuted leading-relaxed">${t.jasa_card_note}</p>
+
+          <div class="mt-auto pt-4 flex flex-col sm:flex-row gap-2.5 sm:gap-3">
+            <button type="button" onclick="openChatModal('${selectedApp.id}')" class="w-full sm:flex-1 inline-flex items-center justify-center gap-2 bg-milk hover:bg-oat text-cocoa border border-hairline text-sm font-bold py-3 px-4 rounded-full transition-colors">${t.btn_chat_first}</button>
+            <button type="button" onclick="openDownloadModal()" class="w-full sm:flex-1 inline-flex items-center justify-center bg-fresh hover:bg-freshHover text-white text-sm font-bold py-3 px-4 rounded-full transition-colors">${t.jasa_btn_pick} →</button>
+          </div>
         </div>`;
     }
 
-    function setBeforeAfterTab(tab) {
-      activeBeforeAfterTab = tab;
+    function setJasaApplicant(idx) {
+      activeJasaApplicant = idx;
+      renderPartnerShowcase();
+    }
+
+    function setDriverTier(tier) {
+      activeDriverTier = tier;
       renderPartnerShowcase();
     }
 
@@ -3105,18 +3382,18 @@
         verifiedBtn: 'SKCK Hijau',
         pendingBtn: 'SKCK Abu-abu',
         verified: {
-          initials: 'RW',
-          name: 'Ratna Wijaya',
-          meta: 'Lv.4 · 64 pesanan · BSD & Alam Sutera',
+          initials: 'NP',
+          name: 'Nadia Putri',
+          meta: 'Lv.4 · 64 pesanan · Jasa · Alam Sutera',
           ktp: 'KTP Asli',
           skck: 'SKCK Resmi',
           stamp: 'Diverifikasi langsung di Kantor Cibodas · 14 Okt',
           note: 'Kedua lencana menyala hijau karena berkas fisik KTP & SKCK asli sudah dicocokkan tim kami saat wawancara.'
         },
         pending: {
-          initials: 'SD',
-          name: 'Sari Dewi',
-          meta: 'Lv.2 · 18 pesanan · Gading Serpong',
+          initials: 'BS',
+          name: 'Budi Santoso',
+          meta: 'Lv.2 · 18 pesanan · Sopir · Gading Serpong',
           ktp: 'KTP Asli',
           skck: 'SKCK Belum',
           stamp: 'KTP & wawancara tuntas · SKCK menunggu kunjungan berkas',
@@ -3127,18 +3404,18 @@
         verifiedBtn: 'Green SKCK',
         pendingBtn: 'Grey SKCK',
         verified: {
-          initials: 'RW',
-          name: 'Ratna Wijaya',
-          meta: 'Lv.4 · 64 jobs · BSD & Alam Sutera',
+          initials: 'NP',
+          name: 'Nadia Putri',
+          meta: 'Lv.4 · 64 jobs · Errands · Alam Sutera',
           ktp: 'Original KTP',
           skck: 'Official SKCK',
           stamp: 'Verified in person at Cibodas Office · Oct 14',
           note: 'Both badges turn green only after our team inspects the physical KTP & SKCK documents face-to-face.'
         },
         pending: {
-          initials: 'SD',
-          name: 'Sari Dewi',
-          meta: 'Lv.2 · 18 jobs · Gading Serpong',
+          initials: 'BS',
+          name: 'Budi Santoso',
+          meta: 'Lv.2 · 18 jobs · Driver · Gading Serpong',
           ktp: 'Original KTP',
           skck: 'SKCK Pending',
           stamp: 'ID & interview done · SKCK not yet submitted',
@@ -3149,18 +3426,18 @@
         verifiedBtn: '초록 SKCK',
         pendingBtn: '회색 SKCK',
         verified: {
-          initials: 'RW',
-          name: 'Ratna Wijaya',
-          meta: 'Lv.4 · 64건 완료 · BSD & Alam Sutera',
+          initials: 'NP',
+          name: 'Nadia Putri',
+          meta: 'Lv.4 · 64건 완료 · 맞춤 도움 · Alam Sutera',
           ktp: 'KTP 원본',
           skck: 'SKCK 인증',
           stamp: '치보다스 오피스 대면 확인 완료 · 10월 14일',
           note: '원본 KTP와 SKCK 서류를 오피스에서 직접 대조하고 면접을 마쳐야만 두 배지가 모두 초록색으로 켜집니다.'
         },
         pending: {
-          initials: 'SD',
-          name: 'Sari Dewi',
-          meta: 'Lv.2 · 18건 완료 · Gading Serpong',
+          initials: 'BS',
+          name: 'Budi Santoso',
+          meta: 'Lv.2 · 18건 완료 · 드라이버 · Gading Serpong',
           ktp: 'KTP 원본',
           skck: 'SKCK 미인증',
           stamp: '신분증·면접 완료 · SKCK 서류 확인 전',
@@ -3182,7 +3459,7 @@
       {
         badge: { id: 'Sedang Berjalan', en: 'In Progress', ko: '작업 진행 중' },
         badgeClass: 'bg-oat text-cocoa border border-hairline',
-        line1: { id: 'Sesi 3 Jam ART sedang berlangsung', en: '3-hour housekeeping session live', ko: '집안일 3시간 예약 진행 중' },
+        line1: { id: 'Sesi 3 Jam Sopir sedang berlangsung', en: '3-hour driver session live', ko: '드라이버 3시간 예약 진행 중' },
         line2: { id: 'Butuh bantuan? CS & SOS aktif di layar ini.', en: 'Need help? Local CS & SOS stay one tap away.', ko: '도움이 필요하면 상담팀·SOS가 바로 연결돼요.' },
         cta: { id: 'Lanjut ke Klik Oke', en: 'Next: Tap Confirm', ko: '다음: 오케이 확인' },
         icon: 'next',
@@ -3801,13 +4078,13 @@
         const minGapPx = Math.max(14, Math.min(34, W * 0.025));
         const minDiagDy = Math.max(12, wingHeight * 0.045);
 
-        // Build weight-balanced Top & Bottom matrix size pairs per side:
-        // One matrix gets (Big + Small), the other gets (MidA + MidB)
+        // Build Soft-Open weighted pairs per side:
+        // One big hero slot (guaranteed for Main: Driver on Left, Errand on Right) + 3 smaller supplementary slots
         const makeBalancedSidePairs = preferBigOnTop => {
-          const big = { maxPx: Math.round(randBetween(136, 152)), minPx: Math.round(randBetween(76, 84)), vw: 10.6, depth: 'living-bubble-fg' };
-          const midA = { maxPx: Math.round(randBetween(112, 126)), minPx: Math.round(randBetween(64, 72)), vw: 8.8, depth: '' };
-          const midB = { maxPx: Math.round(randBetween(96, 110)), minPx: Math.round(randBetween(58, 66)), vw: 7.8, depth: '' };
-          const small = { maxPx: Math.round(randBetween(78, 92)), minPx: Math.round(randBetween(50, 58)), vw: 6.4, depth: 'living-bubble-bg' };
+          const big = { isMainSlot: true, maxPx: Math.round(randBetween(144, 158)), minPx: Math.round(randBetween(86, 94)), vw: 11.0, depth: 'living-bubble-fg' };
+          const midA = { isMainSlot: false, maxPx: Math.round(randBetween(96, 108)), minPx: Math.round(randBetween(58, 66)), vw: 7.6, depth: '' };
+          const midB = { isMainSlot: false, maxPx: Math.round(randBetween(84, 96)), minPx: Math.round(randBetween(54, 60)), vw: 6.8, depth: '' };
+          const small = { isMainSlot: false, maxPx: Math.round(randBetween(74, 84)), minPx: Math.round(randBetween(48, 54)), vw: 6.0, depth: 'living-bubble-bg' };
           const bigSmallPair = shuffle([big, small]);
           const midPair = shuffle([midA, midB]);
           return preferBigOnTop
@@ -3951,15 +4228,26 @@
         const leftBigOnTop = Math.random() < 0.5;
         const rightBigOnTop = Math.random() < 0.72 ? !leftBigOnTop : leftBigOnTop;
 
-        const placements = shuffle([
+        const allPlacements = [
           ...sampleStratifiedWing('left', makeBalancedSidePairs(leftBigOnTop)),
           ...sampleStratifiedWing('right', makeBalancedSidePairs(rightBigOnTop)),
-        ]);
+        ];
+
+        // Assign the 2 Main Soft-Open bubbles (driver & errand) to the 2 biggest foreground slots (1 left, 1 right),
+        // and shuffle the 6 supplementary Coming Soon bubbles across the remaining 6 slots.
+        const mainPlacements = shuffle(allPlacements.filter(p => p.spec.isMainSlot));
+        const soonPlacements = shuffle(allPlacements.filter(p => !p.spec.isMainSlot));
+        const mainButtons = buttons.filter(b => b.getAttribute('data-service-status') === 'main');
+        const soonButtons = shuffle(buttons.filter(b => b.getAttribute('data-service-status') !== 'main'));
+
+        const pairedEntries = [
+          ...mainButtons.map((btn, i) => ({ btn, item: mainPlacements[i] })),
+          ...soonButtons.map((btn, i) => ({ btn, item: soonPlacements[i] })),
+        ];
 
         const posOrSizeRe = /^(?:(?:sm|md|lg|xl|2xl):)?(?:left|right|top|bottom|w|h)-\[.+?\]$/;
 
-        buttons.forEach((btn, idx) => {
-          const item = placements[idx];
+        pairedEntries.forEach(({ btn, item }) => {
           if (!item) return;
           const spec = item.spec;
 
@@ -3994,13 +4282,6 @@
           btn.style.setProperty('--rot', (signRot * (1.3 + Math.random() * 1.1)).toFixed(1) + 'deg');
           btn.style.setProperty('--dur', (9.4 + Math.random() * 3.2).toFixed(2) + 's');
         });
-      }
-
-      // Also gently shuffle mobile 4x2 bubble grid order on load
-      const mobileGrid = document.querySelector('#hero-constellation .grid.md\\:hidden');
-      if (mobileGrid) {
-        const mobileBtns = shuffle(Array.from(mobileGrid.children));
-        mobileBtns.forEach(btn => mobileGrid.appendChild(btn));
       }
     }
 
