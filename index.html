@@ -370,6 +370,16 @@
       opacity: 0;
       transform: translate3d(0, 8px, 0) scale(0.9);
     }
+    html.hero-intro-active #hero-sebi-orb {
+      animation: none;
+      transition:
+        opacity 520ms cubic-bezier(0.22, 1, 0.36, 1),
+        transform 640ms cubic-bezier(0.34, 1.28, 0.64, 1);
+    }
+    html.hero-intro-active:not(.hero-intro-sebi-in) #hero-sebi-orb {
+      opacity: 0;
+      transform: scale(0.76);
+    }
     html.hero-intro-active #hero .hero-orbit-bubble:not(.hero-bubble-settled) {
       animation: none;
     }
@@ -467,13 +477,50 @@
 
   <main>
     <!-- ================================================================== -->
-    <!-- 1. HERO: 2-SERVICE LAUNCH SPOTLIGHT + CENTERPIECE SEBI             -->
+    <!-- 1. HERO: PILIHAN A 2-LINE LOCKUP + WIDE FREE-SPIRITED CONSTELLATION -->
     <!-- ================================================================== -->
     <section id="hero" class="relative overflow-x-clip min-h-[calc(100vh-72px)] min-h-[calc(100svh-72px)] flex flex-col pt-0 pb-6 sm:pb-8 lg:pb-10 px-2.5 sm:px-3.5 lg:px-4 bg-milk">
       <div id="hero-stage" class="relative flex-1 flex flex-col justify-center w-full rounded-b-[28px] sm:rounded-b-[36px] lg:rounded-b-[44px] overflow-hidden" style="background: linear-gradient(180deg, #FFFDF9 0%, #FFFDF9 26%, #FDFBF5 64%, #F8F5ED 100%);">
-        <div id="hero-content" class="relative z-20 w-full max-w-[1060px] mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-9 sm:pt-14 sm:pb-11 lg:pt-[clamp(2.75rem,7vh,5rem)] lg:pb-[clamp(2rem,4.5vh,3.25rem)]">
-        <!-- Centered 2-Line Headline & Concrete Subcopy -->
-        <div id="hero-intro-top" class="relative z-20 max-w-3xl mx-auto flex flex-col items-center text-center">
+        <!-- Wide Free-Spirited Desktop Bubble Canvas spreading horizontally across the full Left & Right wings -->
+        <div id="hero-wide-bubbles" class="hidden md:block pointer-events-none absolute inset-x-2 sm:inset-x-4 lg:inset-x-5 inset-y-0 max-w-[1680px] mx-auto z-10">
+          <!-- LEFT WING: Main (Sopir) + 3 Supplementary (Coming Soon) -->
+          <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[2%] top-[44%] living-bubble living-bubble-fg hero-orbit-bubble w-[94px] h-[94px] lg:w-[136px] lg:h-[136px] xl:w-[154px] xl:h-[154px] rounded-full bg-[#E7F8E7] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 8px; --rot: -1.6deg; --dur: 11.4s; --delay: -3.8s;">
+            <img src="./assets/clean/tile-driver.png" alt="Sopir" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="art" data-service-status="soon" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[16%] top-[41%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[60px] h-[60px] lg:w-[74px] lg:h-[74px] xl:w-[84px] xl:h-[84px] rounded-full bg-[#E4F2FE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 9px; --rot: 1.8deg; --dur: 10.2s; --delay: -0.7s;">
+            <img src="./assets/clean/tile-housekeeping.png" alt="ART Per Jam" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="child" data-service-status="soon" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[24%] top-[61%] living-bubble living-bubble-soon hero-orbit-bubble w-[68px] h-[68px] lg:w-[90px] lg:h-[90px] xl:w-[102px] xl:h-[102px] rounded-full bg-[#FEDFE6] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: 1.9deg; --dur: 10.6s; --delay: -2.3s;">
+            <img src="./assets/clean/tile-childcare.png" alt="Asuh Anak" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="pet" data-service-status="soon" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[11%] top-[67%] living-bubble living-bubble-soon hero-orbit-bubble w-[66px] h-[66px] lg:w-[86px] lg:h-[86px] xl:w-[96px] xl:h-[96px] rounded-full bg-[#F3EAFE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: -2.0deg; --dur: 9.8s; --delay: -1.5s;">
+            <img src="./assets/clean/tile-pet.png" alt="Jaga Hewan" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <!-- RIGHT WING: Main (Jasa) + 3 Supplementary (Coming Soon) -->
+          <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[2%] top-[55%] living-bubble living-bubble-fg hero-orbit-bubble w-[94px] h-[94px] lg:w-[136px] lg:h-[136px] xl:w-[154px] xl:h-[154px] rounded-full bg-[#FEF0DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 9px; --rot: 1.5deg; --dur: 11.8s; --delay: -1.8s;">
+            <img src="./assets/clean/tile-errand.png" alt="Jasa" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="recovery" data-service-status="soon" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[13%] top-[40%] living-bubble living-bubble-soon hero-orbit-bubble w-[68px] h-[68px] lg:w-[90px] lg:h-[90px] xl:w-[102px] xl:h-[102px] rounded-full bg-[#FEE4CC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: -1.7deg; --dur: 10.8s; --delay: -0.4s;">
+            <img src="./assets/clean/tile-recovery.png" alt="Pemulihan" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="disability" data-service-status="soon" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[25%] top-[50%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[58px] h-[58px] lg:w-[72px] lg:h-[72px] xl:w-[82px] xl:h-[82px] rounded-full bg-[#D4F3EC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: 2.0deg; --dur: 9.6s; --delay: -2.9s;">
+            <img src="./assets/clean/tile-disability.png" alt="Disabilitas" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+
+          <button type="button" data-hero-bubble="elderly" data-service-status="soon" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[17%] top-[67%] living-bubble living-bubble-soon hero-orbit-bubble w-[66px] h-[66px] lg:w-[86px] lg:h-[86px] xl:w-[96px] xl:h-[96px] rounded-full bg-[#FEF4DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 8px; --rot: -1.9deg; --dur: 10.4s; --delay: -3.4s;">
+            <img src="./assets/clean/tile-elder.png" alt="Rawat Lansia" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+          </button>
+        </div>
+
+        <div id="hero-content" class="relative z-20 pointer-events-none w-full max-w-[1180px] mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10 sm:pt-20 sm:pb-12 lg:pt-[clamp(3.5rem,9vh,6.5rem)] lg:pb-[clamp(2.5rem,5vh,4rem)]">
+        <!-- Centered 2-Line Headline & Subcopy -->
+        <div id="hero-intro-top" class="pointer-events-auto relative z-20 md:w-fit max-w-3xl mx-auto flex flex-col items-center text-center">
           <h1>
             <span data-i18n="hero_h1_prefix" class="hero-prefix block">Saat butuh orang <span class="hl-muted">terpercaya,</span></span>
             <span class="hero-brand relative inline-block whitespace-nowrap mt-1.5 sm:mt-2">
@@ -481,29 +528,18 @@
             </span>
           </h1>
 
-          <p data-i18n="hero_sub" class="mt-4 sm:mt-5 text-[15px] sm:text-[17px] text-cocoaMuted leading-[1.68] max-w-[540px]">
-            Mulai dari Sopir Per Jam hingga bantuan Jasa harian—mitra terverifikasi siap diandalkan, biar kamu bisa nikmati waktumu.
+          <p data-i18n="hero_sub" class="mt-4 sm:mt-5 text-[15px] sm:text-[17px] text-cocoaMuted leading-[1.68] max-w-[490px]">
+            Hari terasa lebih menyenangkan saat ada yang bisa diandalkan. Serahkan pekerjaanmu, dan nikmati waktu untuk dirimu sendiri.
           </p>
         </div>
 
-        <!-- KEY VISUAL: 3 Aligned Bubbles (Sopir — Sebi — Jasa) -->
-        <div id="hero-constellation" class="relative z-20 mt-8 sm:mt-10 lg:mt-11 w-full max-w-[780px] mx-auto pt-10 sm:pt-12 flex items-start justify-center gap-3.5 sm:gap-9 lg:gap-14">
+        <!-- KEY VISUAL: Centerpiece Sebi (+ Mobile 4x2 Interactive Bubble Grid) -->
+        <div id="hero-constellation" class="pointer-events-auto relative z-20 mt-7 sm:mt-9 lg:mt-10 md:w-fit mx-auto flex flex-col items-center justify-center gap-6">
 
-          <!-- LEFT BUBBLE: SOPIR PER JAM -->
-          <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="group flex flex-col items-center text-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh rounded-3xl w-[104px] sm:w-[168px] lg:w-[196px]">
-            <div class="h-[116px] sm:h-[172px] lg:h-[208px] flex items-center justify-center">
-              <span data-trio-slot="driver" class="relative shrink-0 living-bubble living-bubble-fg hero-orbit-bubble w-[92px] h-[92px] sm:w-[144px] sm:h-[144px] lg:w-[172px] lg:h-[172px] rounded-full bg-[#E7F8E7] overflow-hidden block" style="--ox: 0px; --oy: 0px; --dx: -4px; --dy: 7px; --rot: -1.6deg; --dur: 10.4s; --delay: -1.2s;">
-                <img src="./assets/clean/tile-driver.png" alt="Sopir Per Jam" class="living-bubble-img w-full h-full object-cover" loading="eager" />
-              </span>
-            </div>
-            <span data-i18n="hero_card_driver_title" class="hero-mobile-caption mt-2.5 sm:mt-3.5 font-display font-extrabold text-cocoa group-hover:text-freshDeep text-[13px] sm:text-[16px] lg:text-[17px] leading-tight tracking-[-0.015em] transition-colors">Sopir Per Jam</span>
-            <span data-i18n="hero_card_driver_short" class="hero-mobile-caption hidden sm:block mt-1 text-[12.5px] text-cocoaMuted leading-snug">Antar-jemput pakai mobilmu</span>
-          </button>
-
-          <!-- CENTER BUBBLE: SEBI + Live Reactive Speech Bubble -->
-          <div data-mascot-stage="slot-4" class="relative shrink-0 flex flex-col items-center">
-            <div class="relative h-[116px] sm:h-[172px] lg:h-[208px] w-[116px] sm:w-[172px] lg:w-[208px] flex items-center justify-center">
-              <!-- Reactive Speech Bubble -->
+          <!-- Centerpiece: SLOT 4 — CHATTING SEBI + Live Reactive Speech Bubble -->
+          <div data-mascot-stage="slot-4" class="relative shrink-0 w-44 sm:w-48 lg:w-[216px] flex flex-col items-center pt-11 sm:pt-12">
+            <div class="relative w-44 h-44 sm:w-48 sm:h-48 lg:w-[216px] lg:h-[216px]">
+              <!-- Reactive Speech Bubble (Out of horizontal flow so surrounding bubbles never shift) -->
               <div class="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-full mb-3 z-20 flex justify-center w-max max-w-[calc(100vw-2rem)]">
                 <div id="hero-orb-bubble" class="relative bg-surface border border-hairline rounded-2xl px-4 py-1.5 text-xs sm:text-[13px] font-bold text-cocoa shadow-warmSm max-w-full">
                   <span id="hero-orb-bubble-text" data-i18n="hero_orb_prompt" class="block whitespace-nowrap truncate">Sopir &amp; Jasa tersedia sekarang</span>
@@ -511,27 +547,63 @@
                 </div>
               </div>
 
-              <div id="hero-sebi-orb" data-trio-slot="sebi" class="relative z-10 living-bubble hero-orbit-bubble w-full h-full rounded-full bg-[#E8FAEF] overflow-hidden flex items-center justify-center p-3 sm:p-4" style="--ox: 0px; --oy: 0px; --dx: 3px; --dy: 7px; --rot: 1deg; --dur: 9.8s; --delay: -0.6s;">
-                <img src="./assets/clean/sebi-chat.png" alt="Sebi menyapa di tengah gelembung layanan Serbisa" class="w-24 sm:w-36 lg:w-44 h-auto object-contain" loading="eager" />
+              <div id="hero-sebi-orb" class="relative z-10 living-bubble w-full h-full rounded-full bg-[#E8FAEF] overflow-hidden flex items-center justify-center p-4" style="--ox: 0px; --oy: 0px; --dx: 3px; --dy: 7px; --rot: 1deg; --dur: 9.8s; --delay: -1.1s;">
+                <img src="./assets/clean/sebi-chat.png" alt="Sebi menyapa di tengah gelembung layanan Serbisa" class="w-36 sm:w-40 lg:w-44 h-auto object-contain" loading="eager" />
               </div>
             </div>
           </div>
 
-          <!-- RIGHT BUBBLE: JASA -->
-          <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="group flex flex-col items-center text-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh rounded-3xl w-[104px] sm:w-[168px] lg:w-[196px]">
-            <div class="h-[116px] sm:h-[172px] lg:h-[208px] flex items-center justify-center">
-              <span data-trio-slot="errand" class="relative shrink-0 living-bubble living-bubble-fg hero-orbit-bubble w-[92px] h-[92px] sm:w-[144px] sm:h-[144px] lg:w-[172px] lg:h-[172px] rounded-full bg-[#FEF0DD] overflow-hidden block" style="--ox: 0px; --oy: 0px; --dx: 4px; --dy: 7px; --rot: 1.6deg; --dur: 10.8s; --delay: -2.4s;">
-                <img src="./assets/clean/tile-errand.png" alt="Jasa" class="living-bubble-img w-full h-full object-cover" loading="eager" />
-              </span>
+          <!-- Mobile Interactive Soft-Open Layout: 2 Main Categories + 6 Coming Soon -->
+          <div class="md:hidden w-full max-w-[340px] mx-auto pt-1 flex flex-col items-center gap-4">
+            <!-- 2 Main Soft Open Categories -->
+            <div class="grid grid-cols-2 gap-3 w-full">
+              <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 bg-surface/90 border border-fresh/30 rounded-2xl px-3 py-3 shadow-warmSm focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
+                <span class="relative living-bubble hero-orbit-bubble w-16 h-16 rounded-full bg-[#E7F8E7] overflow-hidden block" style="--dx: 3px; --dy: 6px; --rot: 2.3deg; --dur: 5.7s; --delay: -1.2s;"><img src="./assets/clean/tile-driver.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                <span data-i18n="app_tile_driver" class="hero-mobile-caption text-xs font-extrabold text-cocoa leading-tight text-center">Sopir</span>
+                <span data-i18n="soft_open_live_pill" class="hero-mobile-caption inline-flex items-center gap-1 text-[9.5px] font-bold text-freshDeep bg-mint px-2 py-0.5 rounded-full">Tersedia</span>
+              </button>
+              <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 bg-surface/90 border border-fresh/30 rounded-2xl px-3 py-3 shadow-warmSm focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
+                <span class="relative living-bubble hero-orbit-bubble w-16 h-16 rounded-full bg-[#FEF0DD] overflow-hidden block" style="--dx: -3px; --dy: 7px; --rot: -2.2deg; --dur: 6.2s; --delay: -2.5s;"><img src="./assets/clean/tile-errand.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                <span data-i18n="app_tile_errand" class="hero-mobile-caption text-xs font-extrabold text-cocoa leading-tight text-center">Jasa</span>
+                <span data-i18n="soft_open_live_pill" class="hero-mobile-caption inline-flex items-center gap-1 text-[9.5px] font-bold text-freshDeep bg-mint px-2 py-0.5 rounded-full">Tersedia</span>
+              </button>
             </div>
-            <span data-i18n="hero_card_errand_title" class="hero-mobile-caption mt-2.5 sm:mt-3.5 font-display font-extrabold text-cocoa group-hover:text-freshDeep text-[13px] sm:text-[16px] lg:text-[17px] leading-tight tracking-[-0.015em] transition-colors">Jasa</span>
-            <span data-i18n="hero_card_errand_short" class="hero-mobile-caption hidden sm:block mt-1 text-[12.5px] text-cocoaMuted leading-snug">Bantuan harian, tarif bebas</span>
-          </button>
 
+            <!-- 6 Supplementary Coming Soon Categories -->
+            <div class="w-full">
+              <p data-i18n="coming_soon_heading" class="hero-mobile-caption text-[10px] font-bold uppercase tracking-wider text-cocoaMuted/80 text-center mb-2.5">Segera Hadir</p>
+              <div class="grid grid-cols-3 gap-x-3 gap-y-3">
+                <button type="button" data-hero-bubble="art" data-service-status="soon" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#E4F2FE] overflow-hidden block" style="--dx: 2px; --dy: 5px; --rot: 2.2deg; --dur: 5.2s; --delay: -0.3s;"><img src="./assets/clean/tile-housekeeping.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_housekeeping" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">ART Per Jam</span>
+                </button>
+                <button type="button" data-hero-bubble="child" data-service-status="soon" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#FEDFE6] overflow-hidden block" style="--dx: -2px; --dy: 5px; --rot: -2.2deg; --dur: 5.8s; --delay: -1.6s;"><img src="./assets/clean/tile-childcare.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_childcare" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Asuh Anak</span>
+                </button>
+                <button type="button" data-hero-bubble="elderly" data-service-status="soon" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#FEF4DD] overflow-hidden block" style="--dx: 2px; --dy: 5px; --rot: 2.0deg; --dur: 6.3s; --delay: -2.8s;"><img src="./assets/clean/tile-elder.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_elder" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Rawat Lansia</span>
+                </button>
+                <button type="button" data-hero-bubble="disability" data-service-status="soon" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#D4F3EC] overflow-hidden block" style="--dx: -2px; --dy: 5px; --rot: -2.4deg; --dur: 5.5s; --delay: -0.9s;"><img src="./assets/clean/tile-disability.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_disability" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Disabilitas</span>
+                </button>
+                <button type="button" data-hero-bubble="recovery" data-service-status="soon" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#FEE4CC] overflow-hidden block" style="--dx: 2px; --dy: 5px; --rot: 2.2deg; --dur: 6s; --delay: -2.1s;"><img src="./assets/clean/tile-recovery.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_recovery" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Pemulihan</span>
+                </button>
+                <button type="button" data-hero-bubble="pet" data-service-status="soon" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="flex flex-col items-center gap-1 focus:outline-none opacity-75">
+                  <span class="relative living-bubble living-bubble-soon hero-orbit-bubble w-11 h-11 rounded-full bg-[#F3EAFE] overflow-hidden block" style="--dx: -2px; --dy: 5px; --rot: -2.3deg; --dur: 5.1s; --delay: -3.2s;"><img src="./assets/clean/tile-pet.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
+                  <span data-i18n="app_tile_pet" class="hero-mobile-caption text-[10px] font-semibold text-cocoaMuted leading-tight text-center">Jaga Hewan</span>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <!-- Primary Store Buttons & Coming-Soon Teaser -->
-        <div id="hero-intro-bottom" class="relative z-20 mt-7 sm:mt-9 md:w-fit mx-auto flex flex-col items-center text-center">
+        <!-- Primary Store Buttons & Footnote -->
+        <div id="hero-intro-bottom" class="pointer-events-auto relative z-20 mt-8 sm:mt-10 md:w-fit mx-auto flex flex-col items-center text-center">
           <div class="flex flex-wrap items-center justify-center gap-3 w-full sm:w-auto">
             <a href="https://apps.apple.com/kr/app/serbisa/id6807227815" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 bg-fresh hover:bg-freshHover text-white px-7 py-4 rounded-full text-sm font-bold transition-colors">
               <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
@@ -544,8 +616,8 @@
             </a>
           </div>
 
-          <p data-i18n="hero_footnote" class="mt-4 text-[12.5px] sm:text-[13px] text-cocoaMuted/85 leading-relaxed max-w-lg">
-            Segera hadir: ART Per Jam, Asuh Anak, Rawat Lansia, &amp; 3 layanan lainnya.
+          <p data-i18n="hero_footnote" class="mt-4 text-[13px] text-cocoaMuted/90 leading-relaxed">
+            Soft Open Tangerang · Sopir &amp; Jasa tersedia sekarang, layanan lain segera hadir.
           </p>
         </div>
 
@@ -1755,12 +1827,8 @@
         hero_h1_prefix: 'Saat butuh orang <span class="hl-muted">terpercaya,</span>',
         hero_orb_prompt: 'Sopir & Jasa tersedia sekarang',
         hero_h1_brand: 'Serbisa!',
-        hero_sub: 'Mulai dari Sopir Per Jam hingga bantuan Jasa harian—mitra terverifikasi siap diandalkan, biar kamu bisa nikmati waktumu.',
-        hero_card_driver_title: 'Sopir Per Jam',
-        hero_card_driver_short: 'Antar-jemput pakai mobilmu',
-        hero_card_errand_title: 'Jasa',
-        hero_card_errand_short: 'Bantuan harian, tarif bebas',
-        hero_footnote: 'Soft Open Tangerang · Layanan lain seperti ART Per Jam, Asuh Anak, & Rawat Lansia segera hadir.',
+        hero_sub: 'Hari terasa lebih menyenangkan saat ada yang bisa diandalkan. Kami beresin kerjaanya, dan nikmati waktu untuk dirimu sendiri.',
+        hero_footnote: 'Soft Open Tangerang · Sopir & Jasa tersedia sekarang, layanan lain segera hadir.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'Unduh di App Store',
@@ -1986,12 +2054,8 @@
         hero_h1_prefix: 'When you need <span class="hl-muted">someone trusted,</span>',
         hero_orb_prompt: 'Driver & Errands available now',
         hero_h1_brand: 'Serbisa!',
-        hero_sub: 'From Hourly Driver to everyday Errands—verified partners ready to step in so you can take back your time.',
-        hero_card_driver_title: 'Hourly Driver',
-        hero_card_driver_short: 'Driven in your own car',
-        hero_card_errand_title: 'Errands',
-        hero_card_errand_short: 'Any task, set your rate',
-        hero_footnote: 'Tangerang Soft Open · Housekeeping, Childcare, Elder Care & more coming soon.',
+        hero_sub: 'Days feel lighter when you have someone you can count on. Hand off the chores and take back your time.',
+        hero_footnote: 'Tangerang Soft Open · Driver & Errands live now, more services coming soon.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'Download on App Store',
@@ -2217,12 +2281,8 @@
         hero_h1_prefix: '믿을 만한 도움이 <span class="hl-muted">필요할 때,</span>',
         hero_orb_prompt: '드라이버 · 맞춤 도움 지금 이용 가능',
         hero_h1_brand: 'Serbisa!',
-        hero_sub: '시간제 드라이버부터 일상의 맞춤 도움까지—검증된 파트너에게 맡기고 온전히 나를 위한 시간을 누려보세요.',
-        hero_card_driver_title: '시간제 드라이버',
-        hero_card_driver_short: '고객 자차로 안전하게',
-        hero_card_errand_title: '맞춤 도움',
-        hero_card_errand_short: '요금·시간 직접 설정',
-        hero_footnote: '땅그랑 소프트 오픈 · 집안일, 아이돌봄, 노인돌봄 등 추가 서비스 곧 오픈.',
+        hero_sub: '좋은 하루는 좋은 선택부터 시작됩니다. 바쁜 일상의 일부를 맡기고, 온전히 나를 위한 시간을 누려보세요.',
+        hero_footnote: '땅그랑 소프트 오픈 · 드라이버 & 맞춤 도움 지금 이용 가능, 추가 서비스 곧 오픈.',
         btn_appstore: 'App Store',
         btn_playstore: 'Google Play',
         btn_appstore_full: 'App Store 다운로드',
@@ -4304,115 +4364,131 @@
         return t * t * t * (t * (t * 6 - 15) + 10);
       };
 
-      // Stage 1: All 3 bubbles (Sopir, Sebi, Jasa) bloom into a 120-deg loading trio,
-      // revolve together smoothly around the center, then glide cleanly into their
-      // horizontal 3-bubble lineup (Left — Center — Right) with 0px snap handoff.
+      // Stage 1: Sebi appears alone in the center first (timing preserved)
       requestAnimationFrame(() => {
         requestAnimationFrame(() => {
-          if (finished) return;
-
-          const sebiRect = sebiOrb.getBoundingClientRect();
-          const cx = sebiRect.left + sebiRect.width / 2;
-          const cy = sebiRect.top + sebiRect.height / 2;
-
-          const visible = allBubbles.filter(el => el.getBoundingClientRect().width > 0);
-          if (!visible.length || !sebiRect.width) {
-            finishAll(true);
-            return;
-          }
-
-          // Symmetrical 120-deg release angles so each orb peels out with zero crossing:
-          // sebi at top (-90deg -> center), errand at right-bottom (+30deg -> right), driver at left-bottom (+150deg -> left)
-          const slotAngles = {
-            sebi: -Math.PI / 2,
-            errand: Math.PI / 6,
-            driver: (5 * Math.PI) / 6,
-          };
-
-          const items = visible.map((el, idx) => {
-            const r = el.getBoundingClientRect();
-            const bx = r.left + r.width / 2;
-            const by = r.top + r.height / 2;
-            const ox = parseFloat(el.style.getPropertyValue('--ox')) || 0;
-            const oy = parseFloat(el.style.getPropertyValue('--oy')) || 0;
-            const slot = el.getAttribute('data-trio-slot') || '';
-            const slotAngle = slotAngles[slot] !== undefined ? slotAngles[slot] : (-Math.PI / 2 + (idx * Math.PI * 2) / visible.length);
-            return { el, bx, by, finalX: bx + ox, finalY: by + oy, slotAngle, diameter: r.width };
-          });
-
-          const isMobile = window.innerWidth < 640;
-          const orbitR = isMobile ? 46 : 74;
-          const totalSpin = Math.PI * 1.65;
-          const orbitDuration = 2150;
-          const samples = 96;
-          const targetHaloDiameter = isMobile ? 64 : 96;
-
-          root.classList.add('hero-intro-sebi-in', 'hero-intro-orbit-started');
-
-          items.forEach((item, rank) => {
-            const releaseStart = 0.46;
-            const tiltPeak = (rank % 2 === 0 ? 1 : -1) * 1.6;
-            const orbitScale = Math.min(0.85, targetHaloDiameter / Math.max(item.diameter, 56));
-            const startScale = orbitScale * 0.45;
-            const keyframes = [];
-
-            for (let k = 0; k <= samples; k++) {
-              const u = k / samples;
-              const bloom = u < 0.18 ? smootherstep(u / 0.18) : 1;
-              const spinT = smootherstep(Math.min(u / 0.66, 1));
-              const angle = item.slotAngle - totalSpin + totalSpin * spinT;
-              const currentR = orbitR * (0.28 + 0.72 * bloom);
-              const orbitX = cx + Math.cos(angle) * currentR;
-              const orbitY = cy + Math.sin(angle) * currentR;
-
-              const disperseRaw = u <= releaseStart ? 0 : (u - releaseStart) / (1 - releaseStart);
-              const dT = disperseRaw === 0 ? 0 : smootherstep(disperseRaw);
-
-              const px = orbitX + (item.finalX - orbitX) * dT;
-              const py = orbitY + (item.finalY - orbitY) * dT;
-
-              const haloScale = startScale + (orbitScale - startScale) * bloom;
-              const scale = haloScale + (1 - haloScale) * dT;
-              const rot = Math.sin(disperseRaw * Math.PI) * tiltPeak;
-              const opacity = Math.min(1, bloom * 1.15);
-
-              const tx = (px - item.bx).toFixed(2);
-              const ty = (py - item.by).toFixed(2);
-              keyframes.push({
-                transform: 'translate3d(' + tx + 'px, ' + ty + 'px, 0) rotate(' + rot.toFixed(2) + 'deg) scale(' + scale.toFixed(3) + ')',
-                opacity: Number(opacity.toFixed(3)),
-              });
-            }
-
-            const anim = item.el.animate(keyframes, {
-              duration: orbitDuration,
-              delay: 0,
-              easing: 'linear',
-              fill: 'both',
-            });
-            runningAnims.push(anim);
-
-            anim.onfinish = () => {
-              if (finished) return;
-              item.el.style.setProperty('--delay', '0s');
-              item.el.classList.add('hero-bubble-settled');
-              anim.cancel();
-            };
-          });
+          if (!finished) root.classList.add('hero-intro-sebi-in');
         });
       });
 
-      // Stage 2: Softly overlap headline, labels, speech bubble & CTAs as trio settles into lineup
-      schedule(1820, () => {
+      // Stage 2: Calm circular loading halo revolving smoothly around Sebi,
+      // then gliding effortlessly outward horizontally into the 4-matrix positions
+      schedule(280, () => {
+        const sebiRect = sebiOrb.getBoundingClientRect();
+        const cx = sebiRect.left + sebiRect.width / 2;
+        const cy = sebiRect.top + sebiRect.height / 2;
+        const sebiR = sebiOrb.offsetWidth / 2;
+
+        const visible = allBubbles.filter(el => el.getBoundingClientRect().width > 0);
+        if (!visible.length || !sebiR) {
+          finishAll(true);
+          return;
+        }
+
+        const items = visible.map(el => {
+          const r = el.getBoundingClientRect();
+          const bx = r.left + r.width / 2;
+          const by = r.top + r.height / 2;
+          const ox = parseFloat(el.style.getPropertyValue('--ox')) || 0;
+          const oy = parseFloat(el.style.getPropertyValue('--oy')) || 0;
+          const finalX = bx + ox;
+          const finalY = by + oy;
+          const targetAngle = Math.atan2(finalY - cy, finalX - cx);
+          return { el, bx, by, ox, oy, finalX, finalY, targetAngle, diameter: r.width };
+        });
+
+        // Sort clockwise around Sebi so bubbles peel outward cleanly with zero crossing
+        items.sort((a, b) => a.targetAngle - b.targetAngle);
+
+        const n = items.length;
+        let sinSum = 0;
+        let cosSum = 0;
+        items.forEach((item, rank) => {
+          const diff = item.targetAngle - (rank * (Math.PI * 2)) / n;
+          sinSum += Math.sin(diff);
+          cosSum += Math.cos(diff);
+        });
+        const ringOffset = Math.atan2(sinSum, cosSum);
+
+        const isMobile = window.innerWidth < 768;
+        const orbitR = isMobile ? sebiR + 28 : sebiR + 48;
+        const totalSpin = Math.PI * 1.45;
+        const orbitDuration = 2600;
+        const samples = 100;
+
+        root.classList.add('hero-intro-orbit-started');
+
+        items.forEach((item, rank) => {
+          // Exact 45deg evenly-spaced loading halo revolving smoothly around Sebi
+          const slotAngle = ringOffset + (rank * (Math.PI * 2)) / n;
+          // Begin gentle outward spread before spin finishes decelerating -> single unbroken silk flow
+          const releaseStart = 0.42;
+          const tiltPeak = (rank % 2 === 0 ? 1 : -1) * 1.8;
+          // Normalize halo diameter during circular loading spin (~66px desktop), then bloom softly to final size
+          const orbitScale = Math.min(0.76, (isMobile ? 46 : 66) / Math.max(item.diameter, 56));
+          const startScale = orbitScale * 0.48;
+          const keyframes = [];
+
+          for (let k = 0; k <= samples; k++) {
+            const u = k / samples;
+            const bloom = u < 0.16 ? smootherstep(u / 0.16) : 1;
+            const spinT = smootherstep(Math.min(u / 0.62, 1));
+            const angle = slotAngle - totalSpin + totalSpin * spinT;
+            const currentR = sebiR * 0.62 + (orbitR - sebiR * 0.62) * bloom;
+            const orbitX = cx + Math.cos(angle) * currentR;
+            const orbitY = cy + Math.sin(angle) * currentR;
+
+            const disperseRaw = u <= releaseStart ? 0 : (u - releaseStart) / (1 - releaseStart);
+            // Horizontal-led ultra-gentle spread (no vertical swoop arcs, no abrupt bounce-back)
+            const hx = disperseRaw === 0 ? 0 : (isMobile ? smootherstep(disperseRaw) : smootherstep(Math.pow(disperseRaw, 0.84)));
+            const hy = disperseRaw === 0 ? 0 : (isMobile ? smootherstep(disperseRaw) : smootherstep(Math.pow(disperseRaw, 1.12)));
+
+            const px = orbitX + (item.finalX - orbitX) * hx;
+            const py = orbitY + (item.finalY - orbitY) * hy;
+
+            const scaleT = smootherstep(disperseRaw);
+            const haloScale = startScale + (orbitScale - startScale) * bloom;
+            const scale = haloScale + (1 - haloScale) * scaleT;
+            const rot = Math.sin(disperseRaw * Math.PI) * tiltPeak;
+            const opacity = Math.min(1, bloom * 1.12);
+
+            const tx = (px - item.bx).toFixed(2);
+            const ty = (py - item.by).toFixed(2);
+            keyframes.push({
+              transform: 'translate3d(' + tx + 'px, ' + ty + 'px, 0) rotate(' + rot.toFixed(2) + 'deg) scale(' + scale.toFixed(3) + ')',
+              opacity: Number(opacity.toFixed(3)),
+            });
+          }
+
+          const anim = item.el.animate(keyframes, {
+            duration: orbitDuration,
+            delay: 0,
+            easing: 'linear',
+            fill: 'both',
+          });
+          runningAnims.push(anim);
+
+          anim.onfinish = () => {
+            if (finished) return;
+            // Hand off at exact 0% of livingBubble (translate3d(ox, oy, 0) rotate(0deg), zero velocity) -> 0px snap
+            item.el.style.setProperty('--delay', '0s');
+            item.el.classList.add('hero-bubble-settled');
+            anim.cancel();
+          };
+        });
+      });
+
+      // Stage 3: Softly overlap headline, speech bubble & CTAs as bubbles complete their gentle glide
+      schedule(2360, () => {
         root.classList.add('hero-intro-copy-in', 'hero-intro-labels-in');
       });
-      schedule(2080, () => {
+      schedule(2660, () => {
         root.classList.add('hero-intro-speech-in', 'hero-intro-interactive');
       });
-      schedule(2240, () => {
+      schedule(2840, () => {
         root.classList.add('hero-intro-cta-in');
       });
-      schedule(3100, () => {
+      schedule(3750, () => {
         finishAll(false);
       });
     }
