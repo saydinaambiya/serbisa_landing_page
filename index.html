@@ -629,7 +629,7 @@
     <section id="manifesto" class="pt-6 pb-12 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20 bg-milk">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <p data-reveal data-i18n="manifesto_text" class="font-display font-bold text-cocoa text-[clamp(1.45rem,3.3vw,2.35rem)] leading-[1.3] tracking-[-0.025em] text-center max-w-4xl mx-auto">
-          Kamu bisa pilih mitra yang punya <span class="text-fresh">SKCK</span>, lihat harga <span class="text-fresh">yang sesuai</span>, dan pembayaran <span class="text-fresh">aman sampai selesai</span>.
+          Kamu bisa pilih mitra yang sudah <span class="text-fresh">diverifikasi</span>, tarif per jam <span class="text-fresh">transparan</span>, dan pembayaran <span class="text-fresh">aman sampai selesai</span>.
         </p>
 
         <!-- Centered Warm Stage: 3-Phone Product Trio + Sebi -->
@@ -1643,7 +1643,7 @@
     const i18n = {
       id: {
         nav_services: 'Layanan',
-        manifesto_text: 'Kamu bisa pilih mitra yang punya <span class="text-fresh">SKCK</span>, lihat harga <span class="text-fresh">yang sesuai</span>, dan pembayaran <span class="text-fresh">aman sampai selesai</span>.',
+        manifesto_text: 'Kamu bisa pilih mitra yang sudah <span class="text-fresh">diverifikasi</span>, tarif per jam <span class="text-fresh">transparan</span>, dan pembayaran <span class="text-fresh">aman sampai selesai</span>.',
         svc_h2: 'Apa pun urusannya,<br class="hidden sm:inline" /> <span class="hl-muted">ada yang siap bantu.</span>',
         svc_sub: 'Dari beres-beres rumah sampai teman yang sabar menjaga keluarga—pesan per jam kapan pun kamu butuh, tanpa kontrak bulanan.',
         svc_filter_all: 'Semua',
@@ -1870,7 +1870,7 @@
       },
       en: {
         nav_services: 'Services',
-        manifesto_text: 'You can pick partners with <span class="text-fresh">SKCK</span>, see prices <span class="text-fresh">that fit you</span>, and keep payments <span class="text-fresh">safe until it\'s done</span>.',
+        manifesto_text: 'You can pick <span class="text-fresh">verified partners</span>, hourly rates are <span class="text-fresh">fully transparent</span>, and payments stay <span class="text-fresh">safe until it\'s done</span>.',
         svc_h2: 'Whatever’s on<br class="hidden sm:inline" /> <span class="hl-muted">your plate today.</span>',
         svc_sub: 'From a tidy living room to someone patient with the kids—book by the hour, whenever you need a hand.',
         svc_filter_all: 'All',
@@ -2097,7 +2097,7 @@
       },
       ko: {
         nav_services: '서비스',
-        manifesto_text: '<span class="text-fresh">SKCK</span>가 있는 파트너를 직접 고르고, <span class="text-fresh">나에게 맞는 가격</span>을 확인한 뒤, 완료될 때까지 <span class="text-fresh">안전하게 결제</span>하세요.',
+        manifesto_text: '<span class="text-fresh">검증된 파트너</span>를 직접 고를 수 있고, 시급은 <span class="text-fresh">투명한 시간당 요금 체계</span>로, 완료될 때까지 <span class="text-fresh">안전하게 결제</span>해요.',
         svc_h2: '오늘 필요한 도움,<br class="hidden sm:inline" /> <span class="hl-muted">여기서 바로.</span>',
         svc_sub: '집안일부터 소중한 가족 돌봄까지—월 계약 없이 필요할 때 시간제로 편하게 맡겨보세요.',
         svc_filter_all: '전체',
@@ -4264,6 +4264,8 @@
           // Normalize halo diameter during circular loading spin (~66px desktop), then bloom softly to final size
           const orbitScale = Math.min(0.76, (isMobile ? 46 : 66) / Math.max(item.diameter, 56));
           const startScale = orbitScale * 0.48;
+          const isSoon = item.el.classList.contains('living-bubble-soon');
+          const targetOpacity = isSoon ? 0.72 : 1;
           const keyframes = [];
 
           for (let k = 0; k <= samples; k++) {
@@ -4287,7 +4289,7 @@
             const haloScale = startScale + (orbitScale - startScale) * bloom;
             const scale = haloScale + (1 - haloScale) * scaleT;
             const rot = Math.sin(disperseRaw * Math.PI) * tiltPeak;
-            const opacity = Math.min(1, bloom * 1.12);
+            const opacity = Math.min(targetOpacity, bloom * 1.12 * targetOpacity);
 
             const tx = (px - item.bx).toFixed(2);
             const ty = (py - item.by).toFixed(2);
