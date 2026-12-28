@@ -481,39 +481,31 @@
     <!-- ================================================================== -->
     <section id="hero" class="relative overflow-x-clip min-h-[calc(100vh-72px)] min-h-[calc(100svh-72px)] flex flex-col pt-0 pb-6 sm:pb-8 lg:pb-10 px-2.5 sm:px-3.5 lg:px-4 bg-milk">
       <div id="hero-stage" class="relative flex-1 flex flex-col justify-center w-full rounded-b-[28px] sm:rounded-b-[36px] lg:rounded-b-[44px] overflow-hidden" style="background: linear-gradient(180deg, #FFFDF9 0%, #FFFDF9 26%, #FDFBF5 64%, #F8F5ED 100%);">
-        <!-- Wide Free-Spirited Desktop Bubble Canvas spreading horizontally across the full Left & Right wings -->
-        <div id="hero-wide-bubbles" class="hidden md:block pointer-events-none absolute inset-x-2 sm:inset-x-4 lg:inset-x-5 inset-y-0 max-w-[1680px] mx-auto z-10">
-          <!-- LEFT WING: Main (Sopir) + 3 Supplementary (Coming Soon) -->
-          <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[2%] top-[44%] living-bubble living-bubble-fg hero-orbit-bubble w-[94px] h-[94px] lg:w-[136px] lg:h-[136px] xl:w-[154px] xl:h-[154px] rounded-full bg-[#E7F8E7] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 8px; --rot: -1.6deg; --dur: 11.4s; --delay: -3.8s;">
-            <img src="./assets/clean/tile-driver.png" alt="Sopir" class="living-bubble-img w-full h-full object-cover" loading="eager" />
-          </button>
-
-          <button type="button" data-hero-bubble="art" data-service-status="soon" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[16%] top-[41%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[60px] h-[60px] lg:w-[74px] lg:h-[74px] xl:w-[84px] xl:h-[84px] rounded-full bg-[#E4F2FE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 9px; --rot: 1.8deg; --dur: 10.2s; --delay: -0.7s;">
+        <!-- Wide Free-Spirited Desktop Bubble Canvas: 6 Coming-Soon Bubbles Placed Randomly Around the Hero -->
+        <div id="hero-wide-bubbles" class="hidden md:block pointer-events-none absolute inset-x-2 sm:inset-x-4 lg:inset-x-5 inset-y-0 max-w-[1380px] mx-auto z-10">
+          <!-- LEFT WING: 3 Supplementary (Coming Soon) -->
+          <button type="button" data-hero-bubble="art" data-service-status="soon" onclick="openServiceQuickView('art')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[5%] top-[36%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[56px] h-[56px] lg:w-[70px] lg:h-[70px] xl:w-[80px] xl:h-[80px] rounded-full bg-[#E4F2FE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 9px; --rot: 1.8deg; --dur: 10.2s; --delay: -0.7s;">
             <img src="./assets/clean/tile-housekeeping.png" alt="ART Per Jam" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="child" data-service-status="soon" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[24%] top-[61%] living-bubble living-bubble-soon hero-orbit-bubble w-[68px] h-[68px] lg:w-[90px] lg:h-[90px] xl:w-[102px] xl:h-[102px] rounded-full bg-[#FEDFE6] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: 1.9deg; --dur: 10.6s; --delay: -2.3s;">
+          <button type="button" data-hero-bubble="child" data-service-status="soon" onclick="openServiceQuickView('child')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[14%] top-[58%] living-bubble living-bubble-soon hero-orbit-bubble w-[64px] h-[64px] lg:w-[82px] lg:h-[82px] xl:w-[94px] xl:h-[94px] rounded-full bg-[#FEDFE6] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: 1.9deg; --dur: 10.6s; --delay: -2.3s;">
             <img src="./assets/clean/tile-childcare.png" alt="Asuh Anak" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="pet" data-service-status="soon" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[11%] top-[67%] living-bubble living-bubble-soon hero-orbit-bubble w-[66px] h-[66px] lg:w-[86px] lg:h-[86px] xl:w-[96px] xl:h-[96px] rounded-full bg-[#F3EAFE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: -2.0deg; --dur: 9.8s; --delay: -1.5s;">
+          <button type="button" data-hero-bubble="pet" data-service-status="soon" onclick="openServiceQuickView('pet')" aria-haspopup="dialog" class="pointer-events-auto group absolute left-[4%] top-[71%] living-bubble living-bubble-soon hero-orbit-bubble w-[60px] h-[60px] lg:w-[76px] lg:h-[76px] xl:w-[86px] xl:h-[86px] rounded-full bg-[#F3EAFE] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: -2.0deg; --dur: 9.8s; --delay: -1.5s;">
             <img src="./assets/clean/tile-pet.png" alt="Jaga Hewan" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <!-- RIGHT WING: Main (Jasa) + 3 Supplementary (Coming Soon) -->
-          <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[2%] top-[55%] living-bubble living-bubble-fg hero-orbit-bubble w-[94px] h-[94px] lg:w-[136px] lg:h-[136px] xl:w-[154px] xl:h-[154px] rounded-full bg-[#FEF0DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -6px; --dy: 9px; --rot: 1.5deg; --dur: 11.8s; --delay: -1.8s;">
-            <img src="./assets/clean/tile-errand.png" alt="Jasa" class="living-bubble-img w-full h-full object-cover" loading="eager" />
-          </button>
-
-          <button type="button" data-hero-bubble="recovery" data-service-status="soon" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[13%] top-[40%] living-bubble living-bubble-soon hero-orbit-bubble w-[68px] h-[68px] lg:w-[90px] lg:h-[90px] xl:w-[102px] xl:h-[102px] rounded-full bg-[#FEE4CC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: -1.7deg; --dur: 10.8s; --delay: -0.4s;">
+          <!-- RIGHT WING: 3 Supplementary (Coming Soon) -->
+          <button type="button" data-hero-bubble="recovery" data-service-status="soon" onclick="openServiceQuickView('recovery')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[6%] top-[38%] living-bubble living-bubble-soon hero-orbit-bubble w-[64px] h-[64px] lg:w-[82px] lg:h-[82px] xl:w-[94px] xl:h-[94px] rounded-full bg-[#FEE4CC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: -7px; --dy: 9px; --rot: -1.7deg; --dur: 10.8s; --delay: -0.4s;">
             <img src="./assets/clean/tile-recovery.png" alt="Pemulihan" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="disability" data-service-status="soon" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[25%] top-[50%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[58px] h-[58px] lg:w-[72px] lg:h-[72px] xl:w-[82px] xl:h-[82px] rounded-full bg-[#D4F3EC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: 2.0deg; --dur: 9.6s; --delay: -2.9s;">
+          <button type="button" data-hero-bubble="disability" data-service-status="soon" onclick="openServiceQuickView('disability')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[15%] top-[56%] living-bubble living-bubble-bg living-bubble-soon hero-orbit-bubble w-[54px] h-[54px] lg:w-[68px] lg:h-[68px] xl:w-[76px] xl:h-[76px] rounded-full bg-[#D4F3EC] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 6px; --dy: 8px; --rot: 2.0deg; --dur: 9.6s; --delay: -2.9s;">
             <img src="./assets/clean/tile-disability.png" alt="Disabilitas" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
 
-          <button type="button" data-hero-bubble="elderly" data-service-status="soon" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[17%] top-[67%] living-bubble living-bubble-soon hero-orbit-bubble w-[66px] h-[66px] lg:w-[86px] lg:h-[86px] xl:w-[96px] xl:h-[96px] rounded-full bg-[#FEF4DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 8px; --rot: -1.9deg; --dur: 10.4s; --delay: -3.4s;">
+          <button type="button" data-hero-bubble="elderly" data-service-status="soon" onclick="openServiceQuickView('elderly')" aria-haspopup="dialog" class="pointer-events-auto group absolute right-[5%] top-[70%] living-bubble living-bubble-soon hero-orbit-bubble w-[60px] h-[60px] lg:w-[76px] lg:h-[76px] xl:w-[86px] xl:h-[86px] rounded-full bg-[#FEF4DD] overflow-hidden cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh" style="--ox: 0px; --oy: 0px; --dx: 7px; --dy: 8px; --rot: -1.9deg; --dur: 10.4s; --delay: -3.4s;">
             <img src="./assets/clean/tile-elder.png" alt="Rawat Lansia" class="living-bubble-img w-full h-full object-cover" loading="eager" />
           </button>
         </div>
@@ -533,43 +525,49 @@
           </p>
         </div>
 
-        <!-- KEY VISUAL: Centerpiece Sebi (+ Mobile 4x2 Interactive Bubble Grid) -->
+        <!-- KEY VISUAL: Main Row (Driver — Sebi — Errands) + Mobile 6 Coming Soon -->
         <div id="hero-constellation" class="pointer-events-auto relative z-20 mt-7 sm:mt-9 lg:mt-10 md:w-fit mx-auto flex flex-col items-center justify-center gap-6">
 
-          <!-- Centerpiece: SLOT 4 — CHATTING SEBI + Live Reactive Speech Bubble -->
-          <div data-mascot-stage="slot-4" class="relative shrink-0 w-44 sm:w-48 lg:w-[216px] flex flex-col items-center pt-11 sm:pt-12">
-            <div class="relative w-44 h-44 sm:w-48 sm:h-48 lg:w-[216px] lg:h-[216px]">
-              <!-- Reactive Speech Bubble (Out of horizontal flow so surrounding bubbles never shift) -->
-              <div class="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-full mb-3 z-20 flex justify-center w-max max-w-[calc(100vw-2rem)]">
-                <div id="hero-orb-bubble" class="relative bg-surface border border-hairline rounded-2xl px-4 py-1.5 text-xs sm:text-[13px] font-bold text-cocoa shadow-warmSm max-w-full">
-                  <span id="hero-orb-bubble-text" data-i18n="hero_orb_prompt" class="block whitespace-nowrap truncate">Sopir &amp; Jasa tersedia sekarang</span>
-                  <span class="absolute left-1/2 -translate-x-1/2 -bottom-[5px] w-2.5 h-2.5 bg-surface border-r border-b border-hairline rotate-45" aria-hidden="true"></span>
+          <!-- Horizontal Main Row: Driver (Left) — Sebi (Center) — Errands (Right) -->
+          <div id="hero-main-row" class="pt-11 sm:pt-12 pb-5 sm:pb-6 flex items-center justify-center gap-4 sm:gap-6 md:gap-7 lg:gap-10">
+
+            <!-- LEFT MAIN: SOPIR (DRIVER) -->
+            <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="relative group flex flex-col items-center text-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh rounded-full">
+              <span class="relative shrink-0 living-bubble living-bubble-fg hero-orbit-bubble w-[88px] h-[88px] sm:w-[118px] sm:h-[118px] md:w-[126px] md:h-[126px] lg:w-[156px] lg:h-[156px] rounded-full bg-[#E7F8E7] overflow-hidden block" style="--ox: 0px; --oy: 0px; --dx: -4px; --dy: 7px; --rot: -1.6deg; --dur: 10.6s; --delay: -1.4s;">
+                <img src="./assets/clean/tile-driver.png" alt="Sopir" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+              </span>
+              <span data-i18n="app_tile_driver" class="hero-mobile-caption absolute top-full mt-2 sm:mt-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap font-display font-extrabold text-cocoa group-hover:text-freshDeep text-xs sm:text-[15px] lg:text-base leading-tight tracking-[-0.015em] transition-colors">Sopir</span>
+            </button>
+
+            <!-- CENTERPIECE: SLOT 4 — CHATTING SEBI + Live Reactive Speech Bubble -->
+            <div data-mascot-stage="slot-4" class="relative shrink-0 flex flex-col items-center">
+              <div class="relative w-[112px] h-[112px] sm:w-[152px] sm:h-[152px] md:w-[168px] md:h-[168px] lg:w-[204px] lg:h-[204px]">
+                <!-- Reactive Speech Bubble (Out of horizontal flow so surrounding bubbles never shift) -->
+                <div class="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-full mb-3 z-20 flex justify-center w-max max-w-[calc(100vw-2rem)]">
+                  <div id="hero-orb-bubble" class="relative bg-surface border border-hairline rounded-2xl px-4 py-1.5 text-xs sm:text-[13px] font-bold text-cocoa shadow-warmSm max-w-full">
+                    <span id="hero-orb-bubble-text" data-i18n="hero_orb_prompt" class="block whitespace-nowrap truncate">Sopir &amp; Jasa tersedia sekarang</span>
+                    <span class="absolute left-1/2 -translate-x-1/2 -bottom-[5px] w-2.5 h-2.5 bg-surface border-r border-b border-hairline rotate-45" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div id="hero-sebi-orb" class="relative z-10 living-bubble w-full h-full rounded-full bg-[#E8FAEF] overflow-hidden flex items-center justify-center p-3 sm:p-4" style="--ox: 0px; --oy: 0px; --dx: 3px; --dy: 7px; --rot: 1deg; --dur: 9.8s; --delay: -1.1s;">
+                  <img src="./assets/clean/sebi-chat.png" alt="Sebi menyapa di tengah gelembung layanan Serbisa" class="w-24 sm:w-32 md:w-36 lg:w-44 h-auto object-contain" loading="eager" />
                 </div>
               </div>
-
-              <div id="hero-sebi-orb" class="relative z-10 living-bubble w-full h-full rounded-full bg-[#E8FAEF] overflow-hidden flex items-center justify-center p-4" style="--ox: 0px; --oy: 0px; --dx: 3px; --dy: 7px; --rot: 1deg; --dur: 9.8s; --delay: -1.1s;">
-                <img src="./assets/clean/sebi-chat.png" alt="Sebi menyapa di tengah gelembung layanan Serbisa" class="w-36 sm:w-40 lg:w-44 h-auto object-contain" loading="eager" />
-              </div>
             </div>
+
+            <!-- RIGHT MAIN: JASA (ERRANDS) -->
+            <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="relative group flex flex-col items-center text-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh rounded-full">
+              <span class="relative shrink-0 living-bubble living-bubble-fg hero-orbit-bubble w-[88px] h-[88px] sm:w-[118px] sm:h-[118px] md:w-[126px] md:h-[126px] lg:w-[156px] lg:h-[156px] rounded-full bg-[#FEF0DD] overflow-hidden block" style="--ox: 0px; --oy: 0px; --dx: 4px; --dy: 7px; --rot: 1.6deg; --dur: 11.2s; --delay: -2.6s;">
+                <img src="./assets/clean/tile-errand.png" alt="Jasa" class="living-bubble-img w-full h-full object-cover" loading="eager" />
+              </span>
+              <span data-i18n="app_tile_errand" class="hero-mobile-caption absolute top-full mt-2 sm:mt-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap font-display font-extrabold text-cocoa group-hover:text-freshDeep text-xs sm:text-[15px] lg:text-base leading-tight tracking-[-0.015em] transition-colors">Jasa</span>
+            </button>
+
           </div>
 
-          <!-- Mobile Interactive Soft-Open Layout: 2 Main Categories + 6 Coming Soon -->
-          <div class="md:hidden w-full max-w-[340px] mx-auto pt-1 flex flex-col items-center gap-4">
-            <!-- 2 Main Soft Open Categories -->
-            <div class="grid grid-cols-2 gap-3 w-full">
-              <button type="button" data-hero-bubble="driver" data-service-status="main" onclick="openServiceQuickView('driver')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 bg-surface/90 border border-fresh/30 rounded-2xl px-3 py-3 shadow-warmSm focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
-                <span class="relative living-bubble hero-orbit-bubble w-16 h-16 rounded-full bg-[#E7F8E7] overflow-hidden block" style="--dx: 3px; --dy: 6px; --rot: 2.3deg; --dur: 5.7s; --delay: -1.2s;"><img src="./assets/clean/tile-driver.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-                <span data-i18n="app_tile_driver" class="hero-mobile-caption text-xs font-extrabold text-cocoa leading-tight text-center">Sopir</span>
-                <span data-i18n="soft_open_live_pill" class="hero-mobile-caption inline-flex items-center gap-1 text-[9.5px] font-bold text-freshDeep bg-mint px-2 py-0.5 rounded-full">Tersedia</span>
-              </button>
-              <button type="button" data-hero-bubble="errand" data-service-status="main" onclick="openServiceQuickView('errand')" aria-haspopup="dialog" class="flex flex-col items-center gap-1.5 bg-surface/90 border border-fresh/30 rounded-2xl px-3 py-3 shadow-warmSm focus:outline-none focus-visible:ring-2 focus-visible:ring-fresh">
-                <span class="relative living-bubble hero-orbit-bubble w-16 h-16 rounded-full bg-[#FEF0DD] overflow-hidden block" style="--dx: -3px; --dy: 7px; --rot: -2.2deg; --dur: 6.2s; --delay: -2.5s;"><img src="./assets/clean/tile-errand.png" alt="" aria-hidden="true" class="living-bubble-img w-full h-full object-cover" loading="eager" /></span>
-                <span data-i18n="app_tile_errand" class="hero-mobile-caption text-xs font-extrabold text-cocoa leading-tight text-center">Jasa</span>
-                <span data-i18n="soft_open_live_pill" class="hero-mobile-caption inline-flex items-center gap-1 text-[9.5px] font-bold text-freshDeep bg-mint px-2 py-0.5 rounded-full">Tersedia</span>
-              </button>
-            </div>
-
-            <!-- 6 Supplementary Coming Soon Categories -->
+          <!-- Mobile 6 Supplementary Coming Soon Categories -->
+          <div class="md:hidden w-full max-w-[340px] mx-auto pt-1 flex flex-col items-center">
             <div class="w-full">
               <p data-i18n="coming_soon_heading" class="hero-mobile-caption text-[10px] font-bold uppercase tracking-wider text-cocoaMuted/80 text-center mb-2.5">Segera Hadir</p>
               <div class="grid grid-cols-3 gap-x-3 gap-y-3">
@@ -4012,31 +4010,51 @@
         const vwPx = window.innerWidth >= 768 ? window.innerWidth : 1440;
         const halfW = W / 2;
 
-        // Opsi B: Wide horizontal wing band flanking Sebi (dynamically aligned to centered hero content)
+        // Free-spirited random placement for the 6 smaller Coming-Soon bubbles
+        // around the outer left & right wings, cleanly clearing the central horizontal
+        // 3-bubble row (Driver — Sebi — Errands), headline, and download CTAs.
         const introTopEl = document.getElementById('hero-intro-top');
+        const mainRowEl = document.getElementById('hero-main-row');
         const introBottomEl = document.getElementById('hero-intro-bottom');
         const introActive = document.documentElement.classList.contains('hero-intro-active');
+
         let topFrac = 0.39;
         let botFrac = 0.87;
+        let rowTopFrac = 0.44;
+        let rowBotFrac = 0.72;
+        let rowHalfW = Math.min(315, Math.max(225, W * 0.25));
+
         if (rect.height > 0 && introTopEl && introBottomEl) {
-          const subBottom = introTopEl.getBoundingClientRect().bottom - rect.top - (introActive ? 16 : 0);
-          const ctaBottom = introBottomEl.getBoundingClientRect().bottom - rect.top - (introActive ? 18 : 0);
+          const topRect = introTopEl.getBoundingClientRect();
+          const botRect = introBottomEl.getBoundingClientRect();
+          const subBottom = topRect.bottom - rect.top - (introActive ? 16 : 0);
+          const ctaBottom = botRect.bottom - rect.top - (introActive ? 18 : 0);
           if (subBottom > 0 && ctaBottom > subBottom) {
             topFrac = Math.max(0.32, Math.min(0.48, (subBottom + 14) / H));
             botFrac = Math.max(topFrac + 0.34, Math.min(0.90, (ctaBottom + 8) / H));
+          }
+          if (mainRowEl) {
+            const rowRect = mainRowEl.getBoundingClientRect();
+            if (rowRect.width > 0 && rowRect.height > 0) {
+              rowTopFrac = Math.max(topFrac, (rowRect.top - rect.top + 32) / H);
+              rowBotFrac = Math.min(botFrac, (rowRect.bottom - rect.top + 4) / H);
+              rowHalfW = rowRect.width / 2 + 22;
+            }
           }
         }
         const spanFrac = botFrac - topFrac;
         const topMinPx = H * topFrac;
         const bottomMaxPx = H * botFrac;
-        const wingHeight = Math.max(200, bottomMaxPx - topMinPx);
 
-        // Curved central corridor half-width (px from vertical centerline) along the horizontal Sebi band
+        // Curved central corridor half-width (px from vertical centerline) clearing
+        // headline/subcopy above, the 3-bubble row (Driver — Sebi — Errands) in the middle, and CTAs below.
+        const upperHalf = Math.min(265, Math.max(210, W * 0.215));
+        const lowerHalf = Math.min(210, Math.max(175, W * 0.17));
         const innerKnots = [
-          [topFrac, Math.min(266, Math.max(244, W * 0.196))], // Beside bottom of 3-line subcopy
-          [topFrac + spanFrac * 0.19, Math.min(186, Math.max(146, W * 0.138))], // Flanking Sebi speech bubble & orb
-          [topFrac + spanFrac * 0.79, Math.min(180, Math.max(144, W * 0.134))], // Widest horizontal room beside Sebi
-          [botFrac, Math.min(204, Math.max(182, W * 0.150))], // Gently clearing App Store / Google Play
+          [topFrac, upperHalf],
+          [Math.max(topFrac + 0.03, rowTopFrac - 0.04), rowHalfW],
+          [Math.min(botFrac - 0.03, rowBotFrac + 0.02), rowHalfW],
+          [botFrac, lowerHalf],
         ];
         const centerHalfAt = f => {
           if (f <= innerKnots[0][0]) return innerKnots[0][1];
@@ -4044,7 +4062,8 @@
             const [f1, v1] = innerKnots[i];
             if (f <= f1) {
               const [f0, v0] = innerKnots[i - 1];
-              const t = (f - f0) / (f1 - f0);
+              const denom = Math.max(0.0001, f1 - f0);
+              const t = (f - f0) / denom;
               return v0 + (v1 - v0) * t;
             }
           }
@@ -4053,7 +4072,7 @@
 
         // Soft organic outer edge margin
         const outerMinAt = f => {
-          let pad = Math.max(12, W * 0.012);
+          let pad = Math.max(14, W * 0.018);
           const fadeStart = topFrac + spanFrac * 0.85;
           if (f > fadeStart) pad += ((f - fadeStart) / Math.max(0.04, botFrac - fadeStart)) * Math.min(20, W * 0.015);
           return pad;
@@ -4075,115 +4094,65 @@
         };
 
         const evalDiameter = spec => Math.max(spec.minPx, Math.min(spec.maxPx, (spec.vw / 100) * vwPx));
-        const minGapPx = Math.max(14, Math.min(34, W * 0.025));
-        const minDiagDy = Math.max(12, wingHeight * 0.045);
+        const minGapPx = Math.max(16, Math.min(34, W * 0.024));
 
-        // Build Soft-Open weighted pairs per side:
-        // One big hero slot (guaranteed for Main: Driver on Left, Errand on Right) + 3 smaller supplementary slots
-        const makeBalancedSidePairs = preferBigOnTop => {
-          const big = { isMainSlot: true, maxPx: Math.round(randBetween(144, 158)), minPx: Math.round(randBetween(86, 94)), vw: 11.0, depth: 'living-bubble-fg' };
-          const midA = { isMainSlot: false, maxPx: Math.round(randBetween(96, 108)), minPx: Math.round(randBetween(58, 66)), vw: 7.6, depth: '' };
-          const midB = { isMainSlot: false, maxPx: Math.round(randBetween(84, 96)), minPx: Math.round(randBetween(54, 60)), vw: 6.8, depth: '' };
-          const small = { isMainSlot: false, maxPx: Math.round(randBetween(74, 84)), minPx: Math.round(randBetween(48, 54)), vw: 6.0, depth: 'living-bubble-bg' };
-          const bigSmallPair = shuffle([big, small]);
-          const midPair = shuffle([midA, midB]);
-          return preferBigOnTop
-            ? { top: bigSmallPair, bottom: midPair }
-            : { top: midPair, bottom: bigSmallPair };
-        };
+        // 3 smaller, contrasting Coming-Soon bubbles per side (clearly smaller than 156px main row)
+        const makeSoonWingSpecs = () => shuffle([
+          { maxPx: Math.round(randBetween(94, 106)), minPx: Math.round(randBetween(56, 62)), vw: 7.4, depth: '' },
+          { maxPx: Math.round(randBetween(82, 92)), minPx: Math.round(randBetween(50, 56)), vw: 6.5, depth: '' },
+          { maxPx: Math.round(randBetween(72, 82)), minPx: Math.round(randBetween(46, 52)), vw: 5.8, depth: 'living-bubble-bg' },
+        ]);
 
-        // Sample 2 softly overlapping horizontal rows (Upper + Lower, 2 bubbles each) inside one wing
-        const sampleStratifiedWing = (side, pairs) => {
-          const matrixDefs = [
-            { zone: 'top', yMinBase: topMinPx, yMaxBase: H * (topFrac + spanFrac * 0.59), specs: pairs.top },
-            { zone: 'bottom', yMinBase: H * (topFrac + spanFrac * 0.42), yMaxBase: bottomMaxPx, specs: pairs.bottom },
-          ];
-
+        // Truly free-spirited random placement of 3 bubbles across the full wing band
+        const sampleFreeSpiritedWing = (side, specs) => {
           let bestLayout = null;
           let bestScore = -Infinity;
 
-          for (let attempt = 0; attempt < 48; attempt++) {
+          for (let attempt = 0; attempt < 64; attempt++) {
             const placed = [];
+            const order = shuffle([...specs]);
             let ok = true;
 
-            for (let m = 0; m < matrixDefs.length; m++) {
-              const mat = matrixDefs[m];
-              const outerHigher = Math.random() < 0.5;
-              const matrixItems = mat.specs.map((spec, idx) => {
-                const d = evalDiameter(spec);
-                return {
-                  spec,
-                  d,
-                  r: d / 2,
-                  lane: idx === 0 ? 'outer' : 'inner',
-                };
-              });
-              // Place larger bubble in the matrix first for higher packing freedom
-              matrixItems.sort((a, b) => b.d - a.d);
+            for (let i = 0; i < order.length; i++) {
+              const spec = order[i];
+              const d = evalDiameter(spec);
+              const r = d / 2;
+              const yLow = topMinPx + r;
+              const yHigh = bottomMaxPx - r;
+              if (yHigh <= yLow) {
+                ok = false;
+                break;
+              }
 
-              const matrixPlaced = [];
-              for (let i = 0; i < matrixItems.length; i++) {
-                const item = matrixItems[i];
-                const yLow = Math.max(topMinPx + item.r, mat.yMinBase + (mat.zone === 'top' ? item.r : item.r * 0.35));
-                const yHigh = Math.min(bottomMaxPx - item.r, mat.yMaxBase - (mat.zone === 'bottom' ? item.r : item.r * 0.35));
-                if (yHigh <= yLow) {
-                  ok = false;
-                  break;
-                }
+              let found = null;
+              for (let dart = 0; dart < 56; dart++) {
+                const cy = randBetween(yLow, yHigh);
+                const [cxMin, cxMax] = validCxRange(cy, r);
+                if (cxMax <= cxMin) continue;
 
-                // Gentle diagonal stagger within each horizontal band
-                const isUpperInMatrix = (item.lane === 'outer') === outerHigher;
-                const bandSpan = yHigh - yLow;
-                const subYMin = isUpperInMatrix ? yLow : yLow + bandSpan * 0.25;
-                const subYMax = isUpperInMatrix ? yLow + bandSpan * 0.75 : yHigh;
-
-                let found = null;
-                for (let dart = 0; dart < 44; dart++) {
-                  const cy = randBetween(subYMin, subYMax);
-                  const [cxMin, cxMax] = validCxRange(cy, item.r);
-                  if (cxMax <= cxMin) continue;
-
-                  const span = cxMax - cxMin;
-                  let xLo = cxMin;
-                  let xHi = cxMax;
-                  if (span > 26) {
-                    if (item.lane === 'outer') {
-                      xHi = cxMin + span * 0.48;
-                    } else {
-                      xLo = cxMin + span * 0.52;
-                    }
-                  }
-                  const cx = randBetween(xLo, xHi);
-
-                  if (matrixPlaced.length === 1 && Math.abs(cy - matrixPlaced[0].cy) < minDiagDy) {
-                    continue;
-                  }
-
-                  let clear = true;
-                  for (let j = 0; j < placed.length; j++) {
-                    const other = placed[j];
-                    if (Math.hypot(cx - other.cx, cy - other.cy) < item.r + other.r + minGapPx) {
-                      clear = false;
-                      break;
-                    }
-                  }
-                  if (clear) {
-                    found = { side, zone: mat.zone, lane: item.lane, spec: item.spec, d: item.d, r: item.r, cx, cy };
+                const cx = randBetween(cxMin, cxMax);
+                let clear = true;
+                for (let j = 0; j < placed.length; j++) {
+                  const other = placed[j];
+                  if (Math.hypot(cx - other.cx, cy - other.cy) < r + other.r + minGapPx) {
+                    clear = false;
                     break;
                   }
                 }
-
-                if (!found) {
-                  ok = false;
+                if (clear) {
+                  found = { side, spec, d, r, cx, cy };
                   break;
                 }
-                matrixPlaced.push(found);
-                placed.push(found);
               }
-              if (!ok) break;
+
+              if (!found) {
+                ok = false;
+                break;
+              }
+              placed.push(found);
             }
 
-            if (ok && placed.length === 4) {
+            if (ok && placed.length === 3) {
               let minEdgeGap = Infinity;
               for (let a = 0; a < placed.length; a++) {
                 for (let b = a + 1; b < placed.length; b++) {
@@ -4192,11 +4161,14 @@
                 }
               }
               const xs = placed.map(p => p.cx);
-              const xSpan = (Math.max(...xs) - Math.min(...xs)) / Math.max(140, halfW - 185);
+              const ys = placed.map(p => p.cy);
+              const xSpread = Math.max(...xs) - Math.min(...xs);
+              const ySpread = Math.max(...ys) - Math.min(...ys);
               const score =
-                Math.min(xSpan, 0.85) * 1.4 +
-                Math.min(minEdgeGap, 75) / 95 +
-                Math.random() * 0.65;
+                Math.min(xSpread / 140, 1.0) * 1.1 +
+                Math.min(ySpread / Math.max(160, bottomMaxPx - topMinPx), 1.0) * 1.1 +
+                Math.min(minEdgeGap, 70) / 85 +
+                Math.random() * 1.15;
 
               if (score > bestScore) {
                 bestScore = score;
@@ -4207,43 +4179,30 @@
 
           if (bestLayout) return bestLayout;
 
-          // Guaranteed safe horizontal-band fallback (e.g. tight narrow tablet)
-          const fallbackSpecs = [
-            { zone: 'top', spec: pairs.top[0], yFrac: topFrac + spanFrac * 0.13, xRatio: 0.10 },
-            { zone: 'top', spec: pairs.top[1], yFrac: topFrac + spanFrac * 0.23, xRatio: 0.88 },
-            { zone: 'bottom', spec: pairs.bottom[0], yFrac: topFrac + spanFrac * 0.69, xRatio: 0.16 },
-            { zone: 'bottom', spec: pairs.bottom[1], yFrac: topFrac + spanFrac * 0.77, xRatio: 0.82 },
+          // Guaranteed safe fallback if viewport is very narrow
+          const fallbackFracs = [
+            { yFrac: topFrac + spanFrac * 0.16, xRatio: 0.25 },
+            { yFrac: topFrac + spanFrac * 0.52, xRatio: 0.72 },
+            { yFrac: topFrac + spanFrac * 0.84, xRatio: 0.32 },
           ];
-          return fallbackSpecs.map(entry => {
-            const d = evalDiameter(entry.spec);
+          return specs.map((spec, idx) => {
+            const d = evalDiameter(spec);
             const r = d / 2;
-            const cy = Math.max(topMinPx + r, Math.min(bottomMaxPx - r, H * entry.yFrac));
+            const fb = fallbackFracs[idx] || fallbackFracs[0];
+            const cy = Math.max(topMinPx + r, Math.min(bottomMaxPx - r, H * fb.yFrac));
             const [cxMin, cxMax] = validCxRange(cy, r);
-            const cx = cxMax > cxMin ? cxMin + (cxMax - cxMin) * entry.xRatio : Math.max(r + 10, cxMin);
-            return { side, zone: entry.zone, spec: entry.spec, d, r, cx, cy };
+            const cx = cxMax > cxMin ? cxMin + (cxMax - cxMin) * fb.xRatio : Math.max(r + 10, cxMin);
+            return { side, spec, d, r, cx, cy };
           });
         };
 
-        // Asymmetrical diagonal weight preference between Left & Right (still randomized each reload)
-        const leftBigOnTop = Math.random() < 0.5;
-        const rightBigOnTop = Math.random() < 0.72 ? !leftBigOnTop : leftBigOnTop;
-
-        const allPlacements = [
-          ...sampleStratifiedWing('left', makeBalancedSidePairs(leftBigOnTop)),
-          ...sampleStratifiedWing('right', makeBalancedSidePairs(rightBigOnTop)),
+        const soonPlacements = [
+          ...sampleFreeSpiritedWing('left', makeSoonWingSpecs()),
+          ...sampleFreeSpiritedWing('right', makeSoonWingSpecs()),
         ];
 
-        // Assign the 2 Main Soft-Open bubbles (driver & errand) to the 2 biggest foreground slots (1 left, 1 right),
-        // and shuffle the 6 supplementary Coming Soon bubbles across the remaining 6 slots.
-        const mainPlacements = shuffle(allPlacements.filter(p => p.spec.isMainSlot));
-        const soonPlacements = shuffle(allPlacements.filter(p => !p.spec.isMainSlot));
-        const mainButtons = buttons.filter(b => b.getAttribute('data-service-status') === 'main');
         const soonButtons = shuffle(buttons.filter(b => b.getAttribute('data-service-status') !== 'main'));
-
-        const pairedEntries = [
-          ...mainButtons.map((btn, i) => ({ btn, item: mainPlacements[i] })),
-          ...soonButtons.map((btn, i) => ({ btn, item: soonPlacements[i] })),
-        ];
+        const pairedEntries = soonButtons.map((btn, i) => ({ btn, item: soonPlacements[i] }));
 
         const posOrSizeRe = /^(?:(?:sm|md|lg|xl|2xl):)?(?:left|right|top|bottom|w|h)-\[.+?\]$/;
 
